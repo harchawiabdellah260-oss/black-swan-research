@@ -4,142 +4,85 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نظرية البجعة السوداء | The Black Swan</title>
+<title>نظرية البجعة السوداء | بحث وإعداد الباحث أبو أواب الحرشاوي</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
- --black:#08090b;
- --panel:#111317;
- --gold:#c6a45b;
- --gold2:#f0d99a;
- --white:#eee9df;
- --muted:#aaa49a;
- --red:#8e3434;
+ --black:#08090b;--panel:#111317;--gold:#c6a45b;
+ --gold2:#f0d99a;--white:#eee9df;--muted:#aaa49a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
- margin:0;background:var(--black);color:var(--white);
- font-family:'Cairo',sans-serif;line-height:1.9;
-}
-body:before{
- content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
- background:
- radial-gradient(ellipse at 20% 10%,#49381730,transparent 40%),
- radial-gradient(ellipse at 90% 60%,#252c3b30,transparent 45%);
-}
+body{margin:0;background:var(--black);color:var(--white);font-family:'Cairo',sans-serif;line-height:1.9}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 20% 10%,#49381730,transparent 40%),radial-gradient(ellipse at 90% 60%,#252c3b30,transparent 45%)}
 a{color:inherit;text-decoration:none}
 .gold{color:var(--gold2)}
 .english{font-family:'Cormorant Garamond',serif;direction:ltr}
-.topbar{
- position:fixed;top:0;width:100%;z-index:20;
- display:flex;justify-content:space-between;align-items:center;
- padding:12px 5%;background:#08090bdc;
- border-bottom:1px solid #c6a45b35;backdrop-filter:blur(12px)
-}
+.topbar{position:fixed;top:0;width:100%;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:#08090bdc;border-bottom:1px solid #c6a45b35;backdrop-filter:blur(12px)}
 .brand{font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:23px}
 .menu{display:flex;gap:18px;font-size:12px;color:var(--muted)}
 .menu a:hover{color:var(--gold2)}
 .progress{position:fixed;top:0;right:0;height:3px;background:var(--gold);z-index:30;width:0}
-.hero{
- min-height:100vh;display:grid;place-items:center;text-align:center;
- padding:120px 20px 70px;position:relative;overflow:hidden;
- background:linear-gradient(#08090b30,#08090b),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85') center/cover;
-}
-.hero:after{
- content:"";position:absolute;inset:0;
- background:radial-gradient(ellipse,transparent 10%,#08090be8 90%);
-}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 20px 70px;position:relative;overflow:hidden;background:linear-gradient(#08090b30,#08090b),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,transparent 10%,#08090be8 90%)}
 .hero-content{position:relative;z-index:2;max-width:900px}
 .eyebrow{letter-spacing:5px;color:var(--gold2);font-size:12px}
-.hero h1{
- font-family:'Amiri',serif;font-size:clamp(55px,10vw,110px);
- line-height:1.35;margin:15px 0;color:#fff;
- text-shadow:0 0 35px #c6a45b55
-}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(55px,10vw,110px);line-height:1.35;margin:15px 0;color:#fff;text-shadow:0 0 35px #c6a45b55}
 .hero p{max-width:650px;margin:15px auto;color:#d0c9bd;font-size:17px}
 .hero-bird{font-size:95px;filter:drop-shadow(0 0 20px #c6a45b70);animation:float 5s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-18px) rotate(-3deg)}}
 .gold-line{width:100px;height:1px;background:var(--gold);margin:25px auto}
-.btn{
- display:inline-block;border:1px solid var(--gold);padding:12px 27px;
- color:var(--gold2);margin-top:25px;transition:.3s
-}
+.btn{display:inline-block;border:1px solid var(--gold);padding:12px 27px;color:var(--gold2);margin-top:25px;transition:.3s;cursor:pointer;background:transparent;font:inherit}
 .btn:hover{background:var(--gold);color:#08090b}
+.author{
+ margin:30px auto 15px;padding:17px 30px;max-width:520px;
+ border:1px solid #c6a45b80;background:linear-gradient(135deg,#17140dce,#090a0dcc);
+ box-shadow:0 0 35px #c6a45b18;position:relative
+}
+.author:before,.author:after{content:"✦";position:absolute;color:var(--gold);font-size:15px;top:50%;transform:translateY(-50%)}
+.author:before{right:12px}.author:after{left:12px}
+.author-label{font-size:11px;color:#b7a174;letter-spacing:3px}
+.author-name{font-family:'Amiri',serif;font-size:28px;color:var(--gold2);font-weight:bold;line-height:1.6}
 section{padding:100px 8%;scroll-margin-top:65px}
 .section-head{text-align:center;margin-bottom:45px}
 .kicker{color:var(--gold);font-size:12px;letter-spacing:3px}
 h2{font-family:'Amiri',serif;font-size:clamp(32px,5vw,53px);margin:8px 0}
 .subtitle{color:var(--muted);max-width:700px;margin:auto}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{
- background:linear-gradient(145deg,#17191e,#0d0f12);
- border:1px solid #c6a45b35;padding:25px;position:relative;
- transition:.3s;overflow:hidden
-}
+.card{background:linear-gradient(145deg,#17191e,#0d0f12);border:1px solid #c6a45b35;padding:25px;position:relative;transition:.3s;overflow:hidden}
 .card:hover{transform:translateY(-6px);border-color:var(--gold)}
 .card:before{content:"";position:absolute;top:0;right:0;width:50px;height:2px;background:var(--gold)}
 .card .number{font-family:'Cormorant Garamond';font-size:42px;color:var(--gold)}
 .card h3{color:var(--gold2);margin:4px 0 10px}
 .card p{color:#c1bbb1;font-size:14px;margin:0}
-.parchment{
- background:#d9c49b;color:#282116;padding:35px;
- font-family:'Amiri',serif;font-size:19px;line-height:2.2;
- box-shadow:inset 0 0 45px #71552b40,0 15px 45px #0008;
- border:8px double #9c7845;position:relative
-}
-.parchment:before{
- content:"ARCHIVE • MANUSCRIPT • 2007";
- display:block;font:11px 'Cormorant Garamond';letter-spacing:3px;
- direction:ltr;text-align:center;color:#74552e;margin-bottom:20px
-}
+.parchment{background:#d9c49b;color:#282116;padding:35px;font-family:'Amiri',serif;font-size:19px;line-height:2.2;box-shadow:inset 0 0 45px #71552b40,0 15px 45px #0008;border:8px double #9c7845;position:relative}
+.parchment:before{content:"RESEARCH • MANUSCRIPT • STUDY";display:block;font:11px 'Cormorant Garamond';letter-spacing:3px;direction:ltr;text-align:center;color:#74552e;margin-bottom:20px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.photo{
- min-height:350px;background-size:cover;background-position:center;
- border:1px solid #c6a45b70;filter:grayscale(40%);
-}
-.quote{
- border-right:3px solid var(--gold);padding:18px 25px;
- color:var(--gold2);font-family:'Amiri';font-size:25px;margin:30px 0
-}
+.photo{min-height:350px;background-size:cover;background-position:center;border:1px solid #c6a45b70;filter:grayscale(40%)}
+.quote{border-right:3px solid var(--gold);padding:18px 25px;color:var(--gold2);font-family:'Amiri';font-size:25px;margin:30px 0}
 .dark-section{background:#0e1014;border-block:1px solid #c6a45b20}
 .timeline{max-width:800px;margin:auto}
 .event{display:grid;grid-template-columns:100px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid #ffffff17}
 .year{color:var(--gold);font-family:'Cormorant Garamond';font-size:27px}
 .event p{color:var(--muted);margin:4px 0}
-.chart{
- height:240px;display:flex;align-items:end;gap:8px;padding:20px;
- border-bottom:1px solid var(--gold);background:#08090b
-}
+.chart{height:240px;display:flex;align-items:end;gap:8px;padding:20px;border-bottom:1px solid var(--gold);background:#08090b}
 .bar{flex:1;background:linear-gradient(#d8b76c,#6d5223);min-height:4px;position:relative}
 .bar span{position:absolute;bottom:-32px;right:0;left:0;text-align:center;font-size:10px;color:var(--muted)}
-.bar:nth-child(1){height:8%}.bar:nth-child(2){height:12%}
-.bar:nth-child(3){height:15%}.bar:nth-child(4){height:20%}
-.bar:nth-child(5){height:18%}.bar:nth-child(6){height:28%}
-.bar:nth-child(7){height:95%;background:linear-gradient(#d84d43,#6d2222)}
-.bar:nth-child(8){height:22%}.bar:nth-child(9){height:15%}
-.bar:nth-child(10){height:10%}
+.bar:nth-child(1){height:8%}.bar:nth-child(2){height:12%}.bar:nth-child(3){height:15%}.bar:nth-child(4){height:20%}.bar:nth-child(5){height:18%}.bar:nth-child(6){height:28%}.bar:nth-child(7){height:95%;background:linear-gradient(#d84d43,#6d2222)}.bar:nth-child(8){height:22%}.bar:nth-child(9){height:15%}.bar:nth-child(10){height:10%}
 .note{font-size:12px;color:var(--muted);margin-top:45px}
 .quiz{max-width:760px;margin:auto;background:#13161b;border:1px solid #c6a45b50;padding:30px}
 .question{font-size:19px;color:var(--gold2);margin-bottom:20px}
-.option{
- display:block;width:100%;text-align:right;padding:13px 16px;margin:10px 0;
- background:#1b1e24;border:1px solid #ffffff20;color:#eee;
- font:inherit;cursor:pointer;transition:.2s
-}
+.option{display:block;width:100%;text-align:right;padding:13px 16px;margin:10px 0;background:#1b1e24;border:1px solid #ffffff20;color:#eee;font:inherit;cursor:pointer;transition:.2s}
 .option:hover{border-color:var(--gold)}
 .option.correct{background:#173b2b;border-color:#4bb57c}
 .option.wrong{background:#451f20;border-color:#c45b5b}
 #feedback{margin-top:20px;color:var(--gold2)}
-footer{text-align:center;padding:55px 20px;border-top:1px solid #c6a45b40;color:var(--muted)}
+footer{text-align:center;padding:65px 20px;border-top:1px solid #c6a45b40;color:var(--muted)}
 footer strong{color:var(--gold2)}
-@media(max-width:700px){
- .menu{display:none}.two{grid-template-columns:1fr}
- section{padding:75px 6%}.event{grid-template-columns:75px 1fr}
- .parchment{padding:20px}
-}
+.footer-author{font-family:'Amiri',serif;font-size:30px;color:var(--gold2);display:block;margin:10px 0}
+@media(max-width:700px){.menu{display:none}.two{grid-template-columns:1fr}section{padding:75px 6%}.event{grid-template-columns:75px 1fr}.parchment{padding:20px}.author-name{font-size:24px}}
 </style>
 </head>
 
@@ -160,11 +103,17 @@ footer strong{color:var(--gold2)}
 <main>
 <section class="hero" id="intro">
  <div class="hero-content">
-  <div class="eyebrow english">AN ESSAY ON UNCERTAINTY • 2007</div>
+  <div class="eyebrow english">A STUDY OF UNCERTAINTY</div>
   <div class="hero-bird">🦢</div>
   <h1>نظرية البجعة السوداء</h1>
   <div class="english gold" style="font-size:30px">THE BLACK SWAN THEORY</div>
   <div class="gold-line"></div>
+
+  <div class="author">
+   <div class="author-label">بحث وإعداد</div>
+   <div class="author-name">الباحث أبو أواب الحرشاوي</div>
+  </div>
+
   <p>كيف يمكن لحدث نادر وغير متوقع أن يغيّر العالم بأكمله؟ ولماذا نفهم الكوارث بعد وقوعها أكثر مما نستطيع توقعها قبل حدوثها؟</p>
   <a class="btn" href="#theory">اكتشف النظرية ↓</a>
  </div>
@@ -178,10 +127,10 @@ footer strong{color:var(--gold2)}
  </div>
  <div class="two">
   <div>
-   <p>ترتبط نظرية البجعة السوداء بالمفكر والباحث في الاحتمالات والمخاطر <strong class="gold">نسيم نيكولاس طالب</strong>، وقد اشتهرت على نطاق واسع بعد صدور كتابه <span class="english gold">The Black Swan</span> سنة 2007.</p>
-   <p>تصف النظرية أحداثاً تبدو خارج توقعاتنا المعتادة، ويكون لها أثر بالغ، ثم نبدأ بعد وقوعها في اختراع تفسيرات تجعلها تبدو وكأنها كانت متوقعة.</p>
+   <p>تصف نظرية البجعة السوداء أحداثاً تبدو خارج توقعاتنا المعتادة، ويكون لها أثر بالغ، ثم نبدأ بعد وقوعها في اختراع تفسيرات تجعلها تبدو وكأنها كانت متوقعة.</p>
+   <p>وتُستخدم النظرية في التفكير في المخاطر والاقتصاد والسياسة والتاريخ والأنظمة المعقدة.</p>
    <div class="quote">«إن ما لا نعرفه قد يكون أكثر أهمية مما نعرفه»</div>
-   <p class="note">هذه صياغة تلخيصية للفكرة وليست اقتباساً حرفياً من الكتاب.</p>
+   <p class="note">هذه صياغة تلخيصية للفكرة وليست اقتباساً حرفياً.</p>
   </div>
   <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=1000&q=85')"></div>
  </div>
@@ -196,10 +145,8 @@ footer strong{color:var(--gold2)}
   <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1000&q=85')"></div>
   <div class="parchment">
    قبل اكتشاف البجع الأسود في أستراليا، كان الأوروبيون يستعملون وجود البجع الأبيض وحده باعتباره دليلاً على أن جميع البجع أبيض.
-   <br>
-   لكن ظهور بجعة سوداء واحدة كان كافياً لإسقاط الاعتقاد العام.
-   <br>
-   <strong>الدرس:</strong> ملاحظاتنا السابقة، مهما كثرت، لا تضمن أن المستقبل سيكرر الماضي.
+   <br>لكن ظهور بجعة سوداء واحدة كان كافياً لإسقاط الاعتقاد العام.
+   <br><strong>الدرس:</strong> ملاحظاتنا السابقة، مهما كثرت، لا تضمن أن المستقبل سيكرر الماضي.
   </div>
  </div>
 </section>
@@ -208,24 +155,12 @@ footer strong{color:var(--gold2)}
  <div class="section-head">
   <div class="kicker">03 — THE THREE ATTRIBUTES</div>
   <h2>الخصائص الثلاث للبجعة السوداء</h2>
-  <p class="subtitle">بحسب طرح طالب، يقوم الحدث النموذجي على ثلاثة عناصر مترابطة.</p>
+  <p class="subtitle">يقوم الحدث النموذجي على ثلاثة عناصر مترابطة.</p>
  </div>
  <div class="grid">
-  <article class="card">
-   <div class="number">01</div>
-   <h3>الندرة وعدم التوقع</h3>
-   <p>يقع الحدث خارج نطاق التوقعات المعتادة، أو لا يدخل في النماذج التي يعتمد عليها الناس لفهم العالم.</p>
-  </article>
-  <article class="card">
-   <div class="number">02</div>
-   <h3>الأثر الهائل</h3>
-   <p>لا يكون مجرد حادث عابر؛ بل يترك نتائج كبيرة اقتصادياً أو سياسياً أو اجتماعياً أو تكنولوجياً.</p>
-  </article>
-  <article class="card">
-   <div class="number">03</div>
-   <h3>التفسير بعد وقوعه</h3>
-   <p>بعد حدوثه، يعيد الناس ترتيب الأحداث الماضية ليصنعوا قصة تبدو منطقية، وكأنهم كانوا قادرين على توقعه.</p>
-  </article>
+  <article class="card"><div class="number">01</div><h3>الندرة وعدم التوقع</h3><p>يقع الحدث خارج نطاق التوقعات المعتادة، أو لا يدخل في النماذج التي يعتمد عليها الناس لفهم العالم.</p></article>
+  <article class="card"><div class="number">02</div><h3>الأثر الهائل</h3><p>لا يكون مجرد حادث عابر؛ بل يترك نتائج كبيرة اقتصادياً أو سياسياً أو اجتماعياً أو تكنولوجياً.</p></article>
+  <article class="card"><div class="number">03</div><h3>التفسير بعد وقوعه</h3><p>بعد حدوثه، يعيد الناس ترتيب الأحداث الماضية ليصنعوا قصة تبدو منطقية، وكأنهم كانوا قادرين على توقعه.</p></article>
  </div>
 </section>
 
@@ -233,25 +168,13 @@ footer strong{color:var(--gold2)}
  <div class="section-head">
   <div class="kicker">04 — HISTORICAL CONTEXT</div>
   <h2>محطات تاريخية غيّرت العالم</h2>
-  <p class="subtitle">أمثلة كثيراً ما تُناقش عند شرح النظرية، مع التنبيه إلى أن تصنيف كل حدث كبجعة سوداء قد يختلف حسب زاوية التحليل.</p>
+  <p class="subtitle">أمثلة تعليمية على أحداث ذات آثار واسعة، وقد يختلف تصنيفها بحسب زاوية التحليل.</p>
  </div>
  <div class="timeline">
-  <div class="event">
-   <div class="year">1989</div>
-   <div><strong>سقوط جدار برلين</strong><p>تحول سياسي كبير أعاد تشكيل المشهد الأوروبي ونهاية مرحلة من الحرب الباردة.</p></div>
-  </div>
-  <div class="event">
-   <div class="year">2001</div>
-   <div><strong>هجمات 11 سبتمبر</strong><p>حدث ذو أثر عالمي واسع على السياسة والأمن والعلاقات الدولية.</p></div>
-  </div>
-  <div class="event">
-   <div class="year">2008</div>
-   <div><strong>الأزمة المالية العالمية</strong><p>كشفت هشاشة أجزاء من النظام المالي وترابط المؤسسات والأسواق.</p></div>
-  </div>
-  <div class="event">
-   <div class="year">2020</div>
-   <div><strong>جائحة كوفيد-19</strong><p>أثرت في الصحة العامة والاقتصاد والتعليم وسلاسل الإمداد عالمياً.</p></div>
-  </div>
+  <div class="event"><div class="year">1989</div><div><strong>سقوط جدار برلين</strong><p>تحول سياسي كبير أعاد تشكيل المشهد الأوروبي ونهاية مرحلة من الحرب الباردة.</p></div></div>
+  <div class="event"><div class="year">2001</div><div><strong>هجمات 11 سبتمبر</strong><p>حدث ذو أثر عالمي واسع على السياسة والأمن والعلاقات الدولية.</p></div></div>
+  <div class="event"><div class="year">2008</div><div><strong>الأزمة المالية العالمية</strong><p>كشفت هشاشة أجزاء من النظام المالي وترابط المؤسسات والأسواق.</p></div></div>
+  <div class="event"><div class="year">2020</div><div><strong>جائحة كوفيد-19</strong><p>أثرت في الصحة العامة والاقتصاد والتعليم وسلاسل الإمداد عالمياً.</p></div></div>
  </div>
  <p class="note">هذه أمثلة تعليمية شائعة وليست حكماً نهائياً بأن جميعها تحقق شروط النظرية بالدرجة نفسها.</p>
 </section>
@@ -270,16 +193,7 @@ footer strong{color:var(--gold2)}
   <div class="card">
    <div class="english gold" style="text-align:center">ILLUSTRATIVE IMPACT</div>
    <div class="chart">
-    <div class="bar"><span>1</span></div>
-    <div class="bar"><span>2</span></div>
-    <div class="bar"><span>3</span></div>
-    <div class="bar"><span>4</span></div>
-    <div class="bar"><span>5</span></div>
-    <div class="bar"><span>6</span></div>
-    <div class="bar"><span>7</span></div>
-    <div class="bar"><span>8</span></div>
-    <div class="bar"><span>9</span></div>
-    <div class="bar"><span>10</span></div>
+    <div class="bar"><span>1</span></div><div class="bar"><span>2</span></div><div class="bar"><span>3</span></div><div class="bar"><span>4</span></div><div class="bar"><span>5</span></div><div class="bar"><span>6</span></div><div class="bar"><span>7</span></div><div class="bar"><span>8</span></div><div class="bar"><span>9</span></div><div class="bar"><span>10</span></div>
    </div>
    <p class="note">رسم تخيلي يشرح تضخم الأثر، وليس بيانات إحصائية حقيقية.</p>
   </div>
@@ -306,14 +220,13 @@ footer strong{color:var(--gold2)}
   <p class="subtitle">الفكرة ليست أن نتنبأ بكل شيء، بل أن نبني أنظمة تستطيع تحمل ما لم نتوقعه.</p>
  </div>
  <div class="parchment">
-  <strong>مبادئ عملية للاستعداد:</strong>
-  <br>١. تجنب الاعتماد الكامل على مصدر واحد للدخل أو الإمداد.
-  <br>٢. احتفظ بهامش أمان مالي وتشغيلي مناسب.
-  <br>٣. اختبر أسوأ السيناريوهات المعقولة.
-  <br>٤. لا تخلط بين غياب الدليل على الخطر وغياب الخطر نفسه.
-  <br>٥. نوّع الخيارات والبدائل.
-  <br>٦. اجعل نظامك قادراً على التكيف والتعلم.
-  <br><br>
+  <strong>مبادئ عملية للاستعداد:</strong><br>
+  ١. تجنب الاعتماد الكامل على مصدر واحد للدخل أو الإمداد.<br>
+  ٢. احتفظ بهامش أمان مالي وتشغيلي مناسب.<br>
+  ٣. اختبر أسوأ السيناريوهات المعقولة.<br>
+  ٤. لا تخلط بين غياب الدليل على الخطر وغياب الخطر نفسه.<br>
+  ٥. نوّع الخيارات والبدائل.<br>
+  ٦. اجعل نظامك قادراً على التكيف والتعلم.<br><br>
   <strong>الفكرة المركزية:</strong> ليس ضرورياً أن تعرف متى تأتي الصدمة، لكن يمكنك تقليل هشاشتك أمامها.
  </div>
 </section>
@@ -324,14 +237,8 @@ footer strong{color:var(--gold2)}
   <h2>البجعة السوداء ليست مجرد حدث نادر</h2>
  </div>
  <div class="grid">
-  <div class="card">
-   <h3>حدث نادر معروف</h3>
-   <p>قد يكون احتمال وقوعه منخفضاً، لكنه معروف ومأخوذ في الحسبان، مثل عاصفة موسمية في منطقة معروفة.</p>
-  </div>
-  <div class="card">
-   <h3>البجعة السوداء</h3>
-   <p>حدث خارج التوقعات المعتادة، ذو تأثير كبير، ويُعاد تفسيره بعد وقوعه.</p>
-  </div>
+  <div class="card"><h3>حدث نادر معروف</h3><p>قد يكون احتمال وقوعه منخفضاً، لكنه معروف ومأخوذ في الحسبان، مثل عاصفة موسمية في منطقة معروفة.</p></div>
+  <div class="card"><h3>البجعة السوداء</h3><p>حدث خارج التوقعات المعتادة، ذو تأثير كبير، ويُعاد تفسيره بعد وقوعه.</p></div>
  </div>
  <div class="quote">الفرق ليس في الندرة وحدها، بل في اجتماع عدم التوقع والأثر الكبير والتفسير اللاحق.</div>
 </section>
@@ -363,24 +270,25 @@ footer strong{color:var(--gold2)}
   الحكمة ليست في ادعاء معرفة المستقبل، بل في إدراك حدود معرفتنا، والاستعداد لما قد يفاجئنا.
  </div>
 </section>
-
 </main>
 
 <footer>
  <div class="english gold" style="font-size:28px">THE BLACK SWAN</div>
- <p>رحلة في عالم الاحتمالات والمخاطر والمجهول</p>
- <strong>مستوحى من أفكار نسيم نيكولاس طالب</strong>
- <p class="note">للقراءة المتعمقة: Nassim Nicholas Taleb, The Black Swan (2007).</p>
+ <p>بحث وإعداد الباحث</p>
+ <strong class="footer-author">أبو أواب الحرشاوي</strong>
+ <div class="gold-line"></div>
+ <p>دراسة في عالم الاحتمالات والمخاطر والمجهول</p>
 </footer>
 
 <script>
 const questions=[
  {q:"ما الخصيصة الأولى للبجعة السوداء؟",a:["أنها تحدث كل يوم","أنها غير متوقعة وفق التصورات المعتادة","أنها لا تترك أي أثر"],c:1,why:"الحدث النموذجي يقع خارج التوقعات المعتادة."},
  {q:"ما المقصود بالتفسير بأثر رجعي؟",a:["توقع الحدث قبل وقوعه","نسيان الحدث","جعل الحدث يبدو مفهوماً ومتوقعاً بعد وقوعه"],c:2,why:"بعد الحدث نعيد ترتيب الماضي ونصنع قصة تبدو واضحة."},
- {q:"من صاحب الكتاب الشهير The Black Swan؟",a:["نسيم نيكولاس طالب","آدم سميث","كارل ماركس"],c:0,why:"نسيم نيكولاس طالب هو صاحب الكتاب الذي نشر عام 2007."},
+ {q:"ما الفكرة المركزية في النظرية؟",a:["كل شيء قابل للتنبؤ","الأحداث النادرة قد تحمل آثاراً هائلة","الماضي يكرر نفسه دائماً"],c:1,why:"الأحداث غير المتوقعة قد تغير مسار العالم."},
  {q:"ما أفضل موقف عملي تجاه الأحداث غير المتوقعة؟",a:["الاعتقاد أننا نستطيع توقع كل شيء","بناء أنظمة مرنة وتقليل الهشاشة","تجاهل المخاطر"],c:1,why:"الاستعداد والمرونة أهم من ادعاء التنبؤ بكل شيء."}
 ];
 let current=0,score=0,answered=false;
+
 function render(){
  answered=false;
  const q=questions[current];
@@ -389,10 +297,12 @@ function render(){
  document.getElementById('feedback').textContent='';
  document.getElementById('next').style.display='none';
  document.getElementById('score').textContent='';
- const box=document.getElementById('options');box.innerHTML='';
+ const box=document.getElementById('options');
+ box.innerHTML='';
  q.a.forEach((answer,i)=>{
   const b=document.createElement('button');
-  b.className='option';b.textContent=answer;
+  b.className='option';
+  b.textContent=answer;
   b.onclick=()=>choose(i,b);
   box.appendChild(b);
  });
@@ -404,7 +314,8 @@ function choose(i,button){
  const buttons=document.querySelectorAll('.option');
  buttons[q.c].classList.add('correct');
  if(i===q.c){
-  score++;document.getElementById('feedback').textContent='✓ إجابة صحيحة! '+q.why;
+  score++;
+  document.getElementById('feedback').textContent='✓ إجابة صحيحة! '+q.why;
  }else{
   button.classList.add('wrong');
   document.getElementById('feedback').textContent='✕ ليست الإجابة الصحيحة. '+q.why;
@@ -419,7 +330,12 @@ function nextQuestion(){
  document.getElementById('options').innerHTML='';
  document.getElementById('feedback').textContent='نتيجتك: '+score+' من '+questions.length;
  document.getElementById('next').textContent='إعادة الاختبار';
- document.getElementById('next').onclick=()=>{current=0;score=0;document.getElementById('next').textContent='السؤال التالي ←';document.getElementById('next').onclick=nextQuestion;render();};
+ document.getElementById('next').onclick=()=>{
+  current=0;score=0;
+  document.getElementById('next').textContent='السؤال التالي ←';
+  document.getElementById('next').onclick=nextQuestion;
+  render();
+ };
 }
 render();
 
@@ -430,3 +346,4 @@ window.addEventListener('scroll',()=>{
 </script>
 </body>
 </html>
+
