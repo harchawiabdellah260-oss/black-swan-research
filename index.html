@@ -1,279 +1,108 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نظرية التغافل | دراسة فكرية</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<style>
-:root{
- --gold:#d6ad60;
- --dark:#080a0f;
- --panel:#11151e;
- --muted:#a7a7ad;
-}
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{
- margin:0;background:var(--dark);color:#eee;
- font-family:'Cairo',sans-serif;line-height:2;
-}
-header{
- min-height:100vh;display:flex;align-items:center;
- justify-content:center;text-align:center;padding:40px 20px;
- background:radial-gradient(ellipse at center,#22202a 0%,#080a0f 65%);
- position:relative;overflow:hidden;
-}
-header:before{
- content:"";position:absolute;inset:0;
- background:linear-gradient(transparent 95%,#d6ad6020);
- pointer-events:none;
-}
-.hero{position:relative;max-width:950px}
-.label{color:var(--gold);letter-spacing:5px;font-size:13px}
-h1{
- font-family:'Amiri',serif;font-size:clamp(42px,8vw,85px);
- line-height:1.5;color:var(--gold);margin:20px 0;
-}
-.hero p{font-size:19px;color:#c5c5c9}
-.author{margin-top:45px;border-top:1px solid #66512d;
- display:inline-block;padding:18px 35px;color:var(--gold)}
-nav{
- position:sticky;top:0;z-index:10;background:#080a0fee;
- border-bottom:1px solid #302819;padding:12px;
- display:flex;justify-content:center;flex-wrap:wrap;gap:20px;
- backdrop-filter:blur(12px)
-}
-nav a{color:#ccc;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--gold)}
-main{max-width:1050px;margin:auto;padding:35px 22px}
-section{padding:75px 0;border-bottom:1px solid #292929}
-h2{
- font-family:'Amiri',serif;color:var(--gold);
- font-size:36px;margin-bottom:25px;
-}
-h3{color:var(--gold);font-size:20px}
-p{color:#c5c5c9;font-size:17px}
-.quote{
- margin:30px 0;padding:25px;
- border-right:4px solid var(--gold);
- background:linear-gradient(90deg,#151923,#191711);
- font-family:'Amiri',serif;font-size:25px;color:#e8d5ad;
-}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{
- background:var(--panel);padding:24px;border:1px solid #292929;
- border-radius:12px;transition:.3s;
-}
-.card:hover{transform:translateY(-6px);border-color:var(--gold)}
-.number{color:var(--gold);font-size:30px;font-weight:bold}
-.highlight{color:var(--gold);font-weight:bold}
-table{width:100%;border-collapse:collapse;margin:25px 0}
-td,th{padding:15px;border:1px solid #39332a;text-align:right}
-th{background:#292216;color:var(--gold)}
-td{color:#ccc}
-footer{text-align:center;padding:60px 20px;color:var(--muted)}
-button{
- background:var(--gold);color:#111;border:0;padding:12px 25px;
- border-radius:5px;font-family:inherit;font-weight:bold;cursor:pointer
-}
-@media(max-width:600px){
- nav{gap:10px}nav a{font-size:11px}
- section{padding:45px 0}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="بوابة الأبحاث الفكرية: نظرية البجعة السوداء ونظرية التغافل — إعداد عبد الله الحرشاوي (أبو أواب الحرشاوي).">
+  <title>اختيار البحث | أبو أواب الحرشاوي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #08090b;
+      --panel: #11151e;
+      --border: #273042;
+      --gold: #d6ad60;
+      --text: #eef1f6;
+      --muted: #a3adc2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(circle at top, #171d2b 0%, var(--bg) 65%);
+      color: var(--text);
+      font-family: "Cairo", system-ui, sans-serif;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 780px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-family: "Amiri", serif;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: var(--gold);
+    }
+    .author {
+      margin: 8px 0 28px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-align: right;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--gold);
+      border: 1px solid rgba(214, 173, 96, 0.4);
+      border-radius: 999px;
+      padding: 3px 12px;
+      margin-bottom: 14px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.35rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+  </style>
 </head>
 <body>
+  <main class="wrap">
+    <h1>اختر البحث الذي تريد قراءته</h1>
+    <p class="author">إعداد وتقديم: عبد الله الحرشاوي (أبو أواب الحرشاوي)</p>
 
-<header>
- <div class="hero">
-  <div class="label">دراسة فلسفية وفكرية مستقلة</div>
-  <h1>نظرية التغافل<br>رغم معرفة الحقيقة</h1>
-  <p>
-   قراءة في الوعي الإنساني، وإدارة المعرفة، والصمت الاختياري،
-   والقدرة على تجاوز ما ندركه دون أن ننكره.
-  </p>
-  <div class="author">
-   إعداد وبحث الباحث<br>
-   <strong>أبو أبواب الحرشاوي</strong>
-  </div>
- </div>
-</header>
+    <section class="cards" aria-label="قائمة الأبحاث">
+      <a class="card" href="black-swan.html">
+        <span class="tag">البحث الأول</span>
+        <h2>نظرية البجعة السوداء</h2>
+        <p>قراءة الدراسة والملخص التحليلي حول الأحداث النادرة عالية التأثير.</p>
+      </a>
 
-<nav>
- <a href="#intro">المقدمة</a>
- <a href="#concept">المفهوم</a>
- <a href="#foundations">الأسس</a>
- <a href="#dimensions">الأبعاد</a>
- <a href="#types">الأنواع</a>
- <a href="#criticism">النقد</a>
- <a href="#conclusion">الخاتمة</a>
-</nav>
-
-<main>
-
-<section id="intro">
- <h2>01 — مقدمة البحث</h2>
- <p>
- يعيش الإنسان وسط عالم مليء بالمواقف والتناقضات والعلاقات الإنسانية
- التي تكشف له في كثير من الأحيان حقائق قد لا يرغب في مواجهتها.
- وقد يكتشف حقيقة تصرف معين، أو يدرك نوايا شخص ما، أو ينتبه إلى
- تناقض واضح في سلوك الآخرين، لكنه يختار ألا يُظهر معرفته.
- </p>
- <p>
- من هنا تنطلق هذه الدراسة من فكرة أساسية تتمثل في أن الإنسان
- لا يحتاج دائماً إلى إظهار كل ما يعرفه، وأن الوعي بالحقيقة
- لا يفرض بالضرورة الدخول في مواجهة معها.
- </p>
- <div class="quote">
-  «ليس كل ما تعرفه يستحق أن تعلنه، وليس كل حقيقة تستحق أن تتحول إلى معركة».
- </div>
- <p>
- وتبحث هذه الدراسة في التغافل بوصفه سلوكاً واعياً يقوم على إدراك
- الحقيقة مع اختيار عدم التفاعل معها في بعض الظروف، مع ضرورة
- التمييز بين الحكمة في التغافل والتنازل عن الحقوق.
- </p>
-</section>
-
-<section id="concept">
- <h2>02 — تحديد مفهوم النظرية</h2>
- <h3>ما المقصود بالتغافل رغم معرفة الحقيقة؟</h3>
- <p>
- نقصد به في هذا البحث: موقفاً إرادياً يتخذه الإنسان عندما يكون
- مدركاً لحقيقة معينة، لكنه يختار عدم إظهار معرفته بها أو عدم
- الدخول في مواجهة بشأنها، بناءً على تقدير واعٍ لطبيعة الموقف
- ونتائجه المحتملة.
- </p>
- <p>
- ولا يعني هذا السلوك إنكار الحقيقة أو العجز عن اكتشافها، بل
- يعني الفصل بين امتلاك المعرفة وضرورة التصرف بناءً عليها.
- </p>
- <div class="cards">
-  <div class="card"><div class="number">01</div><h3>المعرفة</h3><p>إدراك حقيقة الموقف وفهم ما يجري.</p></div>
-  <div class="card"><div class="number">02</div><h3>الوعي</h3><p>تقدير أهمية الحقيقة وآثار إعلانها.</p></div>
-  <div class="card"><div class="number">03</div><h3>الاختيار</h3><p>اتخاذ قرار واعٍ بشأن المواجهة أو الصمت.</p></div>
-  <div class="card"><div class="number">04</div><h3>التحكم</h3><p>عدم السماح لكل موقف باستنزاف الطاقة النفسية.</p></div>
- </div>
-</section>
-
-<section id="foundations">
- <h2>03 — الأسس الفكرية</h2>
- <h3>أولاً: الفصل بين المعرفة ورد الفعل</h3>
- <p>
- ليس ضرورياً أن يؤدي اكتشاف الحقيقة إلى رد فعل فوري.
- فالإنسان الواعي يستطيع أن يعرف، ويفهم، ثم يختار الوقت
- والطريقة المناسبة للتصرف.
- </p>
- <h3>ثانياً: الاقتصاد النفسي</h3>
- <p>
- الدخول في كل نقاش أو مواجهة قد يستنزف الوقت والطاقة،
- ولذلك يمكن أن يكون التغافل وسيلة لحماية الاستقرار النفسي
- عندما تكون المواجهة بلا جدوى حقيقية.
- </p>
- <h3>ثالثاً: أولوية النتائج على الانفعالات</h3>
- <p>
- يقوم التغافل الواعي على عدم جعل الانفعال اللحظي أساساً
- للقرار، بل النظر إلى النتائج البعيدة قبل اتخاذ الموقف.
- </p>
- <h3>رابعاً: استقلال الوعي عن تصرفات الآخرين</h3>
- <p>
- يستطيع الإنسان أن يدرك أخطاء الآخرين دون أن يسمح لها
- بأن تتحكم باستقراره أو تحدد سلوكه بالكامل.
- </p>
-</section>
-
-<section id="dimensions">
- <h2>04 — الأبعاد الإنسانية والنفسية</h2>
- <div class="cards">
-  <div class="card">
-   <h3>البعد النفسي</h3>
-   <p>الحد من الاستنزاف العاطفي وتجنب ردود الفعل المتسرعة.</p>
-  </div>
-  <div class="card">
-   <h3>البعد الاجتماعي</h3>
-   <p>الحفاظ على العلاقات التي يمكن إصلاحها دون صراعات غير ضرورية.</p>
-  </div>
-  <div class="card">
-   <h3>البعد الأخلاقي</h3>
-   <p>ضبط اللسان، وتجنب التشهير، واختيار الأسلوب المناسب في التعامل.</p>
-  </div>
-  <div class="card">
-   <h3>البعد المعرفي</h3>
-   <p>التمييز بين معرفة الحقيقة وامتلاك الحكمة اللازمة للتعامل معها.</p>
-  </div>
- </div>
-</section>
-
-<section id="types">
- <h2>05 — أنواع التغافل</h2>
- <h3>1. التغافل الحكيم</h3>
- <p>اختيار الصمت عندما تكون المواجهة غير ضرورية ولا يترتب على الصمت ضرر.</p>
- <h3>2. التغافل المؤقت</h3>
- <p>تأجيل المواجهة إلى حين توفر ظروف أفضل للحوار أو اتخاذ القرار.</p>
- <h3>3. التغافل الوقائي</h3>
- <p>عدم الانجرار إلى الاستفزازات والمواقف التي تهدف إلى استنزاف الإنسان.</p>
- <h3>4. التغافل السلبي</h3>
- <p>تجاهل الأخطاء والاعتداءات رغم القدرة على وضع حد لها، وهو ما قد يؤدي إلى تراكم الضرر.</p>
-</section>
-
-<section id="criticism">
- <h2>06 — حدود النظرية وإشكالاتها</h2>
- <p>
- لا يمكن اعتبار التغافل حلاً صالحاً لكل المواقف. فهناك حالات
- يكون فيها الصمت تنازلاً عن حق مشروع، أو مساهمة غير مباشرة
- في استمرار الظلم أو الاعتداء.
- </p>
- <table>
-  <tr><th>الموقف</th><th>التصرف الأنسب</th></tr>
-  <tr><td>استفزاز عابر</td><td>التغافل عند عدم وجود ضرر</td></tr>
-  <tr><td>سوء فهم</td><td>الحوار والتوضيح</td></tr>
-  <tr><td>تكرار الإساءة</td><td>وضع حدود واضحة</td></tr>
-  <tr><td>اعتداء على الحقوق</td><td>المواجهة وطلب الإنصاف</td></tr>
- </table>
- <div class="quote">
-  التغافل حكمة عندما يحمي الإنسان من معركة لا تستحق،
-  لكنه يصبح ضعفاً عندما يمنعه من الدفاع عن حقه.
- </div>
-</section>
-
-<section id="conclusion">
- <h2>07 — الخاتمة</h2>
- <p>
- خلصت هذه الدراسة إلى أن التغافل رغم معرفة الحقيقة يمكن
- النظر إليه باعتباره اختياراً واعياً في إدارة المواقف الإنسانية،
- لا باعتباره جهلاً أو عجزاً عن الإدراك.
- </p>
- <p>
- إن امتلاك الإنسان للحقيقة لا يلزمه بأن يحول كل معرفة إلى
- مواجهة، كما أن الصمت لا يعني دائماً الرضا أو الخضوع.
- فالقيمة الحقيقية تكمن في القدرة على التمييز بين المواقف
- التي تستحق التجاوز والمواقف التي تتطلب موقفاً واضحاً.
- </p>
- <div class="quote">
-  «أن تعرف الحقيقة شيء، وأن تعرف متى تتكلم ومتى تصمت
-  شيء آخر تماماً».
- </div>
- <p class="highlight">التغافل ليس غياباً للوعي، بل قد يكون نتيجة من نتائجه.</p>
-</section>
-
-<section>
- <h2>بيانات الدراسة</h2>
- <p>عنوان البحث: نظرية التغافل رغم معرفة الحقيقة.</p>
- <p>طبيعة العمل: دراسة فكرية تحليلية مستقلة.</p>
- <p>إعداد وبحث: أبو أبواب الحرشاوي.</p>
- <p>ملاحظة منهجية: هذا تصور بحثي مقترح، وليس نظرية علمية مثبتة أو معتمدة أكاديمياً.</p>
- <button onclick="window.print()">طباعة البحث / حفظ PDF</button>
-</section>
-
-</main>
-
-<footer>
- <div style="color:#d6ad60;font-size:24px">نظرية التغافل رغم معرفة الحقيقة</div>
- <p>بحث وإعداد الباحث أبو أبواب الحرشاوي</p>
- <p>جميع الحقوق الفكرية محفوظة © 2026</p>
-</footer>
-
+      <a class="card" href="research-2.html">
+        <span class="tag">البحث الثاني</span>
+        <h2>نظرية التغافل</h2>
+        <p>دراسة فكرية حول التغافل وأبعاده المعرفية والسلوكية.</p>
+      </a>
+    </section>
+  </main>
 </body>
 </html>
+
 
 
