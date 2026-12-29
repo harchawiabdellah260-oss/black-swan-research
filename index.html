@@ -4,346 +4,276 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>نظرية البجعة السوداء | بحث وإعداد الباحث أبو أواب الحرشاوي</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700;900&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
-
+<title>نظرية التغافل | دراسة فكرية</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
- --black:#08090b;--panel:#111317;--gold:#c6a45b;
- --gold2:#f0d99a;--white:#eee9df;--muted:#aaa49a;
+ --gold:#d6ad60;
+ --dark:#080a0f;
+ --panel:#11151e;
+ --muted:#a7a7ad;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--black);color:var(--white);font-family:'Cairo',sans-serif;line-height:1.9}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 20% 10%,#49381730,transparent 40%),radial-gradient(ellipse at 90% 60%,#252c3b30,transparent 45%)}
-a{color:inherit;text-decoration:none}
-.gold{color:var(--gold2)}
-.english{font-family:'Cormorant Garamond',serif;direction:ltr}
-.topbar{position:fixed;top:0;width:100%;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:#08090bdc;border-bottom:1px solid #c6a45b35;backdrop-filter:blur(12px)}
-.brand{font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:23px}
-.menu{display:flex;gap:18px;font-size:12px;color:var(--muted)}
-.menu a:hover{color:var(--gold2)}
-.progress{position:fixed;top:0;right:0;height:3px;background:var(--gold);z-index:30;width:0}
-.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 20px 70px;position:relative;overflow:hidden;background:linear-gradient(#08090b30,#08090b),url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2000&q=85') center/cover}
-.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,transparent 10%,#08090be8 90%)}
-.hero-content{position:relative;z-index:2;max-width:900px}
-.eyebrow{letter-spacing:5px;color:var(--gold2);font-size:12px}
-.hero h1{font-family:'Amiri',serif;font-size:clamp(55px,10vw,110px);line-height:1.35;margin:15px 0;color:#fff;text-shadow:0 0 35px #c6a45b55}
-.hero p{max-width:650px;margin:15px auto;color:#d0c9bd;font-size:17px}
-.hero-bird{font-size:95px;filter:drop-shadow(0 0 20px #c6a45b70);animation:float 5s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-18px) rotate(-3deg)}}
-.gold-line{width:100px;height:1px;background:var(--gold);margin:25px auto}
-.btn{display:inline-block;border:1px solid var(--gold);padding:12px 27px;color:var(--gold2);margin-top:25px;transition:.3s;cursor:pointer;background:transparent;font:inherit}
-.btn:hover{background:var(--gold);color:#08090b}
-.author{
- margin:30px auto 15px;padding:17px 30px;max-width:520px;
- border:1px solid #c6a45b80;background:linear-gradient(135deg,#17140dce,#090a0dcc);
- box-shadow:0 0 35px #c6a45b18;position:relative
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+ margin:0;background:var(--dark);color:#eee;
+ font-family:'Cairo',sans-serif;line-height:2;
 }
-.author:before,.author:after{content:"✦";position:absolute;color:var(--gold);font-size:15px;top:50%;transform:translateY(-50%)}
-.author:before{right:12px}.author:after{left:12px}
-.author-label{font-size:11px;color:#b7a174;letter-spacing:3px}
-.author-name{font-family:'Amiri',serif;font-size:28px;color:var(--gold2);font-weight:bold;line-height:1.6}
-section{padding:100px 8%;scroll-margin-top:65px}
-.section-head{text-align:center;margin-bottom:45px}
-.kicker{color:var(--gold);font-size:12px;letter-spacing:3px}
-h2{font-family:'Amiri',serif;font-size:clamp(32px,5vw,53px);margin:8px 0}
-.subtitle{color:var(--muted);max-width:700px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-.card{background:linear-gradient(145deg,#17191e,#0d0f12);border:1px solid #c6a45b35;padding:25px;position:relative;transition:.3s;overflow:hidden}
+header{
+ min-height:100vh;display:flex;align-items:center;
+ justify-content:center;text-align:center;padding:40px 20px;
+ background:radial-gradient(ellipse at center,#22202a 0%,#080a0f 65%);
+ position:relative;overflow:hidden;
+}
+header:before{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(transparent 95%,#d6ad6020);
+ pointer-events:none;
+}
+.hero{position:relative;max-width:950px}
+.label{color:var(--gold);letter-spacing:5px;font-size:13px}
+h1{
+ font-family:'Amiri',serif;font-size:clamp(42px,8vw,85px);
+ line-height:1.5;color:var(--gold);margin:20px 0;
+}
+.hero p{font-size:19px;color:#c5c5c9}
+.author{margin-top:45px;border-top:1px solid #66512d;
+ display:inline-block;padding:18px 35px;color:var(--gold)}
+nav{
+ position:sticky;top:0;z-index:10;background:#080a0fee;
+ border-bottom:1px solid #302819;padding:12px;
+ display:flex;justify-content:center;flex-wrap:wrap;gap:20px;
+ backdrop-filter:blur(12px)
+}
+nav a{color:#ccc;text-decoration:none;font-size:13px}
+nav a:hover{color:var(--gold)}
+main{max-width:1050px;margin:auto;padding:35px 22px}
+section{padding:75px 0;border-bottom:1px solid #292929}
+h2{
+ font-family:'Amiri',serif;color:var(--gold);
+ font-size:36px;margin-bottom:25px;
+}
+h3{color:var(--gold);font-size:20px}
+p{color:#c5c5c9;font-size:17px}
+.quote{
+ margin:30px 0;padding:25px;
+ border-right:4px solid var(--gold);
+ background:linear-gradient(90deg,#151923,#191711);
+ font-family:'Amiri',serif;font-size:25px;color:#e8d5ad;
+}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{
+ background:var(--panel);padding:24px;border:1px solid #292929;
+ border-radius:12px;transition:.3s;
+}
 .card:hover{transform:translateY(-6px);border-color:var(--gold)}
-.card:before{content:"";position:absolute;top:0;right:0;width:50px;height:2px;background:var(--gold)}
-.card .number{font-family:'Cormorant Garamond';font-size:42px;color:var(--gold)}
-.card h3{color:var(--gold2);margin:4px 0 10px}
-.card p{color:#c1bbb1;font-size:14px;margin:0}
-.parchment{background:#d9c49b;color:#282116;padding:35px;font-family:'Amiri',serif;font-size:19px;line-height:2.2;box-shadow:inset 0 0 45px #71552b40,0 15px 45px #0008;border:8px double #9c7845;position:relative}
-.parchment:before{content:"RESEARCH • MANUSCRIPT • STUDY";display:block;font:11px 'Cormorant Garamond';letter-spacing:3px;direction:ltr;text-align:center;color:#74552e;margin-bottom:20px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.photo{min-height:350px;background-size:cover;background-position:center;border:1px solid #c6a45b70;filter:grayscale(40%)}
-.quote{border-right:3px solid var(--gold);padding:18px 25px;color:var(--gold2);font-family:'Amiri';font-size:25px;margin:30px 0}
-.dark-section{background:#0e1014;border-block:1px solid #c6a45b20}
-.timeline{max-width:800px;margin:auto}
-.event{display:grid;grid-template-columns:100px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid #ffffff17}
-.year{color:var(--gold);font-family:'Cormorant Garamond';font-size:27px}
-.event p{color:var(--muted);margin:4px 0}
-.chart{height:240px;display:flex;align-items:end;gap:8px;padding:20px;border-bottom:1px solid var(--gold);background:#08090b}
-.bar{flex:1;background:linear-gradient(#d8b76c,#6d5223);min-height:4px;position:relative}
-.bar span{position:absolute;bottom:-32px;right:0;left:0;text-align:center;font-size:10px;color:var(--muted)}
-.bar:nth-child(1){height:8%}.bar:nth-child(2){height:12%}.bar:nth-child(3){height:15%}.bar:nth-child(4){height:20%}.bar:nth-child(5){height:18%}.bar:nth-child(6){height:28%}.bar:nth-child(7){height:95%;background:linear-gradient(#d84d43,#6d2222)}.bar:nth-child(8){height:22%}.bar:nth-child(9){height:15%}.bar:nth-child(10){height:10%}
-.note{font-size:12px;color:var(--muted);margin-top:45px}
-.quiz{max-width:760px;margin:auto;background:#13161b;border:1px solid #c6a45b50;padding:30px}
-.question{font-size:19px;color:var(--gold2);margin-bottom:20px}
-.option{display:block;width:100%;text-align:right;padding:13px 16px;margin:10px 0;background:#1b1e24;border:1px solid #ffffff20;color:#eee;font:inherit;cursor:pointer;transition:.2s}
-.option:hover{border-color:var(--gold)}
-.option.correct{background:#173b2b;border-color:#4bb57c}
-.option.wrong{background:#451f20;border-color:#c45b5b}
-#feedback{margin-top:20px;color:var(--gold2)}
-footer{text-align:center;padding:65px 20px;border-top:1px solid #c6a45b40;color:var(--muted)}
-footer strong{color:var(--gold2)}
-.footer-author{font-family:'Amiri',serif;font-size:30px;color:var(--gold2);display:block;margin:10px 0}
-@media(max-width:700px){.menu{display:none}.two{grid-template-columns:1fr}section{padding:75px 6%}.event{grid-template-columns:75px 1fr}.parchment{padding:20px}.author-name{font-size:24px}}
+.number{color:var(--gold);font-size:30px;font-weight:bold}
+.highlight{color:var(--gold);font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:25px 0}
+td,th{padding:15px;border:1px solid #39332a;text-align:right}
+th{background:#292216;color:var(--gold)}
+td{color:#ccc}
+footer{text-align:center;padding:60px 20px;color:var(--muted)}
+button{
+ background:var(--gold);color:#111;border:0;padding:12px 25px;
+ border-radius:5px;font-family:inherit;font-weight:bold;cursor:pointer
+}
+@media(max-width:600px){
+ nav{gap:10px}nav a{font-size:11px}
+ section{padding:45px 0}
+}
 </style>
 </head>
-
 <body>
-<div class="progress" id="progress"></div>
 
-<header class="topbar">
- <div class="brand">THE BLACK SWAN</div>
- <nav class="menu">
-  <a href="#intro">المقدمة</a>
-  <a href="#theory">النظرية</a>
-  <a href="#history">التاريخ</a>
-  <a href="#examples">الأمثلة</a>
-  <a href="#quiz">اختبر نفسك</a>
- </nav>
+<header>
+ <div class="hero">
+  <div class="label">دراسة فلسفية وفكرية مستقلة</div>
+  <h1>نظرية التغافل<br>رغم معرفة الحقيقة</h1>
+  <p>
+   قراءة في الوعي الإنساني، وإدارة المعرفة، والصمت الاختياري،
+   والقدرة على تجاوز ما ندركه دون أن ننكره.
+  </p>
+  <div class="author">
+   إعداد وبحث الباحث<br>
+   <strong>أبو أبواب الحرشاوي</strong>
+  </div>
+ </div>
 </header>
 
+<nav>
+ <a href="#intro">المقدمة</a>
+ <a href="#concept">المفهوم</a>
+ <a href="#foundations">الأسس</a>
+ <a href="#dimensions">الأبعاد</a>
+ <a href="#types">الأنواع</a>
+ <a href="#criticism">النقد</a>
+ <a href="#conclusion">الخاتمة</a>
+</nav>
+
 <main>
-<section class="hero" id="intro">
- <div class="hero-content">
-  <div class="eyebrow english">A STUDY OF UNCERTAINTY</div>
-  <div class="hero-bird">🦢</div>
-  <h1>نظرية البجعة السوداء</h1>
-  <div class="english gold" style="font-size:30px">THE BLACK SWAN THEORY</div>
-  <div class="gold-line"></div>
 
-  <div class="author">
-   <div class="author-label">بحث وإعداد</div>
-   <div class="author-name">الباحث أبو أواب الحرشاوي</div>
-  </div>
+<section id="intro">
+ <h2>01 — مقدمة البحث</h2>
+ <p>
+ يعيش الإنسان وسط عالم مليء بالمواقف والتناقضات والعلاقات الإنسانية
+ التي تكشف له في كثير من الأحيان حقائق قد لا يرغب في مواجهتها.
+ وقد يكتشف حقيقة تصرف معين، أو يدرك نوايا شخص ما، أو ينتبه إلى
+ تناقض واضح في سلوك الآخرين، لكنه يختار ألا يُظهر معرفته.
+ </p>
+ <p>
+ من هنا تنطلق هذه الدراسة من فكرة أساسية تتمثل في أن الإنسان
+ لا يحتاج دائماً إلى إظهار كل ما يعرفه، وأن الوعي بالحقيقة
+ لا يفرض بالضرورة الدخول في مواجهة معها.
+ </p>
+ <div class="quote">
+  «ليس كل ما تعرفه يستحق أن تعلنه، وليس كل حقيقة تستحق أن تتحول إلى معركة».
+ </div>
+ <p>
+ وتبحث هذه الدراسة في التغافل بوصفه سلوكاً واعياً يقوم على إدراك
+ الحقيقة مع اختيار عدم التفاعل معها في بعض الظروف، مع ضرورة
+ التمييز بين الحكمة في التغافل والتنازل عن الحقوق.
+ </p>
+</section>
 
-  <p>كيف يمكن لحدث نادر وغير متوقع أن يغيّر العالم بأكمله؟ ولماذا نفهم الكوارث بعد وقوعها أكثر مما نستطيع توقعها قبل حدوثها؟</p>
-  <a class="btn" href="#theory">اكتشف النظرية ↓</a>
+<section id="concept">
+ <h2>02 — تحديد مفهوم النظرية</h2>
+ <h3>ما المقصود بالتغافل رغم معرفة الحقيقة؟</h3>
+ <p>
+ نقصد به في هذا البحث: موقفاً إرادياً يتخذه الإنسان عندما يكون
+ مدركاً لحقيقة معينة، لكنه يختار عدم إظهار معرفته بها أو عدم
+ الدخول في مواجهة بشأنها، بناءً على تقدير واعٍ لطبيعة الموقف
+ ونتائجه المحتملة.
+ </p>
+ <p>
+ ولا يعني هذا السلوك إنكار الحقيقة أو العجز عن اكتشافها، بل
+ يعني الفصل بين امتلاك المعرفة وضرورة التصرف بناءً عليها.
+ </p>
+ <div class="cards">
+  <div class="card"><div class="number">01</div><h3>المعرفة</h3><p>إدراك حقيقة الموقف وفهم ما يجري.</p></div>
+  <div class="card"><div class="number">02</div><h3>الوعي</h3><p>تقدير أهمية الحقيقة وآثار إعلانها.</p></div>
+  <div class="card"><div class="number">03</div><h3>الاختيار</h3><p>اتخاذ قرار واعٍ بشأن المواجهة أو الصمت.</p></div>
+  <div class="card"><div class="number">04</div><h3>التحكم</h3><p>عدم السماح لكل موقف باستنزاف الطاقة النفسية.</p></div>
  </div>
 </section>
 
-<section id="theory">
- <div class="section-head">
-  <div class="kicker">01 — THE CONCEPT</div>
-  <h2>ما هي نظرية البجعة السوداء؟</h2>
-  <p class="subtitle">إطار فكري لفهم الأحداث النادرة ذات التأثير الكبير، وحدود قدرتنا على التنبؤ بالمستقبل.</p>
- </div>
- <div class="two">
-  <div>
-   <p>تصف نظرية البجعة السوداء أحداثاً تبدو خارج توقعاتنا المعتادة، ويكون لها أثر بالغ، ثم نبدأ بعد وقوعها في اختراع تفسيرات تجعلها تبدو وكأنها كانت متوقعة.</p>
-   <p>وتُستخدم النظرية في التفكير في المخاطر والاقتصاد والسياسة والتاريخ والأنظمة المعقدة.</p>
-   <div class="quote">«إن ما لا نعرفه قد يكون أكثر أهمية مما نعرفه»</div>
-   <p class="note">هذه صياغة تلخيصية للفكرة وليست اقتباساً حرفياً.</p>
-  </div>
-  <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=1000&q=85')"></div>
- </div>
+<section id="foundations">
+ <h2>03 — الأسس الفكرية</h2>
+ <h3>أولاً: الفصل بين المعرفة ورد الفعل</h3>
+ <p>
+ ليس ضرورياً أن يؤدي اكتشاف الحقيقة إلى رد فعل فوري.
+ فالإنسان الواعي يستطيع أن يعرف، ويفهم، ثم يختار الوقت
+ والطريقة المناسبة للتصرف.
+ </p>
+ <h3>ثانياً: الاقتصاد النفسي</h3>
+ <p>
+ الدخول في كل نقاش أو مواجهة قد يستنزف الوقت والطاقة،
+ ولذلك يمكن أن يكون التغافل وسيلة لحماية الاستقرار النفسي
+ عندما تكون المواجهة بلا جدوى حقيقية.
+ </p>
+ <h3>ثالثاً: أولوية النتائج على الانفعالات</h3>
+ <p>
+ يقوم التغافل الواعي على عدم جعل الانفعال اللحظي أساساً
+ للقرار، بل النظر إلى النتائج البعيدة قبل اتخاذ الموقف.
+ </p>
+ <h3>رابعاً: استقلال الوعي عن تصرفات الآخرين</h3>
+ <p>
+ يستطيع الإنسان أن يدرك أخطاء الآخرين دون أن يسمح لها
+ بأن تتحكم باستقراره أو تحدد سلوكه بالكامل.
+ </p>
 </section>
 
-<section class="dark-section">
- <div class="section-head">
-  <div class="kicker">02 — THE ORIGIN</div>
-  <h2>لماذا سُمّيت بالبجعة السوداء؟</h2>
- </div>
- <div class="two">
-  <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1000&q=85')"></div>
-  <div class="parchment">
-   قبل اكتشاف البجع الأسود في أستراليا، كان الأوروبيون يستعملون وجود البجع الأبيض وحده باعتباره دليلاً على أن جميع البجع أبيض.
-   <br>لكن ظهور بجعة سوداء واحدة كان كافياً لإسقاط الاعتقاد العام.
-   <br><strong>الدرس:</strong> ملاحظاتنا السابقة، مهما كثرت، لا تضمن أن المستقبل سيكرر الماضي.
-  </div>
- </div>
-</section>
-
-<section id="three">
- <div class="section-head">
-  <div class="kicker">03 — THE THREE ATTRIBUTES</div>
-  <h2>الخصائص الثلاث للبجعة السوداء</h2>
-  <p class="subtitle">يقوم الحدث النموذجي على ثلاثة عناصر مترابطة.</p>
- </div>
- <div class="grid">
-  <article class="card"><div class="number">01</div><h3>الندرة وعدم التوقع</h3><p>يقع الحدث خارج نطاق التوقعات المعتادة، أو لا يدخل في النماذج التي يعتمد عليها الناس لفهم العالم.</p></article>
-  <article class="card"><div class="number">02</div><h3>الأثر الهائل</h3><p>لا يكون مجرد حادث عابر؛ بل يترك نتائج كبيرة اقتصادياً أو سياسياً أو اجتماعياً أو تكنولوجياً.</p></article>
-  <article class="card"><div class="number">03</div><h3>التفسير بعد وقوعه</h3><p>بعد حدوثه، يعيد الناس ترتيب الأحداث الماضية ليصنعوا قصة تبدو منطقية، وكأنهم كانوا قادرين على توقعه.</p></article>
- </div>
-</section>
-
-<section id="history" class="dark-section">
- <div class="section-head">
-  <div class="kicker">04 — HISTORICAL CONTEXT</div>
-  <h2>محطات تاريخية غيّرت العالم</h2>
-  <p class="subtitle">أمثلة تعليمية على أحداث ذات آثار واسعة، وقد يختلف تصنيفها بحسب زاوية التحليل.</p>
- </div>
- <div class="timeline">
-  <div class="event"><div class="year">1989</div><div><strong>سقوط جدار برلين</strong><p>تحول سياسي كبير أعاد تشكيل المشهد الأوروبي ونهاية مرحلة من الحرب الباردة.</p></div></div>
-  <div class="event"><div class="year">2001</div><div><strong>هجمات 11 سبتمبر</strong><p>حدث ذو أثر عالمي واسع على السياسة والأمن والعلاقات الدولية.</p></div></div>
-  <div class="event"><div class="year">2008</div><div><strong>الأزمة المالية العالمية</strong><p>كشفت هشاشة أجزاء من النظام المالي وترابط المؤسسات والأسواق.</p></div></div>
-  <div class="event"><div class="year">2020</div><div><strong>جائحة كوفيد-19</strong><p>أثرت في الصحة العامة والاقتصاد والتعليم وسلاسل الإمداد عالمياً.</p></div></div>
- </div>
- <p class="note">هذه أمثلة تعليمية شائعة وليست حكماً نهائياً بأن جميعها تحقق شروط النظرية بالدرجة نفسها.</p>
-</section>
-
-<section id="examples">
- <div class="section-head">
-  <div class="kicker">05 — THE IMPACT</div>
-  <h2>كيف يصنع حدث واحد أثراً هائلاً؟</h2>
- </div>
- <div class="two">
-  <div>
-   <h3 class="gold">من حدث صغير إلى نتيجة ضخمة</h3>
-   <p>في الأنظمة المعقدة والمترابطة، قد يؤدي اضطراب محدود في نقطة حساسة إلى سلسلة من النتائج المتتابعة. فالمشكلة لا تكمن دائماً في حجم البداية، بل في طبيعة النظام الذي يستقبلها.</p>
-   <p>مثال توضيحي: تعطل عنصر أساسي في سلسلة إمداد قد يؤثر في مصانع، ثم في الأسواق، ثم في المستهلكين.</p>
+<section id="dimensions">
+ <h2>04 — الأبعاد الإنسانية والنفسية</h2>
+ <div class="cards">
+  <div class="card">
+   <h3>البعد النفسي</h3>
+   <p>الحد من الاستنزاف العاطفي وتجنب ردود الفعل المتسرعة.</p>
   </div>
   <div class="card">
-   <div class="english gold" style="text-align:center">ILLUSTRATIVE IMPACT</div>
-   <div class="chart">
-    <div class="bar"><span>1</span></div><div class="bar"><span>2</span></div><div class="bar"><span>3</span></div><div class="bar"><span>4</span></div><div class="bar"><span>5</span></div><div class="bar"><span>6</span></div><div class="bar"><span>7</span></div><div class="bar"><span>8</span></div><div class="bar"><span>9</span></div><div class="bar"><span>10</span></div>
-   </div>
-   <p class="note">رسم تخيلي يشرح تضخم الأثر، وليس بيانات إحصائية حقيقية.</p>
+   <h3>البعد الاجتماعي</h3>
+   <p>الحفاظ على العلاقات التي يمكن إصلاحها دون صراعات غير ضرورية.</p>
+  </div>
+  <div class="card">
+   <h3>البعد الأخلاقي</h3>
+   <p>ضبط اللسان، وتجنب التشهير، واختيار الأسلوب المناسب في التعامل.</p>
+  </div>
+  <div class="card">
+   <h3>البعد المعرفي</h3>
+   <p>التمييز بين معرفة الحقيقة وامتلاك الحكمة اللازمة للتعامل معها.</p>
   </div>
  </div>
 </section>
 
-<section class="dark-section">
- <div class="section-head">
-  <div class="kicker">06 — HUMAN PSYCHOLOGY</div>
-  <h2>لماذا نعجز عن توقع المفاجآت؟</h2>
+<section id="types">
+ <h2>05 — أنواع التغافل</h2>
+ <h3>1. التغافل الحكيم</h3>
+ <p>اختيار الصمت عندما تكون المواجهة غير ضرورية ولا يترتب على الصمت ضرر.</p>
+ <h3>2. التغافل المؤقت</h3>
+ <p>تأجيل المواجهة إلى حين توفر ظروف أفضل للحوار أو اتخاذ القرار.</p>
+ <h3>3. التغافل الوقائي</h3>
+ <p>عدم الانجرار إلى الاستفزازات والمواقف التي تهدف إلى استنزاف الإنسان.</p>
+ <h3>4. التغافل السلبي</h3>
+ <p>تجاهل الأخطاء والاعتداءات رغم القدرة على وضع حد لها، وهو ما قد يؤدي إلى تراكم الضرر.</p>
+</section>
+
+<section id="criticism">
+ <h2>06 — حدود النظرية وإشكالاتها</h2>
+ <p>
+ لا يمكن اعتبار التغافل حلاً صالحاً لكل المواقف. فهناك حالات
+ يكون فيها الصمت تنازلاً عن حق مشروع، أو مساهمة غير مباشرة
+ في استمرار الظلم أو الاعتداء.
+ </p>
+ <table>
+  <tr><th>الموقف</th><th>التصرف الأنسب</th></tr>
+  <tr><td>استفزاز عابر</td><td>التغافل عند عدم وجود ضرر</td></tr>
+  <tr><td>سوء فهم</td><td>الحوار والتوضيح</td></tr>
+  <tr><td>تكرار الإساءة</td><td>وضع حدود واضحة</td></tr>
+  <tr><td>اعتداء على الحقوق</td><td>المواجهة وطلب الإنصاف</td></tr>
+ </table>
+ <div class="quote">
+  التغافل حكمة عندما يحمي الإنسان من معركة لا تستحق،
+  لكنه يصبح ضعفاً عندما يمنعه من الدفاع عن حقه.
  </div>
- <div class="grid">
-  <div class="card"><h3>وهم المعرفة</h3><p>نعتقد أحياناً أن فهمنا للماضي يعني امتلاكنا فهماً كافياً للمستقبل.</p></div>
-  <div class="card"><h3>الانحياز التأكيدي</h3><p>نبحث عن الأدلة التي تؤيد اعتقاداتنا، ونتجاهل ما يناقضها.</p></div>
-  <div class="card"><h3>مغالطة الإدراك بأثر رجعي</h3><p>بعد وقوع الحدث، نشعر أنه كان واضحاً ومتوقعاً منذ البداية.</p></div>
-  <div class="card"><h3>الثقة الزائدة</h3><p>نمنح توقعاتنا درجة من اليقين أكبر مما تستحقه المعطيات.</p></div>
+</section>
+
+<section id="conclusion">
+ <h2>07 — الخاتمة</h2>
+ <p>
+ خلصت هذه الدراسة إلى أن التغافل رغم معرفة الحقيقة يمكن
+ النظر إليه باعتباره اختياراً واعياً في إدارة المواقف الإنسانية،
+ لا باعتباره جهلاً أو عجزاً عن الإدراك.
+ </p>
+ <p>
+ إن امتلاك الإنسان للحقيقة لا يلزمه بأن يحول كل معرفة إلى
+ مواجهة، كما أن الصمت لا يعني دائماً الرضا أو الخضوع.
+ فالقيمة الحقيقية تكمن في القدرة على التمييز بين المواقف
+ التي تستحق التجاوز والمواقف التي تتطلب موقفاً واضحاً.
+ </p>
+ <div class="quote">
+  «أن تعرف الحقيقة شيء، وأن تعرف متى تتكلم ومتى تصمت
+  شيء آخر تماماً».
  </div>
+ <p class="highlight">التغافل ليس غياباً للوعي، بل قد يكون نتيجة من نتائجه.</p>
 </section>
 
 <section>
- <div class="section-head">
-  <div class="kicker">07 — BEYOND PREDICTION</div>
-  <h2>هل يمكن الاستعداد للبجعة السوداء؟</h2>
-  <p class="subtitle">الفكرة ليست أن نتنبأ بكل شيء، بل أن نبني أنظمة تستطيع تحمل ما لم نتوقعه.</p>
- </div>
- <div class="parchment">
-  <strong>مبادئ عملية للاستعداد:</strong><br>
-  ١. تجنب الاعتماد الكامل على مصدر واحد للدخل أو الإمداد.<br>
-  ٢. احتفظ بهامش أمان مالي وتشغيلي مناسب.<br>
-  ٣. اختبر أسوأ السيناريوهات المعقولة.<br>
-  ٤. لا تخلط بين غياب الدليل على الخطر وغياب الخطر نفسه.<br>
-  ٥. نوّع الخيارات والبدائل.<br>
-  ٦. اجعل نظامك قادراً على التكيف والتعلم.<br><br>
-  <strong>الفكرة المركزية:</strong> ليس ضرورياً أن تعرف متى تأتي الصدمة، لكن يمكنك تقليل هشاشتك أمامها.
- </div>
+ <h2>بيانات الدراسة</h2>
+ <p>عنوان البحث: نظرية التغافل رغم معرفة الحقيقة.</p>
+ <p>طبيعة العمل: دراسة فكرية تحليلية مستقلة.</p>
+ <p>إعداد وبحث: أبو أبواب الحرشاوي.</p>
+ <p>ملاحظة منهجية: هذا تصور بحثي مقترح، وليس نظرية علمية مثبتة أو معتمدة أكاديمياً.</p>
+ <button onclick="window.print()">طباعة البحث / حفظ PDF</button>
 </section>
 
-<section>
- <div class="section-head">
-  <div class="kicker">08 — IMPORTANT DISTINCTION</div>
-  <h2>البجعة السوداء ليست مجرد حدث نادر</h2>
- </div>
- <div class="grid">
-  <div class="card"><h3>حدث نادر معروف</h3><p>قد يكون احتمال وقوعه منخفضاً، لكنه معروف ومأخوذ في الحسبان، مثل عاصفة موسمية في منطقة معروفة.</p></div>
-  <div class="card"><h3>البجعة السوداء</h3><p>حدث خارج التوقعات المعتادة، ذو تأثير كبير، ويُعاد تفسيره بعد وقوعه.</p></div>
- </div>
- <div class="quote">الفرق ليس في الندرة وحدها، بل في اجتماع عدم التوقع والأثر الكبير والتفسير اللاحق.</div>
-</section>
-
-<section id="quiz" class="dark-section">
- <div class="section-head">
-  <div class="kicker">09 — KNOWLEDGE TEST</div>
-  <h2>اختبر فهمك للنظرية</h2>
-  <p class="subtitle">أجب عن الأسئلة لمعرفة مدى استيعابك للأفكار الأساسية.</p>
- </div>
- <div class="quiz">
-  <div id="qnumber" class="gold">السؤال 1 من 4</div>
-  <div class="question" id="question"></div>
-  <div id="options"></div>
-  <div id="feedback"></div>
-  <button class="btn" id="next" onclick="nextQuestion()" style="display:none">السؤال التالي ←</button>
-  <div id="score" style="margin-top:20px;color:var(--gold2)"></div>
- </div>
-</section>
-
-<section>
- <div class="section-head">
-  <div class="kicker">10 — FINAL REFLECTION</div>
-  <h2>الخلاصة</h2>
- </div>
- <div class="parchment">
-  نظرية البجعة السوداء تذكرنا بأن العالم أكثر تعقيداً مما تصوره نماذجنا البسيطة. وأن التاريخ لا يسير دائماً وفق الخطط والتوقعات. وقد تكون الأحداث التي لا نضعها في حساباتنا هي الأكثر تأثيراً في مسار حياتنا ومجتمعاتنا.
-  <br><br>
-  الحكمة ليست في ادعاء معرفة المستقبل، بل في إدراك حدود معرفتنا، والاستعداد لما قد يفاجئنا.
- </div>
-</section>
 </main>
 
 <footer>
- <div class="english gold" style="font-size:28px">THE BLACK SWAN</div>
- <p>بحث وإعداد الباحث</p>
- <strong class="footer-author">أبو أواب الحرشاوي</strong>
- <div class="gold-line"></div>
- <p>دراسة في عالم الاحتمالات والمخاطر والمجهول</p>
+ <div style="color:#d6ad60;font-size:24px">نظرية التغافل رغم معرفة الحقيقة</div>
+ <p>بحث وإعداد الباحث أبو أبواب الحرشاوي</p>
+ <p>جميع الحقوق الفكرية محفوظة © 2026</p>
 </footer>
 
-<script>
-const questions=[
- {q:"ما الخصيصة الأولى للبجعة السوداء؟",a:["أنها تحدث كل يوم","أنها غير متوقعة وفق التصورات المعتادة","أنها لا تترك أي أثر"],c:1,why:"الحدث النموذجي يقع خارج التوقعات المعتادة."},
- {q:"ما المقصود بالتفسير بأثر رجعي؟",a:["توقع الحدث قبل وقوعه","نسيان الحدث","جعل الحدث يبدو مفهوماً ومتوقعاً بعد وقوعه"],c:2,why:"بعد الحدث نعيد ترتيب الماضي ونصنع قصة تبدو واضحة."},
- {q:"ما الفكرة المركزية في النظرية؟",a:["كل شيء قابل للتنبؤ","الأحداث النادرة قد تحمل آثاراً هائلة","الماضي يكرر نفسه دائماً"],c:1,why:"الأحداث غير المتوقعة قد تغير مسار العالم."},
- {q:"ما أفضل موقف عملي تجاه الأحداث غير المتوقعة؟",a:["الاعتقاد أننا نستطيع توقع كل شيء","بناء أنظمة مرنة وتقليل الهشاشة","تجاهل المخاطر"],c:1,why:"الاستعداد والمرونة أهم من ادعاء التنبؤ بكل شيء."}
-];
-let current=0,score=0,answered=false;
-
-function render(){
- answered=false;
- const q=questions[current];
- document.getElementById('qnumber').textContent=`السؤال ${current+1} من ${questions.length}`;
- document.getElementById('question').textContent=q.q;
- document.getElementById('feedback').textContent='';
- document.getElementById('next').style.display='none';
- document.getElementById('score').textContent='';
- const box=document.getElementById('options');
- box.innerHTML='';
- q.a.forEach((answer,i)=>{
-  const b=document.createElement('button');
-  b.className='option';
-  b.textContent=answer;
-  b.onclick=()=>choose(i,b);
-  box.appendChild(b);
- });
-}
-function choose(i,button){
- if(answered)return;
- answered=true;
- const q=questions[current];
- const buttons=document.querySelectorAll('.option');
- buttons[q.c].classList.add('correct');
- if(i===q.c){
-  score++;
-  document.getElementById('feedback').textContent='✓ إجابة صحيحة! '+q.why;
- }else{
-  button.classList.add('wrong');
-  document.getElementById('feedback').textContent='✕ ليست الإجابة الصحيحة. '+q.why;
- }
- document.getElementById('next').style.display='inline-block';
-}
-function nextQuestion(){
- current++;
- if(current<questions.length){render();return;}
- document.getElementById('qnumber').textContent='اكتمل الاختبار';
- document.getElementById('question').textContent='لقد أنهيت الاختبار!';
- document.getElementById('options').innerHTML='';
- document.getElementById('feedback').textContent='نتيجتك: '+score+' من '+questions.length;
- document.getElementById('next').textContent='إعادة الاختبار';
- document.getElementById('next').onclick=()=>{
-  current=0;score=0;
-  document.getElementById('next').textContent='السؤال التالي ←';
-  document.getElementById('next').onclick=nextQuestion;
-  render();
- };
-}
-render();
-
-window.addEventListener('scroll',()=>{
- const total=document.documentElement.scrollHeight-innerHeight;
- document.getElementById('progress').style.width=(scrollY/total*100)+'%';
-});
-</script>
 </body>
 </html>
+
 
