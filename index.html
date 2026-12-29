@@ -1,106 +1,413 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="بوابة الأبحاث الفكرية: نظرية البجعة السوداء ونظرية التغافل — إعداد عبد الله الحرشاوي (أبو أواب الحرشاوي).">
-  <title>اختيار البحث | أبو أواب الحرشاوي</title>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #08090b;
-      --panel: #11151e;
-      --border: #273042;
-      --gold: #d6ad60;
-      --text: #eef1f6;
-      --muted: #a3adc2;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: radial-gradient(circle at top, #171d2b 0%, var(--bg) 65%);
-      color: var(--text);
-      font-family: "Cairo", system-ui, sans-serif;
-    }
-    .wrap {
-      width: 100%;
-      max-width: 780px;
-      text-align: center;
-    }
-    h1 {
-      margin: 0;
-      font-family: "Amiri", serif;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      color: var(--gold);
-    }
-    .author {
-      margin: 8px 0 28px;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      display: block;
-      text-decoration: none;
-      color: inherit;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-      text-align: right;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--gold);
-    }
-    .tag {
-      display: inline-block;
-      font-size: 0.8rem;
-      color: var(--gold);
-      border: 1px solid rgba(214, 173, 96, 0.4);
-      border-radius: 999px;
-      padding: 3px 12px;
-      margin-bottom: 14px;
-    }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 1.35rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.6;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نظرية القطيع | عبدالله الحرشاوي</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#090a0e;color:#eee;font-family:Cairo,sans-serif;line-height:2}
+:root{--gold:#d8b46c;--red:#bd3939;--panel:#171820}
+header{
+ min-height:90vh;display:grid;place-items:center;text-align:center;
+ padding:30px;background:radial-gradient(circle,#392020,#090a0e 70%);
+}
+.hero{max-width:950px}
+h1{font: bold clamp(50px,9vw,95px) Amiri;color:var(--gold);line-height:1.5}
+h2{font: bold 35px Amiri;color:var(--gold)}
+h3{color:var(--gold)}
+p{color:#c8c8cc}
+nav{position:sticky;top:0;background:#090a0ef2;z-index:10;display:flex;justify-content:center;gap:17px;flex-wrap:wrap;padding:12px;border-bottom:1px solid #453727}
+nav a{color:#ddd;text-decoration:none;font-size:12px}
+nav a:hover{color:var(--gold)}
+main{max-width:1100px;margin:auto;padding:25px}
+section{padding:55px 0;border-bottom:1px solid #292929}
+.eyebrow{color:var(--red);letter-spacing:4px}
+.author{display:inline-block;border:1px solid var(--gold);padding:15px 35px;color:var(--gold);margin-top:25px}
+.quote{padding:25px;background:#1b1516;border-right:4px solid var(--red);font:24px Amiri;color:#efd6a9;margin:25px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid #39343a;padding:20px;border-radius:10px;transition:.3s}
+.card:hover{border-color:var(--gold);transform:translateY(-5px)}
+.art{width:100%;height:190px;display:block;margin:auto;border-radius:8px;background:#101116}
+.tag{color:var(--red);font-size:12px;letter-spacing:2px}
+button{background:var(--gold);color:#17120b;border:0;padding:12px 22px;border-radius:5px;cursor:pointer;font-family:inherit;font-weight:bold;margin:5px}
+button:hover{background:#f4d89f}
+button:disabled{opacity:.4}
+.testbox{background:#15161d;border:1px solid #53442d;padding:25px;border-radius:10px;margin:20px 0}
+.option{display:block;width:100%;text-align:right;background:#24242c;color:white;border:1px solid #444;margin:10px 0;padding:13px;font-family:inherit;cursor:pointer}
+.option.selected{border-color:var(--gold);background:#392c20}
+.bar{height:8px;background:#333;margin:15px 0}
+.bar div{height:100%;width:0;background:var(--gold);transition:.4s}
+.result{display:none;padding:25px;text-align:center;border:1px solid var(--gold);margin-top:20px}
+input{padding:13px;width:100%;background:#101116;border:1px solid #695537;color:white;font:inherit;margin:10px 0}
+footer{text-align:center;padding:40px;color:#999}
+@media(max-width:600px){nav{gap:8px}nav a{font-size:10px}main{padding:15px}}
+</style>
 </head>
 <body>
-  <main class="wrap">
-    <h1>اختر البحث الذي تريد قراءته</h1>
-    <p class="author">إعداد وتقديم: عبد الله الحرشاوي (أبو أواب الحرشاوي)</p>
 
-    <section class="cards" aria-label="قائمة الأبحاث">
-      <a class="card" href="black-swan.html">
-        <span class="tag">البحث الأول</span>
-        <h2>نظرية البجعة السوداء</h2>
-        <p>قراءة الدراسة والملخص التحليلي حول الأحداث النادرة عالية التأثير.</p>
-      </a>
+<header>
+ <div class="hero">
+  <div class="eyebrow">RESEARCH PROJECT // 2026</div>
+  <h1>نظرية القطيع</h1>
+  <p style="font-size:20px">حين يتنازل الفرد عن تفكيره لصالح الجماعة</p>
+  <p>دراسة فكرية في سيكولوجية الجماعات والامتثال الاجتماعي.</p>
+  <div class="author">إعداد وبحث الباحث<br><strong>أبو أبواب الحرشاوي</strong></div>
+  <p style="margin-top:40px;color:var(--gold)">اكتشف الفكرة • اختبر تفكيرك • احصل على شهادتك</p>
+ </div>
+</header>
 
-      <a class="card" href="research-2.html">
-        <span class="tag">البحث الثاني</span>
-        <h2>نظرية التغافل</h2>
-        <p>دراسة فكرية حول التغافل وأبعاده المعرفية والسلوكية.</p>
-      </a>
-    </section>
-  </main>
+<nav>
+<a href="#intro">المقدمة</a>
+<a href="#images">الصور</a>
+<a href="#theory">النظرية</a>
+<a href="#experiments">التجارب</a>
+<a href="#test">الاختبار</a>
+<a href="#challenge">التحدي</a>
+<a href="#certificate">الشهادة</a>
+</nav>
+
+<main>
+
+<section id="intro">
+<div class="tag">CHAPTER 01</div>
+<h2>مقدمة البحث</h2>
+<p>
+لماذا يتبع الإنسان الآخرين حتى عندما يشك في صحة ما يفعلونه؟
+ولماذا يصبح رأي الجماعة أحياناً أقوى من صوت العقل الفردي؟
+تطرح هذه الأسئلة إشكالية العلاقة بين الفرد والجماعة، وتكشف
+عن أهمية دراسة الامتثال الاجتماعي والتفكير النقدي.
+</p>
+<div class="quote">«ليس كل طريق يسلكه الجميع طريقاً صحيحاً، وليس كل رأي شائع حقيقة».</div>
+</section>
+
+<section id="images">
+<div class="tag">VISUAL ANALYSIS</div>
+<h2>صور تعبيرية: سيكولوجية القطيع</h2>
+<div class="grid">
+
+<div class="card">
+<svg class="art" viewBox="0 0 300 190">
+<rect width="300" height="190" fill="#101116"/>
+<g fill="#bd3939">
+<circle cx="45" cy="65" r="15"/><circle cx="90" cy="55" r="15"/>
+<circle cx="135" cy="65" r="15"/><circle cx="180" cy="55" r="15"/>
+<circle cx="225" cy="65" r="15"/><circle cx="270" cy="65" r="15"/>
+</g>
+<g fill="#888">
+<path d="M25 85h40v65H25zM70 75h40v75H70zM115 85h40v65h-40zM160 75h40v75h-40zM205 85h40v65h-40zM250 85h40v65h-40z"/>
+</g>
+<text x="150" y="178" text-anchor="middle" fill="#d8b46c" font-size="12">THE HERD</text>
+</svg>
+<h3>قوة الجماعة</h3>
+<p>عندما يتحول الفرد إلى جزء من مجموعة تتحكم في اتجاه تفكيره.</p>
+</div>
+
+<div class="card">
+<svg class="art" viewBox="0 0 300 190">
+<rect width="300" height="190" fill="#101116"/>
+<g fill="#777">
+<circle cx="55" cy="65" r="17"/><circle cx="100" cy="65" r="17"/>
+<circle cx="145" cy="65" r="17"/><circle cx="190" cy="65" r="17"/>
+<circle cx="235" cy="65" r="17"/>
+</g>
+<g fill="#777"><path d="M30 90h50v65H30zM75 90h50v65H75zM120 90h50v65h-50zM165 90h50v65h-50zM210 90h50v65h-50z"/></g>
+<path d="M145 45V15" stroke="#d8b46c" stroke-width="3"/>
+<path d="M135 25l10-12 10 12" fill="none" stroke="#d8b46c" stroke-width="3"/>
+<text x="150" y="178" fill="#d8b46c" text-anchor="middle" font-size="12">ONE DIRECTION</text>
+</svg>
+<h3>التفكير الموحد</h3>
+<p>حين يصبح الاختلاف أمراً غير مرغوب فيه داخل المجموعة.</p>
+</div>
+
+<div class="card">
+<svg class="art" viewBox="0 0 300 190">
+<rect width="300" height="190" fill="#101116"/>
+<circle cx="150" cy="75" r="42" fill="#d8b46c"/>
+<path d="M125 72h50M150 47v50M132 56l36 36M168 56l-36 36" stroke="#111" stroke-width="4"/>
+<path d="M150 120L110 170M150 120L190 170" stroke="#d8b46c" stroke-width="8"/>
+<g fill="#bd3939"><circle cx="45" cy="40" r="10"/><circle cx="255" cy="40" r="10"/></g>
+<text x="150" y="185" fill="#d8b46c" text-anchor="middle" font-size="12">THINK INDEPENDENTLY</text>
+</svg>
+<h3>العقل المستقل</h3>
+<p>قدرة الإنسان على التفكير والتقييم بعيداً عن ضغط الأغلبية.</p>
+</div>
+
+<div class="card">
+<svg class="art" viewBox="0 0 300 190">
+<rect width="300" height="190" fill="#101116"/>
+<path d="M35 70L130 45 150 100 55 125zM265 70L170 45 150 100 245 125z" fill="none" stroke="#bd3939" stroke-width="5"/>
+<path d="M150 25v125" stroke="#d8b46c" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M115 90l35 40 35-40" fill="none" stroke="#d8b46c" stroke-width="6"/>
+<text x="150" y="177" fill="#d8b46c" text-anchor="middle" font-size="12">BREAK THE CHAINS</text>
+</svg>
+<h3>التحرر الفكري</h3>
+<p>الخروج من دائرة التبعية والاعتماد على الدليل.</p>
+</div>
+
+</div>
+</section>
+
+<section id="theory">
+<div class="tag">CHAPTER 02</div>
+<h2>مفهوم عقلية القطيع</h2>
+<p>
+عقلية القطيع تعبير شائع لوصف ميل الأفراد إلى تبني مواقف
+الجماعة أو تقليد سلوكها دون تقييم مستقل كافٍ.
+وترتبط هذه الظاهرة بمفاهيم علمية مثل الامتثال الاجتماعي
+والتأثير المعلوماتي والتفكير الجماعي.
+</p>
+<h3>الأسباب الرئيسية</h3>
+<div class="grid">
+<div class="card"><h3>الخوف من الرفض</h3><p>الرغبة في الحصول على قبول الجماعة.</p></div>
+<div class="card"><h3>ضغط الأغلبية</h3><p>التأثر بكثرة المؤيدين لرأي معين.</p></div>
+<div class="card"><h3>الخوف والغموض</h3><p>البحث عن الأمان في قرارات الآخرين.</p></div>
+<div class="card"><h3>ضعف التحقق</h3><p>تبني المعلومات دون فحص مصادرها.</p></div>
+</div>
+</section>
+
+<section id="experiments">
+<div class="tag">CHAPTER 03</div>
+<h2>تجارب علمية مشهورة</h2>
+<div class="card">
+<h3>تجربة سولومون آش</h3>
+<p>بحثت تجربة آش في تأثير إجابات الأغلبية على أحكام الأفراد في مقارنة أطوال الخطوط، وأظهرت أن ضغط المجموعة قد يدفع البعض إلى إعطاء إجابة مخالفة لما يرونه.</p>
+</div>
+<div class="card">
+<h3>التفكير الجماعي — إرفينغ جانيس</h3>
+<p>درس جانيس كيف يمكن للرغبة في الانسجام داخل المجموعة أن تقلل من النقد المستقل وتؤثر في جودة القرارات.</p>
+</div>
+<div class="card">
+<h3>الطاعة للسلطة — ستانلي ميلغرام</h3>
+<p>بحث ميلغرام في تأثير السلطة على سلوك الأفراد، وهو موضوع مرتبط بالتأثير الاجتماعي لكنه يختلف عن الامتثال للأغلبية.</p>
+</div>
+</section>
+
+<section id="test">
+<div class="tag">INTERACTIVE TEST 01</div>
+<h2>اختبار الاستقلال الفكري</h2>
+<p>أجب عن الأسئلة السبعة، واكتشف النمط الذي تعكسه إجاباتك.</p>
+<div class="testbox">
+<div id="counter">السؤال 1 من 7</div>
+<div class="bar"><div id="progress"></div></div>
+<h3 id="question"></h3>
+<div id="answers"></div>
+<button id="next" onclick="next()" disabled>التالي ←</button>
+<div class="result" id="result"></div>
+</div>
+</section>
+
+<section id="challenge">
+<div class="tag">INTERACTIVE TEST 02</div>
+<h2>تحدي كسر القطيع</h2>
+<p>ثلاثة مواقف إضافية لاختبار قدرتك على مقاومة ضغط الجماعة.</p>
+<div class="testbox" id="challengeBox">
+<h3 id="challengeQuestion"></h3>
+<div id="challengeAnswers"></div>
+<div id="challengeFeedback"></div>
+<p id="challengeCounter">التحدي 1 من 3</p>
+</div>
+</section>
+
+<section id="certificate">
+<div class="tag">CERTIFICATE CENTER</div>
+<h2>مركز الشهادات والجوائز</h2>
+<div class="card" style="text-align:center">
+<div style="font-size:55px">🏆</div>
+<h3>شهادة العقل المستقل</h3>
+<p>أكمل الاختبار الرئيسي وتحديات كسر القطيع الثلاثة لتحصل على شهادتك الشخصية.</p>
+<input id="participant" placeholder="اكتب اسمك الكامل هنا">
+<div id="completion">الاختبار الرئيسي: لم يكتمل | التحديات: 0/3</div>
+<br>
+<button onclick="certificate()">🎓 احصل على شهادتك</button>
+<p style="font-size:12px">شهادة مشاركة افتراضية تثقيفية وليست اعتماداً أكاديمياً.</p>
+</div>
+</section>
+
+<section>
+<div class="quote">
+«فكر بنفسك، تحقق بنفسك، ولا تجعل شعبية الفكرة بديلاً عن صحتها».
+</div>
+<p style="text-align:center;color:var(--gold)">بحث وإعداد الباحث: أبو أبواب الحرشاوي</p>
+</section>
+
+</main>
+
+<footer>
+THE HERD MINDSET — RESEARCH PROJECT<br>
+© 2026 | أبو أبواب الحرشاوي
+</footer>
+
+<script>
+const qs=[
+["إذا خالفك جميع أصدقائك في رأي تؤمن به، ماذا تفعل؟",
+["أغير رأيي مباشرة","أراجع الأدلة وأعبر عن موقفي","أوافقهم حتى لا أكون مختلفاً"],[0,2,0]],
+["هل كثرة المؤيدين دليل على صحة الفكرة؟",
+["نعم دائماً","لا، يجب فحص الأدلة","غالباً"],[0,2,1]],
+["انتشر خبر مثير في مواقع التواصل، ماذا تفعل؟",
+["أنشره مباشرة","أتحقق من مصدره","أصدقه بسبب انتشاره"],[0,2,0]],
+["هل تغير رأيك أحياناً لتجنب انتقاد الآخرين؟",
+["دائماً","أحياناً","نادراً"],[0,1,2]],
+["عندما يختلف معك شخص، ماذا تفعل؟",
+["أستمع إلى حججه","أرفض الاستماع","أهاجمه"],[2,0,0]],
+["إذا ظهر دليل يناقض اعتقادك؟",
+["أراجع اعتقادي","أتجاهل الدليل","أرفضه مباشرة"],[2,0,0]],
+["ما الذي يجب أن يقود قراراتك؟",
+["رأي الأغلبية","الخوف من الرفض","العقل والأدلة والقيم"],[0,0,2]]
+];
+let index=0,score=0,selected=null,mainDone=false;
+let challengeIndex=0,challengeScore=0,challengeDone=false;
+
+function render(){
+ let q=qs[index];
+ document.getElementById('counter').textContent=`السؤال ${index+1} من 7`;
+ document.getElementById('progress').style.width=(index/7*100)+'%';
+ document.getElementById('question').textContent=q[0];
+ let a=document.getElementById('answers');a.innerHTML='';
+ selected=null;document.getElementById('next').disabled=true;
+ q[1].forEach((v,i)=>{
+  let b=document.createElement('button');
+  b.className='option';b.textContent=v;
+  b.onclick=()=>{
+   selected=i;
+   document.querySelectorAll('.option').forEach(x=>x.classList.remove('selected'));
+   b.classList.add('selected');
+   document.getElementById('next').disabled=false;
+  };
+  a.appendChild(b);
+ });
+}
+function next(){
+ if(selected===null)return;
+ score+=qs[index][2][selected];
+ index++;
+ if(index<qs.length){render();return;}
+ mainDone=true;
+ let percent=Math.round(score/14*100);
+ let title=percent>=80?'مفكر مستقل بدرجة مرتفعة':
+ percent>=55?'تمتلك استقلالية فكرية متوسطة':
+ 'تحتاج إلى تقوية التفكير النقدي';
+ document.getElementById('question').textContent='اكتمل الاختبار!';
+ document.getElementById('answers').innerHTML='';
+ document.getElementById('next').style.display='none';
+ document.getElementById('progress').style.width='100%';
+ let r=document.getElementById('result');
+ r.style.display='block';
+ r.innerHTML=`<div style="font-size:45px">🧠</div>
+ <h2>${percent}%</h2><h3>${title}</h3>
+ <p>نتيجة تثقيفية تقريبية وليست تشخيصاً نفسياً.</p>`;
+ update();
+}
+render();
+
+const challenges=[
+["جميع أصدقائك صدقوا خبراً، لكن لا يوجد مصدر موثوق.",["أنشره معهم","أتحقق من مصدره أولاً","أصدقه لأنهم كثيرون"],1],
+["المجموعة كلها تسخر من شخص يخالف رأيها.",["أشاركهم السخرية","أفكر في حجته وأحترم اختلافه","أرفض كل رأيه"],1],
+["شخص مشهور أعلن فكرة دون أدلة.",["أصدقها بسبب شهرته","أنتظر الأدلة وأتحقق","أتبع رأي جمهوره"],1]
+];
+function showChallenge(){
+ let c=challenges[challengeIndex];
+ document.getElementById('challengeQuestion').textContent=c[0];
+ document.getElementById('challengeCounter').textContent=`التحدي ${challengeIndex+1} من 3`;
+ let a=document.getElementById('challengeAnswers');a.innerHTML='';
+ document.getElementById('challengeFeedback').innerHTML='';
+ c[1].forEach((v,i)=>{
+  let b=document.createElement('button');
+  b.className='option';b.textContent=v;
+  b.onclick=()=>{
+   a.querySelectorAll('button').forEach(x=>x.disabled=true);
+   let ok=i===c[2];
+   if(ok)challengeScore++;
+   document.getElementById('challengeFeedback').innerHTML=
+   `<p style="color:${ok?'#72db9a':'#e77a7a'}">${ok?'✓ إجابة جيدة!':'✕ حاول مراجعة الفكرة والأدلة.'}</p>`;
+   setTimeout(()=>{
+    challengeIndex++;
+    if(challengeIndex<3)showChallenge();
+    else{
+     challengeDone=true;
+     document.getElementById('challengeQuestion').textContent='اكتملت جميع التحديات!';
+     document.getElementById('challengeCounter').textContent=`نتيجتك: ${challengeScore} من 3`;
+     a.innerHTML='';
+     update();
+    }
+   },900);
+  };
+  a.appendChild(b);
+ });
+}
+showChallenge();
+
+function update(){
+ document.getElementById('completion').textContent=
+ `الاختبار الرئيسي: ${mainDone?'مكتمل':'لم يكتمل'} | التحديات: ${challengeDone?'3/3':challengeIndex+'/3'}`;
+}
+function certificate(){
+ let name=document.getElementById('participant').value.trim();
+ if(!name){alert('المرجو كتابة اسم المشارك أولاً');return;}
+ if(!mainDone||!challengeDone){
+  alert('أكمل الاختبار الرئيسي والتحديات الثلاثة أولاً.');return;
+ }
+ let date=new Date().toLocaleDateString('ar-MA');
+ let id='HERD-'+Date.now().toString().slice(-8);
+ let w=window.open('','_blank');
+ if(!w){alert('اسمح بفتح النوافذ المنبثقة في المتصفح ثم حاول مجدداً.');return;}
+ w.document.write(`<!DOCTYPE html>
+ <html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+ <title>شهادة إتمام الاختبار</title>
+ <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+ <style>
+ *{box-sizing:border-box}
+ body{margin:0;background:#eee;padding:25px;font-family:Cairo,sans-serif}
+ .paper{
+ background:#fffdf7;color:#252019;max-width:950px;min-height:650px;
+ margin:auto;padding:45px;text-align:center;border:12px double #b08b4e;
+ outline:2px solid #b08b4e;outline-offset:-22px;
+ position:relative;
+ }
+ .small{color:#98743e;letter-spacing:3px}
+ h1{font: bold 55px Amiri;color:#9b743c;margin:20px}
+ h2{font: bold 33px Amiri;color:#8a6534}
+ .name{font: bold 37px Amiri;color:#222;border-bottom:2px solid #b08b4e;display:inline-block;padding:8px 35px;margin:15px}
+ .medal{font-size:65px}
+ p{font-size:17px;line-height:2}
+ .issuer{margin-top:45px;border-top:1px solid #b08b4e;display:inline-block;padding:12px 40px}
+ .id{font-size:12px;color:#777;margin-top:20px}
+ button{background:#9b743c;color:white;border:0;padding:12px 25px;font-size:16px;cursor:pointer;margin:20px}
+ @media print{
+ @page{size:A4 landscape;margin:10mm}
+ body{background:white;padding:0}
+ .paper{min-height:175mm;width:100%;max-width:none}
+ button{display:none}
+ }
+ </style></head><body>
+ <div class="paper">
+ <div class="small">CERTIFICATE OF COMPLETION</div>
+ <div class="medal">🏆</div>
+ <h1>شهادة إتمام الاختبار</h1>
+ <p>تُمنح هذه الشهادة بكل تقدير إلى</p>
+ <div class="name">${escapeHTML(name)}</div>
+ <p>تقديراً لإتمام اختبار الاستقلال الفكري وتحديات التفكير المستقل<br>
+ ضمن المشروع التثقيفي:</p>
+ <h2>نظرية القطيع</h2>
+ <p>حين يتنازل الفرد عن تفكيره لصالح الجماعة</p>
+ <p>نشهد بأن المشارك قد أتم الاختبارات التفاعلية بنجاح.</p>
+ <div class="issuer">
+ <p>مُنحت هذه الشهادة من طرف</p>
+ <h2>عبدالله الحرشاوي</h2>
+ <p>إشراف وإصدار الشهادة</p>
+ </div>
+ <div class="id">رقم الشهادة: ${id} | تاريخ الإصدار: ${date}</div>
+ </div>
+ <center><button onclick="window.print()">طباعة / حفظ PDF</button></center>
+ </body></html>`);
+ w.document.close();
+}
+function escapeHTML(s){
+ return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+</script>
 </body>
 </html>
 
