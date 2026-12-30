@@ -6,458 +6,139 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>الحرية في الإسلام | عبدالله الحرشاوي</title>
-
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap');
 
 :root{
- --gold:#d8b56d;
- --gold2:#f5dfaa;
- --dark:#080b10;
- --panel:#111923;
- --text:#f3eee3;
- --muted:#aaa;
+ --gold:#d8b56d;--gold2:#f5dfaa;--dark:#080b10;
+ --panel:#111923;--text:#f3eee3;--muted:#aaa;
 }
-
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-
-body{
- margin:0;
- background:var(--dark);
- color:var(--text);
- font-family:'Cairo',sans-serif;
- line-height:1.9;
-}
-
+body{margin:0;background:var(--dark);color:var(--text);font-family:'Cairo',sans-serif;line-height:1.9}
 button,input{font-family:inherit}
 button{cursor:pointer}
-
 header{
- position:sticky;
- top:0;
- z-index:20;
- background:rgba(8,11,16,.96);
- backdrop-filter:blur(12px);
- border-bottom:1px solid #b58c4938;
- padding:12px 5%;
- display:flex;
- align-items:center;
- justify-content:space-between;
- gap:15px;
+ position:sticky;top:0;z-index:20;background:rgba(8,11,16,.96);
+ backdrop-filter:blur(12px);border-bottom:1px solid #b58c4938;
+ padding:12px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;
 }
-
-.logo{
- font-family:'Amiri',serif;
- color:var(--gold);
- font-size:25px;
- font-weight:bold;
-}
-
+.logo{font-family:'Amiri',serif;color:var(--gold);font-size:25px;font-weight:bold}
 nav{display:flex;gap:8px;flex-wrap:wrap}
-
 nav button,.btn{
- background:transparent;
- color:var(--text);
- border:1px solid #b58c4960;
- padding:8px 15px;
- border-radius:8px;
- transition:.25s;
+ background:transparent;color:var(--text);border:1px solid #b58c4960;
+ padding:8px 15px;border-radius:8px;transition:.25s;
 }
-
-nav button:hover,.btn:hover{
- background:var(--gold);
- color:#111;
-}
-
-main{
- max-width:1100px;
- margin:auto;
- padding:30px 20px;
-}
-
+nav button:hover,.btn:hover{background:var(--gold);color:#111}
+main{max-width:1100px;margin:auto;padding:30px 20px}
 .page{display:none;animation:fade .5s ease}
 .page.active{display:block}
-
-@keyframes fade{
- from{opacity:0;transform:translateY(12px)}
- to{opacity:1;transform:translateY(0)}
-}
-
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 .hero{
- min-height:78vh;
- display:flex;
- flex-direction:column;
- align-items:center;
- justify-content:center;
- text-align:center;
- position:relative;
- overflow:hidden;
- padding:45px 20px;
+ min-height:78vh;display:flex;flex-direction:column;align-items:center;
+ justify-content:center;text-align:center;position:relative;overflow:hidden;padding:45px 20px;
 }
-
 .hero:before,.hero:after{
- content:"";
- position:absolute;
- border:1px solid #d8b56d30;
- width:390px;
- height:390px;
- border-radius:50%;
- animation:spin 35s linear infinite;
- pointer-events:none;
+ content:"";position:absolute;border:1px solid #d8b56d30;
+ width:390px;height:390px;border-radius:50%;animation:spin 35s linear infinite;pointer-events:none;
 }
-
-.hero:after{
- width:520px;
- height:520px;
- animation-direction:reverse;
-}
-
+.hero:after{width:520px;height:520px;animation-direction:reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
-
 .hero>*{position:relative;z-index:1}
-
-.eyebrow{
- color:var(--gold);
- letter-spacing:3px;
- font-size:14px;
-}
-
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:14px}
 h1{
- font-family:'Amiri',serif;
- color:var(--gold2);
- font-size:clamp(42px,8vw,78px);
- line-height:1.3;
- margin:15px 0;
- text-shadow:0 0 35px #d8b56d35;
+ font-family:'Amiri',serif;color:var(--gold2);font-size:clamp(42px,8vw,78px);
+ line-height:1.3;margin:15px 0;text-shadow:0 0 35px #d8b56d35;
 }
-
-.hero p{
- max-width:760px;
- color:#c6c3bc;
- font-size:18px;
-}
-
-.hero .lead{
- font-size:21px;
- color:var(--gold2);
- font-weight:700;
- margin:4px 0;
-}
-
-.hero .intro{
- font-size:16px;
- line-height:2;
- max-width:760px;
-}
-
+.hero p{max-width:760px;color:#c6c3bc;font-size:18px}
+.hero .lead{font-size:21px;color:var(--gold2);font-weight:700;margin:4px 0}
+.hero .intro{font-size:16px;line-height:2;max-width:760px}
 .gold-btn{
- background:linear-gradient(120deg,#b88a42,#f0d99d);
- color:#15120b;
- border:0;
- padding:13px 28px;
- border-radius:9px;
- font-weight:800;
- font-size:16px;
- margin:12px 5px;
- box-shadow:0 8px 30px #d8b56d25;
- transition:.25s;
+ background:linear-gradient(120deg,#b88a42,#f0d99d);color:#15120b;border:0;
+ padding:13px 28px;border-radius:9px;font-weight:800;font-size:16px;margin:12px 5px;
+ box-shadow:0 8px 30px #d8b56d25;transition:.25s;
 }
-
-.gold-btn:hover{
- transform:translateY(-3px);
- box-shadow:0 12px 35px #d8b56d45;
-}
-
-.section-title{
- font-family:'Amiri',serif;
- color:var(--gold2);
- font-size:34px;
- text-align:center;
- margin:15px 0 25px;
-}
-
-.subtitle{
- text-align:center;
- color:var(--muted);
- margin-top:-15px;
-}
-
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:17px;
- margin:25px 0;
-}
-
+.gold-btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #d8b56d45}
+.section-title{font-family:'Amiri',serif;color:var(--gold2);font-size:34px;text-align:center;margin:15px 0 25px}
+.subtitle{text-align:center;color:var(--muted);margin-top:-15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px;margin:25px 0}
 .card{
- background:linear-gradient(145deg,#151e2a,#0d131c);
- border:1px solid #d8b56d35;
- border-radius:14px;
- padding:22px;
- transition:.25s;
- cursor:pointer;
+ background:linear-gradient(145deg,#151e2a,#0d131c);border:1px solid #d8b56d35;
+ border-radius:14px;padding:22px;transition:.25s;cursor:pointer;
 }
-
-.card:hover{
- transform:translateY(-5px);
- border-color:var(--gold);
- box-shadow:0 10px 35px #0008;
-}
-
+.card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 10px 35px #0008}
 .card .number{color:var(--gold);font-size:14px}
-
-.card h3{
- font-family:'Amiri',serif;
- color:var(--gold2);
- font-size:23px;
- margin:8px 0;
-}
-
+.card h3{font-family:'Amiri',serif;color:var(--gold2);font-size:23px;margin:8px 0}
 .card p{color:#aaa;font-size:14px;margin:0}
-
-.progress-wrap{
- background:#222b35;
- height:8px;
- border-radius:20px;
- overflow:hidden;
- margin:15px 0;
-}
-
-.progress-bar{
- height:100%;
- width:0;
- background:linear-gradient(90deg,#a77932,#f3d99e);
- transition:.4s;
-}
-
-.progress-info{
- display:flex;
- justify-content:space-between;
- color:#bbb;
- font-size:13px;
-}
-
-.article{
- background:#111923;
- border:1px solid #d8b56d30;
- border-radius:15px;
- padding:clamp(20px,4vw,40px);
- margin:20px 0;
-}
-
-.article h2{
- font-family:'Amiri',serif;
- color:var(--gold2);
- font-size:29px;
-}
-
-.article h3{
- color:var(--gold);
- font-size:20px;
- margin-top:25px;
-}
-
+.progress-wrap{background:#222b35;height:8px;border-radius:20px;overflow:hidden;margin:15px 0}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,#a77932,#f3d99e);transition:.4s}
+.progress-info{display:flex;justify-content:space-between;color:#bbb;font-size:13px}
+.article{background:#111923;border:1px solid #d8b56d30;border-radius:15px;padding:clamp(20px,4vw,40px);margin:20px 0}
+.article h2{font-family:'Amiri',serif;color:var(--gold2);font-size:29px}
+.article h3{color:var(--gold);font-size:20px;margin-top:25px}
 .article p{color:#d0d0d0}
-
 .quote{
- border-right:3px solid var(--gold);
- padding:14px 20px;
- margin:22px 0;
- background:#d8b56d0c;
- color:#f1dfb7;
- font-family:'Amiri',serif;
- font-size:21px;
+ border-right:3px solid var(--gold);padding:14px 20px;margin:22px 0;
+ background:#d8b56d0c;color:#f1dfb7;font-family:'Amiri',serif;font-size:21px;
 }
-
-.quiz{
- background:#151d28;
- border:1px solid #d8b56d55;
- border-radius:14px;
- padding:25px;
- margin:25px 0;
-}
-
-.question{
- border-bottom:1px solid #ffffff15;
- padding:12px 0 20px;
- margin-bottom:15px;
-}
-
-.question h4{
- margin:0 0 12px;
- color:var(--gold2);
-}
-
-.option{
- display:block;
- padding:9px 13px;
- margin:7px 0;
- border:1px solid #ffffff20;
- border-radius:8px;
- cursor:pointer;
-}
-
-.option:hover{
- border-color:var(--gold);
- background:#d8b56d10;
-}
-
-.option input{
- margin-left:8px;
- accent-color:#d8b56d;
-}
-
-.feedback{
- margin-top:15px;
- font-weight:bold;
-}
-
-.actions{
- display:flex;
- justify-content:space-between;
- gap:10px;
- flex-wrap:wrap;
- margin:20px 0;
-}
-
+.quiz{background:#151d28;border:1px solid #d8b56d55;border-radius:14px;padding:25px;margin:25px 0}
+.question{border-bottom:1px solid #ffffff15;padding:12px 0 20px;margin-bottom:15px}
+.question h4{margin:0 0 12px;color:var(--gold2)}
+.option{display:block;padding:9px 13px;margin:7px 0;border:1px solid #ffffff20;border-radius:8px;cursor:pointer}
+.option:hover{border-color:var(--gold);background:#d8b56d10}
+.option input{margin-left:8px;accent-color:#d8b56d}
+.feedback{margin-top:15px;font-weight:bold}
+.actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:20px 0}
 .small{font-size:13px;color:#999}
-
-footer{
- text-align:center;
- border-top:1px solid #d8b56d30;
- padding:25px;
- color:#888;
- margin-top:50px;
-}
-
+footer{text-align:center;border-top:1px solid #d8b56d30;padding:25px;color:#888;margin-top:50px}
 .certificate{
- background:#f6f0df;
- color:#282014;
- border:12px double #b38a45;
- padding:35px;
- text-align:center;
- max-width:850px;
- margin:25px auto;
- outline:1px solid #b38a45;
- outline-offset:-20px;
+ background:#f6f0df;color:#282014;border:12px double #b38a45;
+ padding:35px;text-align:center;max-width:850px;margin:25px auto;outline:1px solid #b38a45;outline-offset:-20px;
 }
-
-.certificate h2{
- font-family:'Amiri',serif;
- font-size:42px;
- color:#805d25;
- margin:15px;
-}
-
+.certificate h2{font-family:'Amiri',serif;font-size:42px;color:#805d25;margin:15px}
 .certificate .cert-name{
- font-family:'Amiri',serif;
- font-size:34px;
- color:#805d25;
- border-bottom:1px solid #b38a45;
- display:inline-block;
- padding:0 30px;
- overflow-wrap:anywhere;
+ font-family:'Amiri',serif;font-size:34px;color:#805d25;
+ border-bottom:1px solid #b38a45;display:inline-block;padding:0 30px;overflow-wrap:anywhere;
 }
-
 .certificate p{color:#453b2b}
-
 .cert-seal{
- border:2px solid #a77a32;
- border-radius:50%;
- width:100px;
- height:100px;
- display:flex;
- align-items:center;
- justify-content:center;
- margin:20px auto;
- color:#805d25;
- font-weight:bold;
+ border:2px solid #a77a32;border-radius:50%;width:100px;height:100px;
+ display:flex;align-items:center;justify-content:center;margin:20px auto;color:#805d25;font-weight:bold;
 }
-
 .hidden{display:none!important}
-
 #toast{
- position:fixed;
- bottom:20px;
- left:50%;
- transform:translateX(-50%);
- background:#d8b56d;
- color:#15120b;
- padding:10px 20px;
- border-radius:8px;
- z-index:50;
- display:none;
- font-weight:bold;
- max-width:90%;
- text-align:center;
+ position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
+ background:#d8b56d;color:#15120b;padding:10px 20px;border-radius:8px;
+ z-index:50;display:none;font-weight:bold;max-width:90%;text-align:center;
 }
-
 .name-input{
- width:100%;
- padding:14px;
- margin:12px 0;
- background:#080b10;
- color:#fff;
- border:1px solid #d8b56d;
- border-radius:9px;
- font-size:17px;
- outline:none;
+ width:100%;padding:14px;margin:12px 0;background:#080b10;color:#fff;
+ border:1px solid #d8b56d;border-radius:9px;font-size:17px;outline:none;
 }
-
-.name-input:focus{
- border-color:#f5dfaa;
- box-shadow:0 0 12px #d8b56d40;
-}
-
+.name-input:focus{border-color:#f5dfaa;box-shadow:0 0 12px #d8b56d40}
 @media(max-width:650px){
- header{
-  align-items:flex-start;
-  flex-direction:column;
- }
+ header{align-items:flex-start;flex-direction:column}
  nav{width:100%}
- nav button{
-  font-size:12px;
-  padding:6px 9px;
- }
+ nav button{font-size:12px;padding:6px 9px}
  .hero{min-height:65vh}
  .certificate{padding:25px 15px}
  .certificate h2{font-size:32px}
  .certificate .cert-name{font-size:26px}
 }
-
 @media print{
  @page{size:A4 landscape;margin:10mm}
-
  body{background:white!important;color:black!important}
-
  body *{visibility:hidden!important}
-
- #certificatePage,
- #certificatePage *{
-  visibility:visible!important;
- }
-
- #certificatePage{
-  display:block!important;
-  position:absolute;
-  inset:0;
-  width:100%;
- }
-
+ #certificatePage,#certificatePage *{visibility:visible!important}
+ #certificatePage{display:block!important;position:absolute;inset:0;width:100%}
  #certificatePage .certificate{
-  display:block!important;
-  margin:0 auto;
-  border:12px double #b38a45;
-  -webkit-print-color-adjust:exact;
-  print-color-adjust:exact;
+  display:block!important;margin:0 auto;border:12px double #b38a45;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
  }
-
  #certificatePage .no-print{display:none!important}
 }
 </style>
 </head>
-
 <body>
 
 <header>
@@ -476,94 +157,50 @@ footer{
  <div class="hero">
   <div class="eyebrow">رحلة فكرية في معنى الإنسان</div>
   <h1>الحرية في الإسلام</h1>
-
   <p class="lead">ابحث عن الحقيقة… اختبر أفكارك… واكتشف معنى الحرية!</p>
-
-  <p class="intro">
-   رحلة فكرية تأخذك إلى أعماق المعرفة، حيث لا تكتفي بالقراءة،
-   بل تتأمل وتناقش وتختبر فهمك.
-  </p>
-
-  <p class="intro">
-   اجتز المحاور، وتحدَّ أفكارك، وأثبت ما اكتسبته من معرفة…
-   وفي نهاية الرحلة، احصل على شهادة إتمام معرفية تحمل اسمك.
-  </p>
-
+  <p class="intro">رحلة فكرية تأخذك إلى أعماق المعرفة، حيث لا تكتفي بالقراءة، بل تتأمل وتناقش وتختبر فهمك.</p>
+  <p class="intro">اجتز المحاور، وتحدَّ أفكارك، وأثبت ما اكتسبته من معرفة… وفي نهاية الرحلة، احصل على شهادة إتمام معرفية تحمل اسمك.</p>
   <p class="lead">الحقيقة تنتظر من يبحث عنها… فهل أنت مستعد لخوض الرحلة؟</p>
-
   <div>
    <button class="gold-btn" onclick="showPage('index')">ابدأ الرحلة</button>
    <button class="btn" onclick="showPage('about')">اكتشف المشروع</button>
   </div>
-
   <p class="small">إعداد الباحث: عبدالله الحرشاوي</p>
  </div>
-
  <div class="article">
   <h2>سؤال البداية</h2>
-  <p>
-   هل الحرية أن يفعل الإنسان كل ما يريد؟ أم أن الحرية الحقيقية
-   هي أن يمتلك القدرة على الاختيار الواعي، وأن يتحمل مسؤولية اختياراته؟
-  </p>
+  <p>هل الحرية أن يفعل الإنسان كل ما يريد؟ أم أن الحرية الحقيقية هي أن يمتلك القدرة على الاختيار الواعي، وأن يتحمل مسؤولية اختياراته؟</p>
   <div class="quote">ليست الحرية انفلاتاً من كل قيد، بل تحررٌ من العبودية لغير الحق.</div>
-  <p>
-   هذا المشروع دعوة إلى التأمل في مفهوم الحرية، بعيداً عن الاختزال
-   والتصورات السطحية، من خلال قراءة تجمع بين النصوص الشرعية
-   والتفكير العقلي والواقع الإنساني.
-  </p>
+  <p>هذا المشروع دعوة إلى التأمل في مفهوم الحرية، بعيداً عن الاختزال والتصورات السطحية، من خلال قراءة تجمع بين النصوص الشرعية والتفكير العقلي والواقع الإنساني.</p>
  </div>
 </section>
 
 <section id="index" class="page">
  <h2 class="section-title">فهرس الرحلة المعرفية</h2>
  <p class="subtitle">اختر المحور الذي تريد قراءته، ثم أجب عن اختبار الفهم.</p>
-
  <div class="article">
-  <div class="progress-info">
-   <span>تقدمك في الموسوعة</span>
-   <span id="progressText">0 من 8</span>
-  </div>
-  <div class="progress-wrap">
-   <div class="progress-bar" id="progressBar"></div>
-  </div>
+  <div class="progress-info"><span>تقدمك في الموسوعة</span><span id="progressText">0 من 8</span></div>
+  <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
  </div>
-
  <div class="grid" id="chapterGrid"></div>
-
  <div class="article">
   <h2>الغاية من الرحلة</h2>
-  <p>
-   أن تخرج بفهم أعمق للحرية، وأن تميز بين الحرية والمسؤولية،
-   وبين التحرر الحقيقي والفوضى، وأن تتأمل مكانة الإنسان
-   في التصور الإسلامي.
-  </p>
+  <p>أن تخرج بفهم أعمق للحرية، وأن تميز بين الحرية والمسؤولية، وبين التحرر الحقيقي والفوضى، وأن تتأمل مكانة الإنسان في التصور الإسلامي.</p>
+  <button class="btn" onclick="resetAllProgress()">إعادة ضبط الرحلة والبدء من الصفر</button>
  </div>
 </section>
 
 <section id="reading" class="page">
- <div class="progress-info">
-  <span id="chapterCount">المحور</span>
-  <span id="chapterStatus">لم يكتمل</span>
- </div>
-
- <div class="progress-wrap">
-  <div class="progress-bar" id="chapterProgress"></div>
- </div>
-
+ <div class="progress-info"><span id="chapterCount">المحور</span><span id="chapterStatus">لم يكتمل</span></div>
+ <div class="progress-wrap"><div class="progress-bar" id="chapterProgress"></div></div>
  <div id="chapterContent"></div>
-
  <div class="quiz" id="quizArea">
   <h2 style="color:var(--gold2);font-family:Amiri">اختبر فهمك</h2>
-  <p class="small">
-   أجب عن جميع الأسئلة بشكل صحيح، ثم اضغط على تصحيح الاختبار لإتمام المحور.
-  </p>
-
+  <p class="small">أجب عن جميع الأسئلة بشكل صحيح، ثم اضغط على تصحيح الاختبار لإتمام المحور.</p>
   <div id="questions"></div>
-
   <button class="gold-btn" onclick="gradeQuiz()">تصحيح الاختبار</button>
-  <div id="quizFeedback" class="feedback"></div>
+  <div id="quizFeedback" class="feedback" aria-live="polite"></div>
  </div>
-
  <div class="actions">
   <button class="btn" onclick="showPage('index')">العودة إلى الفهرس</button>
   <button class="gold-btn" onclick="nextChapter()">المحور التالي ←</button>
@@ -572,34 +209,16 @@ footer{
 
 <section id="about" class="page">
  <h2 class="section-title">عن هذا المشروع</h2>
-
  <div class="article">
   <h2>الحرية في الإسلام: قراءة في الإنسان والكرامة والمسؤولية</h2>
-
-  <p>
-   هذا العمل مشروع معرفي يسعى إلى تقديم قراءة منظمة لمفهوم الحرية
-   في الإسلام، من خلال استحضار أبعاده العقدية والأخلاقية والاجتماعية
-   والحضارية.
-  </p>
-
+  <p>هذا العمل مشروع معرفي يسعى إلى تقديم قراءة منظمة لمفهوم الحرية في الإسلام، من خلال استحضار أبعاده العقدية والأخلاقية والاجتماعية والحضارية.</p>
   <h3>منهج العمل</h3>
-  <p>
-   يعتمد المشروع على التأمل في النصوص الشرعية، وربط المفاهيم بسياقاتها،
-   ومقارنة التصورات الفكرية، مع الحرص على التمييز بين النص الديني
-   والاجتهاد البشري في فهمه وتطبيقه.
-  </p>
-
+  <p>يعتمد المشروع على التأمل في النصوص الشرعية، وربط المفاهيم بسياقاتها، ومقارنة التصورات الفكرية، مع الحرص على التمييز بين النص الديني والاجتهاد البشري في فهمه وتطبيقه.</p>
   <h3>تنبيه علمي</h3>
-  <p>
-   هذا العمل مدخل تثقيفي قابل للتطوير، وليس بديلاً عن البحث الأكاديمي
-   المتخصص أو الرجوع إلى مصادر التفسير والحديث والفقه والفكر.
-  </p>
-
+  <p>هذا العمل مدخل تثقيفي قابل للتطوير، وليس بديلاً عن البحث الأكاديمي المتخصص أو الرجوع إلى مصادر التفسير والحديث والفقه والفكر.</p>
   <div class="quote">إعداد الباحث: عبدالله الحرشاوي</div>
  </div>
 </section>
-
-<!-- صفحة الشهادة بعد الإصلاح -->
 
 <section id="certificatePage" class="page">
  <h2 class="section-title no-print">شهادة إتمام الرحلة</h2>
@@ -607,103 +226,39 @@ footer{
  <div id="lockedCertificate" class="article no-print">
   <h2>الشهادة لم تُفتح بعد</h2>
   <p>أكمل اختبارات المحاور الثمانية بنجاح حتى تحصل على شهادتك.</p>
-
-  <div class="progress-info">
-   <span>المحاور المكتملة</span>
-   <span id="certProgress">0 / 8</span>
-  </div>
-
-  <div class="progress-wrap">
-   <div class="progress-bar" id="certBar"></div>
-  </div>
-
-  <button class="gold-btn" onclick="showPage('index')">
-   متابعة المحاور
-  </button>
+  <div class="progress-info"><span>المحاور المكتملة</span><span id="certProgress">0 / 8</span></div>
+  <div class="progress-wrap"><div class="progress-bar" id="certBar"></div></div>
+  <button class="gold-btn" onclick="showPage('index')">متابعة المحاور</button>
  </div>
-
- <!-- خانة إدخال اسم القارئ -->
 
  <div id="nameForm" class="article no-print hidden">
   <h2>أصدر شهادتك باسمك</h2>
-
-  <p>
-   تهانينا! لقد أكملت المحاور الثمانية.
-   أدخل اسمك الكامل ليظهر على شهادتك المعرفية.
-  </p>
-
+  <p>تهانينا! لقد أكملت المحاور الثمانية. أدخل اسمك الكامل ليظهر على شهادتك المعرفية.</p>
   <label for="studentNameInput">الاسم الكامل للقارئ:</label>
-
-  <input
-   id="studentNameInput"
-   class="name-input"
-   type="text"
-   placeholder="اكتب اسمك الكامل هنا..."
-   maxlength="60"
-   autocomplete="name"
-  >
-
-  <button class="gold-btn" onclick="issueCertificate()">
-   إصدار الشهادة باسمي
-  </button>
-
-  <p class="small">
-   تأكد من كتابة اسمك بشكل صحيح قبل إصدار الشهادة.
-  </p>
+  <input id="studentNameInput" class="name-input" type="text" placeholder="اكتب اسمك الكامل هنا..." maxlength="60" autocomplete="name">
+  <button class="gold-btn" onclick="issueCertificate()">إصدار الشهادة باسمي</button>
+  <p class="small">تأكد من كتابة اسمك بشكل صحيح قبل إصدار الشهادة.</p>
  </div>
 
- <!-- الشهادة النهائية -->
-
  <div id="certificate" class="certificate hidden">
-
-  <div style="font-size:18px;color:#805d25">
-   موسوعة الحرية في الإسلام
-  </div>
-
+  <div style="font-size:18px;color:#805d25">موسوعة الحرية في الإسلام</div>
   <h2>شهادة إتمام معرفية</h2>
-
   <p>تشهد هذه الوثيقة بأن القارئ:</p>
-
-  <div>
-   <span id="studentName" class="cert-name">اسم القارئ</span>
-  </div>
-
-  <p>
-   قد أتم المحاور الثمانية واجتاز اختبارات هذه الرحلة المعرفية.
-  </p>
-
+  <div><span id="studentName" class="cert-name">اسم القارئ</span></div>
+  <p>قد أتم المحاور الثمانية واجتاز اختبارات هذه الرحلة المعرفية.</p>
   <p>حول موضوع: <strong>الحرية في الإسلام</strong></p>
-
   <div class="cert-seal">إتمام<br>الرحلة</div>
-
   <p>النتيجة النهائية: <strong id="finalScore"></strong></p>
-
   <p>تاريخ الحصول على الشهادة: <strong id="certDate"></strong></p>
-
   <div style="margin-top:30px">
    <p>إعداد الباحث</p>
-   <h3 style="font-family:Amiri;color:#805d25;font-size:25px">
-    عبدالله الحرشاوي
-   </h3>
+   <h3 style="font-family:Amiri;color:#805d25;font-size:25px">عبدالله الحرشاوي</h3>
   </div>
  </div>
 
  <div class="no-print" style="text-align:center">
-
-  <button
-   class="btn hidden"
-   id="editNameBtn"
-   onclick="editStudentName()">
-   تعديل الاسم
-  </button>
-
-  <button
-   class="gold-btn hidden"
-   id="printBtn"
-   onclick="printCertificate()">
-   طباعة الشهادة / حفظ PDF
-  </button>
-
+  <button class="btn hidden" id="editNameBtn" onclick="editStudentName()">تعديل الاسم</button>
+  <button class="gold-btn hidden" id="printBtn" onclick="printCertificate()">طباعة الشهادة / حفظ PDF</button>
  </div>
 </section>
 
@@ -714,684 +269,336 @@ footer{
  <div>إعداد الباحث: عبدالله الحرشاوي</div>
  <div class="small">مشروع معرفي للتأمل والبحث والحوار</div>
 </footer>
-
 <div id="toast"></div>
 
 <script>
-
 const chapters = [
-
 {
 title:"ماهية الحرية وحقيقتها",
 desc:"مدخل إلى مفهوم الحرية وأبعادها الإنسانية.",
 content:`
 <h2>المحور الأول: ماهية الحرية وحقيقتها</h2>
-
-<p>
-تعد الحرية من المفاهيم الكبرى التي شغلت الفكر الإنساني قديماً وحديثاً؛
-لأنها ترتبط بسؤال الإنسان عن ذاته ومصيره وقدرته على الاختيار.
-</p>
-
+<p>تعد الحرية من المفاهيم الكبرى التي شغلت الفكر الإنساني قديماً وحديثاً؛ لأنها ترتبط بسؤال الإنسان عن ذاته ومصيره وقدرته على الاختيار.</p>
 <h3>1. مفهوم الحرية</h3>
-<p>
-يمكن النظر إلى الحرية باعتبارها قدرة الإنسان على الاختيار والتصرف
-والإرادة، ضمن شروط واقعية وأخلاقية وقانونية. وهي ليست مجرد غياب
-القيود، بل تشمل امتلاك الوعي والقدرة على اتخاذ القرار.
-</p>
-
+<p>يمكن النظر إلى الحرية باعتبارها قدرة الإنسان على الاختيار والتصرف والإرادة، ضمن شروط واقعية وأخلاقية وقانونية. وهي ليست مجرد غياب القيود، بل تشمل امتلاك الوعي والقدرة على اتخاذ القرار.</p>
 <h3>2. الحرية والإرادة</h3>
-<p>
-تظهر الحرية في فعل الاختيار؛ فالإنسان يفكر ويوازن بين البدائل،
-ثم يتخذ موقفاً يتحمل مسؤوليته. وكلما كان اختياره قائماً على المعرفة
-والوعي، كان أقرب إلى الحرية الرشيدة.
-</p>
-
+<p>تظهر الحرية في فعل الاختيار؛ فالإنسان يفكر ويوازن بين البدائل، ثم يتخذ موقفاً يتحمل مسؤوليته. وكلما كان اختياره قائماً على المعرفة والوعي، كان أقرب إلى الحرية الرشيدة.</p>
 <h3>3. الحرية والفوضى</h3>
-<p>
-لا تعني الحرية أن يعتدي الإنسان على حقوق الآخرين أو أن يجعل رغباته
-قانوناً للجميع. فحرية الفرد لا تنفصل عن وجود الآخرين وحقوقهم.
-</p>
-
-<div class="quote">
-الحرية ليست أن تفعل كل ما تستطيع، بل أن تعرف ما ينبغي أن تفعل، ولماذا تفعله.
-</div>
-
+<p>لا تعني الحرية أن يعتدي الإنسان على حقوق الآخرين أو أن يجعل رغباته قانوناً للجميع. فحرية الفرد لا تنفصل عن وجود الآخرين وحقوقهم.</p>
+<div class="quote">الحرية ليست أن تفعل كل ما تستطيع، بل أن تعرف ما ينبغي أن تفعل، ولماذا تفعله.</div>
 <h3>4. الحرية والكرامة</h3>
-<p>
-ترتبط الحرية بكرامة الإنسان؛ إذ لا يمكن بناء حياة إنسانية سليمة
-مع الإكراه والإذلال واحتقار الإرادة. ومن هنا تبرز أهمية صيانة
-الكرامة ورفض الاستعباد والظلم.
-</p>
-
+<p>ترتبط الحرية بكرامة الإنسان؛ إذ لا يمكن بناء حياة إنسانية سليمة مع الإكراه والإذلال واحتقار الإرادة. ومن هنا تبرز أهمية صيانة الكرامة ورفض الاستعباد والظلم.</p>
 <h3>خلاصة المحور</h3>
-<p>
-الحرية مفهوم مركب يجمع بين الاختيار والوعي والكرامة والمسؤولية،
-ولا يصح اختزالها في الانفلات من كل ضابط.
-</p>
-`,
+<p>الحرية مفهوم مركب يجمع بين الاختيار والوعي والكرامة والمسؤولية، ولا يصح اختزالها في الانفلات من كل ضابط.</p>`,
 questions:[
-["ما العنصر الأساسي الذي ترتبط به الحرية؟",
-["الاختيار والإرادة","إلغاء العقل","غياب المسؤولية"],0],
-["هل الحرية تعني الفوضى؟",
-["نعم دائماً","لا، بل ترتبط بالمسؤولية وحقوق الآخرين","تعني غياب كل قانون"],1]
+["ما العنصر الأساسي الذي ترتبط به الحرية؟",["الاختيار والإرادة","إلغاء العقل","غياب المسؤولية"],0],
+["هل الحرية تعني الفوضى؟",["نعم دائماً","لا، بل ترتبط بالمسؤولية وحقوق الآخرين","تعني غياب كل قانون"],1]
 ]
 },
-
 {
 title:"الحرية في القرآن الكريم",
 desc:"الإنسان والكرامة والاختيار في الخطاب القرآني.",
 content:`
 <h2>المحور الثاني: الحرية في القرآن الكريم</h2>
-
-<p>
-يقدم القرآن الكريم تصوراً للإنسان باعتباره مخلوقاً مكرماً،
-مسؤولاً عن عمله، ومخاطباً بالتكليف والهداية.
-ومن خلال هذه المعاني يمكن فهم عدد من الأسس القرآنية المرتبطة بالحرية.
-</p>
-
+<p>يقدم القرآن الكريم تصوراً للإنسان باعتباره مخلوقاً مكرماً، مسؤولاً عن عمله، ومخاطباً بالتكليف والهداية. ومن خلال هذه المعاني يمكن فهم عدد من الأسس القرآنية المرتبطة بالحرية.</p>
 <h3>1. كرامة الإنسان</h3>
 <div class="quote">﴿وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ﴾ [الإسراء: 70]</div>
-<p>
-تؤسس الآية لمعنى التكريم الإنساني، وهو معنى يتجاوز اللون واللغة
-والانتماء، ويؤكد أن الإنسان له حرمة وكرامة ينبغي صيانتهما.
-</p>
-
+<p>تؤسس الآية لمعنى التكريم الإنساني، وهو معنى يتجاوز اللون واللغة والانتماء، ويؤكد أن الإنسان له حرمة وكرامة ينبغي صيانتهما.</p>
 <h3>2. الاختيار وتحمل المسؤولية</h3>
 <div class="quote">﴿وَهَدَيْنَاهُ النَّجْدَيْنِ﴾ [البلد: 10]</div>
-<p>
-تدل الآية على بيان الطريقين للإنسان، بما يفتح باب التأمل
-في الاختيار والتمييز بين سبل الخير والشر.
-</p>
-
+<p>تدل الآية على بيان الطريقين للإنسان، بما يفتح باب التأمل في الاختيار والتمييز بين سبل الخير والشر.</p>
 <h3>3. نفي الإكراه في الاعتقاد</h3>
 <div class="quote">﴿لَا إِكْرَاهَ فِي الدِّينِ﴾ [البقرة: 256]</div>
-<p>
-تقرر الآية أصلاً مهماً في باب الاعتقاد، وهو أن الإيمان لا يتحقق
-بمجرد الإكراه؛ لأنه مرتبط بالاقتناع والتصديق. وقد تناول العلماء
-تفسير الآية وسياقها وأحكامها بتفصيل.
-</p>
-
+<p>تقرر الآية أصلاً مهماً في باب الاعتقاد، وهو أن الإيمان لا يتحقق بمجرد الإكراه؛ لأنه مرتبط بالاقتناع والتصديق. وقد تناول العلماء تفسير الآية وسياقها وأحكامها بتفصيل.</p>
 <h3>4. المسؤولية الفردية</h3>
 <div class="quote">﴿وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى﴾ [الأنعام: 164]</div>
-<p>
-يبرز هذا الأصل مسؤولية الفرد عن عمله، فلا يحمل إنسان ذنب غيره
-لمجرد انتمائه أو قرابته.
-</p>
-
+<p>يبرز هذا الأصل مسؤولية الفرد عن عمله، فلا يحمل إنسان ذنب غيره لمجرد انتمائه أو قرابته.</p>
 <h3>خلاصة المحور</h3>
-<p>
-يقدم القرآن أصولاً مهمة لفهم الحرية: التكريم، والاختيار،
-والمسؤولية، ونفي الإكراه في الدين، مع مراعاة سائر النصوص
-والأحكام الشرعية.
-</p>
-`,
+<p>يقدم القرآن أصولاً مهمة لفهم الحرية: التكريم، والاختيار، والمسؤولية، ونفي الإكراه في الدين، مع مراعاة سائر النصوص والأحكام الشرعية.</p>`,
 questions:[
-["ما المعنى الذي تؤكده آية «ولقد كرمنا بني آدم»؟",
-["كرامة الإنسان","إلغاء المسؤولية","التفاضل بالمال"],0],
-["ما الأصل الذي تقرره آية «لا إكراه في الدين»؟",
-["الإجبار على الاعتقاد","نفي الإكراه في الدين","إلغاء الحوار"],1]
+["ما المعنى الذي تؤكده آية «ولقد كرمنا بني آدم»؟",["كرامة الإنسان","إلغاء المسؤولية","التفاضل بالمال"],0],
+["ما الأصل الذي تقرره آية «لا إكراه في الدين»؟",["الإجبار على الاعتقاد","نفي الإكراه في الدين","إلغاء الحوار"],1]
 ]
 },
-
 {
 title:"الحرية في السنة النبوية",
 desc:"الرحمة والعدل ورفض الظلم في الهدي النبوي.",
 content:`
 <h2>المحور الثالث: الحرية في السنة النبوية</h2>
-
-<p>
-تتجلى المعاني المرتبطة بالحرية في السنة النبوية من خلال الدعوة
-إلى العدل والرحمة وصيانة الحقوق ومقاومة الظلم، وهي معانٍ تجعل
-الإنسان مسؤولاً عن معاملته للآخرين.
-</p>
-
+<p>تتجلى المعاني المرتبطة بالحرية في السنة النبوية من خلال الدعوة إلى العدل والرحمة وصيانة الحقوق ومقاومة الظلم، وهي معانٍ تجعل الإنسان مسؤولاً عن معاملته للآخرين.</p>
 <h3>1. رفض الظلم</h3>
-<div class="quote">
-قال الله تعالى في الحديث القدسي:
-«يا عبادي إني حرمت الظلم على نفسي وجعلته بينكم محرماً فلا تظالموا».
-رواه مسلم.
-</div>
-
-<p>
-تحريم الظلم أساس لحماية الإنسان من الاعتداء على نفسه وماله وكرامته،
-وهو شرط من شروط الحياة العادلة.
-</p>
-
+<div class="quote">قال الله تعالى في الحديث القدسي: «يا عبادي إني حرمت الظلم على نفسي وجعلته بينكم محرماً فلا تظالموا». رواه مسلم.</div>
+<p>تحريم الظلم أساس لحماية الإنسان من الاعتداء على نفسه وماله وكرامته، وهو شرط من شروط الحياة العادلة.</p>
 <h3>2. المسؤولية الفردية</h3>
-<div class="quote">
-«كلكم راعٍ وكلكم مسؤول عن رعيته». متفق عليه.
-</div>
-
-<p>
-يربط الحديث بين السلطة والمسؤولية، فكل من تولى شأناً من شؤون الناس
-مطالب بأداء الأمانة وعدم استغلال موقعه.
-</p>
-
+<div class="quote">«كلكم راعٍ وكلكم مسؤول عن رعيته». متفق عليه.</div>
+<p>يربط الحديث بين السلطة والمسؤولية، فكل من تولى شأناً من شؤون الناس مطالب بأداء الأمانة وعدم استغلال موقعه.</p>
 <h3>3. الرحمة في التعامل</h3>
-<p>
-تدعو السنة إلى الرفق والرحمة وحسن المعاملة، وتنهى عن الاعتداء والإيذاء.
-ولا يمكن للحرية أن تكون ذات معنى إن تحولت إلى وسيلة لإهانة الآخرين.
-</p>
-
+<p>تدعو السنة إلى الرفق والرحمة وحسن المعاملة، وتنهى عن الاعتداء والإيذاء. ولا يمكن للحرية أن تكون ذات معنى إن تحولت إلى وسيلة لإهانة الآخرين.</p>
 <h3>4. العدل أساس التعامل</h3>
-<p>
-العدل يحفظ الحقوق ويمنع الاستبداد، ويؤكد أن المكانة الاجتماعية
-أو القوة لا تمنح صاحبها حق الاعتداء على غيره.
-</p>
-
+<p>العدل يحفظ الحقوق ويمنع الاستبداد، ويؤكد أن المكانة الاجتماعية أو القوة لا تمنح صاحبها حق الاعتداء على غيره.</p>
 <h3>خلاصة المحور</h3>
-<p>
-تقدم السنة النبوية منظومة أخلاقية تحفظ الكرامة وتقاوم الظلم،
-وتجعل الحرية مرتبطة بالأمانة والعدل والرحمة.
-</p>
-`,
+<p>تقدم السنة النبوية منظومة أخلاقية تحفظ الكرامة وتقاوم الظلم، وتجعل الحرية مرتبطة بالأمانة والعدل والرحمة.</p>`,
 questions:[
-["ما الذي يحرمه الحديث القدسي المذكور؟",
-["العدل","الظلم","التعاون"],1],
-["ما العلاقة بين السلطة والمسؤولية في الحديث؟",
-["كل مسؤول مؤتمن على رعيته","السلطة بلا حساب","المسؤولية تخص الضعفاء فقط"],0]
+["ما الذي يحرمه الحديث القدسي المذكور؟",["العدل","الظلم","التعاون"],1],
+["ما العلاقة بين السلطة والمسؤولية في الحديث؟",["كل مسؤول مؤتمن على رعيته","السلطة بلا حساب","المسؤولية تخص الضعفاء فقط"],0]
 ]
 },
-
 {
 title:"الحرية في التراث الإسلامي",
 desc:"إسهامات العلماء والفقهاء والمفكرين.",
 content:`
 <h2>المحور الرابع: الحرية في التراث الإسلامي</h2>
-
-<p>
-لم يكن التراث الإسلامي كتلة واحدة في معالجة قضايا الحرية،
-بل عرف نقاشات كلامية وفقهية وفلسفية وسياسية متعددة حول الإرادة
-والتكليف والعدل والسلطة ومكانة الإنسان.
-</p>
-
+<p>لم يكن التراث الإسلامي كتلة واحدة في معالجة قضايا الحرية، بل عرف نقاشات كلامية وفقهية وفلسفية وسياسية متعددة حول الإرادة والتكليف والعدل والسلطة ومكانة الإنسان.</p>
 <h3>1. الحرية والإرادة في علم الكلام</h3>
-<p>
-ناقش علماء الكلام علاقة إرادة الإنسان بمشيئة الله تعالى،
-ومسألة أفعال العباد، والقدرة والتكليف. وتنوعت المدارس في تفسير
-هذه العلاقة، وكان السؤال المركزي هو كيف يكون الإنسان مسؤولاً عن أفعاله؟
-</p>
-
+<p>ناقش علماء الكلام علاقة إرادة الإنسان بمشيئة الله تعالى، ومسألة أفعال العباد، والقدرة والتكليف. وتنوعت المدارس في تفسير هذه العلاقة، وكان السؤال المركزي هو كيف يكون الإنسان مسؤولاً عن أفعاله؟</p>
 <h3>2. الحرية والتكليف</h3>
-<p>
-يرتبط التكليف بالقدرة والاستطاعة والعلم والقصد، ولذلك ناقش الفقهاء
-شروط المسؤولية وموانعها، وأثر الإكراه والضرورة والخطأ والنسيان
-في الأحكام.
-</p>
-
+<p>يرتبط التكليف بالقدرة والاستطاعة والعلم والقصد، ولذلك ناقش الفقهاء شروط المسؤولية وموانعها، وأثر الإكراه والضرورة والخطأ والنسيان في الأحكام.</p>
 <h3>3. الحرية والعدل</h3>
-<p>
-احتل العدل مكانة مركزية في الفكر الإسلامي، سواء في علاقة الحاكم
-بالمحكوم أو في المعاملات أو في القضاء. فالسلطة ليست مبرراً للظلم،
-والحقوق لا ينبغي أن تضيع بسبب القوة.
-</p>
-
+<p>احتل العدل مكانة مركزية في الفكر الإسلامي، سواء في علاقة الحاكم بالمحكوم أو في المعاملات أو في القضاء. فالسلطة ليست مبرراً للظلم، والحقوق لا ينبغي أن تضيع بسبب القوة.</p>
 <h3>4. تعدد الاجتهاد</h3>
-<p>
-عرفت الحضارة الإسلامية تعدداً في المدارس الفقهية والاتجاهات الفكرية،
-وكان الاجتهاد والنقاش من وسائل التعامل مع النوازل والأسئلة الجديدة،
-مع اختلاف العلماء في ضوابط ذلك ومجالاته.
-</p>
-
-<div class="quote">
-التراث الإسلامي مجال واسع للنقاش والاجتهاد، ولا يصح اختزاله في رأي واحد أو مرحلة واحدة.
-</div>
-
+<p>عرفت الحضارة الإسلامية تعدداً في المدارس الفقهية والاتجاهات الفكرية، وكان الاجتهاد والنقاش من وسائل التعامل مع النوازل والأسئلة الجديدة، مع اختلاف العلماء في ضوابط ذلك ومجالاته.</p>
+<div class="quote">التراث الإسلامي مجال واسع للنقاش والاجتهاد، ولا يصح اختزاله في رأي واحد أو مرحلة واحدة.</div>
 <h3>خلاصة المحور</h3>
-<p>
-يكشف التراث الإسلامي عن نقاش عميق حول الإرادة والعدل والتكليف والسلطة،
-ويحتاج فهمه إلى قراءة تاريخية علمية تميز بين المدارس والسياقات.
-</p>
-`,
+<p>يكشف التراث الإسلامي عن نقاش عميق حول الإرادة والعدل والتكليف والسلطة، ويحتاج فهمه إلى قراءة تاريخية علمية تميز بين المدارس والسياقات.</p>`,
 questions:[
-["ما السؤال المركزي في نقاش الإرادة والتكليف؟",
-["كيف يكون الإنسان مسؤولاً عن أفعاله؟","كيف نلغي العقل؟","كيف نمنع الاجتهاد؟"],0],
-["هل كان التراث الإسلامي اتجاهاً فكرياً واحداً؟",
-["نعم، لم يعرف اختلافاً","لا، عرف مدارس ونقاشات متعددة","لم يهتم بالإنسان"],1]
+["ما السؤال المركزي في نقاش الإرادة والتكليف؟",["كيف يكون الإنسان مسؤولاً عن أفعاله؟","كيف نلغي العقل؟","كيف نمنع الاجتهاد؟"],0],
+["هل كان التراث الإسلامي اتجاهاً فكرياً واحداً؟",["نعم، لم يعرف اختلافاً","لا، عرف مدارس ونقاشات متعددة","لم يهتم بالإنسان"],1]
 ]
 },
-
 {
 title:"الحرية والفلسفة الغربية",
 desc:"مقاربات فلسفية متنوعة لمعنى الحرية.",
 content:`
 <h2>المحور الخامس: الحرية والفلسفة الغربية</h2>
-
-<p>
-احتلت الحرية مكانة أساسية في الفلسفة الغربية، وتنوعت النظريات
-التي حاولت تفسيرها، من الحرية السياسية إلى الحرية الأخلاقية والوجودية.
-</p>
-
+<p>احتلت الحرية مكانة أساسية في الفلسفة الغربية، وتنوعت النظريات التي حاولت تفسيرها، من الحرية السياسية إلى الحرية الأخلاقية والوجودية.</p>
 <h3>1. الحرية السلبية والإيجابية</h3>
-<p>
-يميز الفيلسوف إشعيا برلين بين الحرية السلبية، التي تعني غياب تدخل
-الآخرين في مجال الفرد، والحرية الإيجابية، التي ترتبط بقدرة الإنسان
-على توجيه حياته والتحكم في قراراته.
-</p>
-
+<p>يميز الفيلسوف إشعيا برلين بين الحرية السلبية، التي تعني غياب تدخل الآخرين في مجال الفرد، والحرية الإيجابية، التي ترتبط بقدرة الإنسان على توجيه حياته والتحكم في قراراته.</p>
 <h3>2. الحرية والمسؤولية عند سارتر</h3>
-<p>
-ربط جان بول سارتر الوجود الإنساني بالاختيار، ورأى أن الإنسان يتحمل
-مسؤولية اختياراته. وتكشف هذه الرؤية عن ثقل المسؤولية الملازمة للحرية.
-</p>
-
+<p>ربط جان بول سارتر الوجود الإنساني بالاختيار، ورأى أن الإنسان يتحمل مسؤولية اختياراته. وتكشف هذه الرؤية عن ثقل المسؤولية الملازمة للحرية.</p>
 <h3>3. الحرية والقانون</h3>
-<p>
-ناقش فلاسفة السياسة علاقة الحرية بالقانون والدولة، وكيف يمكن تنظيم
-الحقوق الفردية بما يحفظ السلم العام ويمنع الاعتداء.
-</p>
-
+<p>ناقش فلاسفة السياسة علاقة الحرية بالقانون والدولة، وكيف يمكن تنظيم الحقوق الفردية بما يحفظ السلم العام ويمنع الاعتداء.</p>
 <h3>4. المقارنة مع التصور الإسلامي</h3>
-<p>
-توجد نقاط التقاء، مثل الاهتمام بالكرامة والاختيار والمسؤولية،
-كما توجد اختلافات في المرجعية ومصادر القيم وحدود التشريع.
-ولا ينبغي التعامل مع الفلسفة الغربية باعتبارها تصوراً واحداً متجانساً.
-</p>
-
+<p>توجد نقاط التقاء، مثل الاهتمام بالكرامة والاختيار والمسؤولية، كما توجد اختلافات في المرجعية ومصادر القيم وحدود التشريع. ولا ينبغي التعامل مع الفلسفة الغربية باعتبارها تصوراً واحداً متجانساً.</p>
 <h3>خلاصة المحور</h3>
-<p>
-تساعد المقارنة الفلسفية على توسيع الفهم، شريطة قراءة كل مفكر
-في سياقه وعدم الخلط بين المفاهيم والمدارس.
-</p>
-`,
+<p>تساعد المقارنة الفلسفية على توسيع الفهم، شريطة قراءة كل مفكر في سياقه وعدم الخلط بين المفاهيم والمدارس.</p>`,
 questions:[
-["من الفيلسوف الذي اشتهر بالتمييز بين الحرية السلبية والإيجابية؟",
-["إشعيا برلين","أرسطو","ابن رشد"],0],
-["هل الفلسفة الغربية تقدم تصوراً واحداً للحرية؟",
-["نعم، تصوراً واحداً","لا، تضم اتجاهات متعددة","لا تناقش الحرية"],1]
+["من الفيلسوف الذي اشتهر بالتمييز بين الحرية السلبية والإيجابية؟",["إشعيا برلين","أرسطو","ابن رشد"],0],
+["هل الفلسفة الغربية تقدم تصوراً واحداً للحرية؟",["نعم، تصوراً واحداً","لا، تضم اتجاهات متعددة","لا تناقش الحرية"],1]
 ]
 },
-
 {
 title:"الحرية في العالم المعاصر",
 desc:"حقوق الإنسان والإعلام والفضاء الرقمي.",
 content:`
 <h2>المحور السادس: الحرية في العالم المعاصر</h2>
-
-<p>
-أصبحت الحرية في العصر الحديث قضية مركزية في النقاش السياسي والاجتماعي،
-وارتبطت بحقوق الإنسان والمشاركة العامة وحرية التعبير والإعلام والخصوصية.
-</p>
-
+<p>أصبحت الحرية في العصر الحديث قضية مركزية في النقاش السياسي والاجتماعي، وارتبطت بحقوق الإنسان والمشاركة العامة وحرية التعبير والإعلام والخصوصية.</p>
 <h3>1. حرية التعبير</h3>
-<p>
-تمثل حرية التعبير وسيلة للتفكير والنقاش ومراقبة السلطة وتبادل المعرفة.
-لكنها تطرح أسئلة حول التحريض والتشهير وانتهاك الحقوق ونشر المعلومات المضللة.
-</p>
-
+<p>تمثل حرية التعبير وسيلة للتفكير والنقاش ومراقبة السلطة وتبادل المعرفة. لكنها تطرح أسئلة حول التحريض والتشهير وانتهاك الحقوق ونشر المعلومات المضللة.</p>
 <h3>2. الحرية الرقمية</h3>
-<p>
-فتح الإنترنت مجالاً واسعاً للتعلم والتواصل والتعبير، لكنه أوجد تحديات
-تتعلق بالخصوصية والبيانات الشخصية والتضليل والتنمر الرقمي.
-</p>
-
+<p>فتح الإنترنت مجالاً واسعاً للتعلم والتواصل والتعبير، لكنه أوجد تحديات تتعلق بالخصوصية والبيانات الشخصية والتضليل والتنمر الرقمي.</p>
 <h3>3. الحرية والحقوق</h3>
-<p>
-لا تكتمل الحرية بمجرد الاعتراف النظري بها؛ بل تحتاج إلى مؤسسات عادلة
-وقوانين منصفة وإمكانية حقيقية للوصول إلى التعليم والفرص والمشاركة.
-</p>
-
+<p>لا تكتمل الحرية بمجرد الاعتراف النظري بها؛ بل تحتاج إلى مؤسسات عادلة وقوانين منصفة وإمكانية حقيقية للوصول إلى التعليم والفرص والمشاركة.</p>
 <h3>4. تحديات العصر</h3>
-<p>
-من أبرز التحديات: التمييز، والاستبداد، والفقر، والاحتكار المعلوماتي،
-والتلاعب بالرأي العام. وكلها عوامل قد تحد من قدرة الإنسان
-على الاختيار الواعي.
-</p>
-
+<p>من أبرز التحديات: التمييز، والاستبداد، والفقر، والاحتكار المعلوماتي، والتلاعب بالرأي العام. وكلها عوامل قد تحد من قدرة الإنسان على الاختيار الواعي.</p>
 <h3>خلاصة المحور</h3>
-<p>
-الحرية المعاصرة تحتاج إلى حماية الحقوق، وتطوير الوعي،
-ومواجهة الاستغلال الرقمي والاجتماعي والسياسي.
-</p>
-`,
+<p>الحرية المعاصرة تحتاج إلى حماية الحقوق، وتطوير الوعي، ومواجهة الاستغلال الرقمي والاجتماعي والسياسي.</p>`,
 questions:[
-["ما أحد تحديات الحرية الرقمية؟",
-["حماية الخصوصية","اختفاء المعلومات","انعدام التواصل"],0],
-["هل الاعتراف النظري بالحرية يكفي وحده؟",
-["نعم دائماً","لا، تحتاج إلى ضمانات ومؤسسات عادلة","لا علاقة للقانون بها"],1]
+["ما أحد تحديات الحرية الرقمية؟",["حماية الخصوصية","اختفاء المعلومات","انعدام التواصل"],0],
+["هل الاعتراف النظري بالحرية يكفي وحده؟",["نعم دائماً","لا، تحتاج إلى ضمانات ومؤسسات عادلة","لا علاقة للقانون بها"],1]
 ]
 },
-
 {
 title:"حدود الحرية ومسؤوليتها",
 desc:"التوازن بين الحق الفردي وحقوق المجتمع.",
 content:`
 <h2>المحور السابع: حدود الحرية ومسؤوليتها</h2>
-
-<p>
-من أكثر الأسئلة تعقيداً في موضوع الحرية سؤال الحدود:
-متى يكون تصرف الفرد ممارسة مشروعة لحقه،
-ومتى يتحول إلى اعتداء على حقوق الآخرين؟
-</p>
-
+<p>من أكثر الأسئلة تعقيداً في موضوع الحرية سؤال الحدود: متى يكون تصرف الفرد ممارسة مشروعة لحقه، ومتى يتحول إلى اعتداء على حقوق الآخرين؟</p>
 <h3>1. الحرية والحقوق المتبادلة</h3>
-<p>
-يعيش الإنسان داخل مجتمع، ولذلك لا يمكن تصور حقوقه بمعزل عن حقوق غيره.
-فالتعبير عن الرأي لا يبرر الاعتداء على الكرامة،
-والتملك لا يبرر الإضرار بالآخرين.
-</p>
-
+<p>يعيش الإنسان داخل مجتمع، ولذلك لا يمكن تصور حقوقه بمعزل عن حقوق غيره. فالتعبير عن الرأي لا يبرر الاعتداء على الكرامة، والتملك لا يبرر الإضرار بالآخرين.</p>
 <h3>2. المسؤولية الأخلاقية</h3>
-<p>
-المسؤولية تعني أن الإنسان يراجع آثار أفعاله ويفكر في نتائجها،
-ولا يكتفي بالسؤال عما يستطيع فعله، بل يسأل أيضاً عما ينبغي فعله.
-</p>
-
+<p>المسؤولية تعني أن الإنسان يراجع آثار أفعاله ويفكر في نتائجها، ولا يكتفي بالسؤال عما يستطيع فعله، بل يسأل أيضاً عما ينبغي فعله.</p>
 <h3>3. القانون والعدالة</h3>
-<p>
-تحتاج المجتمعات إلى قوانين تنظم العلاقات وتحمي الحقوق.
-وينبغي أن تقوم هذه القوانين على العدل والوضوح وألا تتحول
-إلى أداة للاستبداد أو التمييز.
-</p>
-
+<p>تحتاج المجتمعات إلى قوانين تنظم العلاقات وتحمي الحقوق. وينبغي أن تقوم هذه القوانين على العدل والوضوح وألا تتحول إلى أداة للاستبداد أو التمييز.</p>
 <h3>4. ضوابط الحرية في التصور الإسلامي</h3>
-<p>
-تتصل الضوابط الشرعية بحفظ الدين والنفس والعقل والنسل والمال،
-وهي مقاصد كبرى بحثها علماء أصول الفقه.
-ويحتاج تنزيلها على الوقائع إلى علم واجتهاد ومراعاة للسياق.
-</p>
-
-<div class="quote">
-الحرية التي تهدم كرامة الآخرين تناقض الغاية الأخلاقية من الحرية.
-</div>
-
+<p>تتصل الضوابط الشرعية بحفظ الدين والنفس والعقل والنسل والمال، وهي مقاصد كبرى بحثها علماء أصول الفقه. ويحتاج تنزيلها على الوقائع إلى علم واجتهاد ومراعاة للسياق.</p>
+<div class="quote">الحرية التي تهدم كرامة الآخرين تناقض الغاية الأخلاقية من الحرية.</div>
 <h3>خلاصة المحور</h3>
-<p>
-ليست الحدود نقيضاً للحرية بالضرورة؛ فقد تكون وسيلة لحماية الحقوق
-المشتركة، بشرط أن تكون عادلة ومنضبطة.
-</p>
-`,
+<p>ليست الحدود نقيضاً للحرية بالضرورة؛ فقد تكون وسيلة لحماية الحقوق المشتركة، بشرط أن تكون عادلة ومنضبطة.</p>`,
 questions:[
-["لماذا ترتبط الحرية بالمسؤولية؟",
-["لأن أفعال الفرد تؤثر في الآخرين","لأن الإنسان لا يختار","لإلغاء الحقوق"],0],
-["ما وظيفة القوانين العادلة؟",
-["حماية الحقوق وتنظيم العلاقات","منح القوة للمعتدي","إلغاء كرامة الإنسان"],0]
+["لماذا ترتبط الحرية بالمسؤولية؟",["لأن أفعال الفرد تؤثر في الآخرين","لأن الإنسان لا يختار","لإلغاء الحقوق"],0],
+["ما وظيفة القوانين العادلة؟",["حماية الحقوق وتنظيم العلاقات","منح القوة للمعتدي","إلغاء كرامة الإنسان"],0]
 ]
 },
-
 {
 title:"الإنسان الحر وبناء الحضارة",
 desc:"من حرية الفرد إلى نهضة المجتمع.",
 content:`
 <h2>المحور الثامن: الإنسان الحر وبناء الحضارة</h2>
-
-<p>
-لا تقاس قيمة الحرية بما تمنحه للفرد وحده، بل بما تتيحه للمجتمع
-من إمكانات للإبداع والعلم والعدل والإصلاح.
-فالإنسان الحر الواعي قادر على المشاركة في بناء واقعه.
-</p>
-
+<p>لا تقاس قيمة الحرية بما تمنحه للفرد وحده، بل بما تتيحه للمجتمع من إمكانات للإبداع والعلم والعدل والإصلاح. فالإنسان الحر الواعي قادر على المشاركة في بناء واقعه.</p>
 <h3>1. الحرية والإبداع</h3>
-<p>
-تحتاج المعرفة إلى السؤال والنقد والتجربة.
-وكلما توفرت بيئة تحترم العقل وتسمح بتبادل الأفكار،
-اتسعت فرص الإبداع والتقدم.
-</p>
-
+<p>تحتاج المعرفة إلى السؤال والنقد والتجربة. وكلما توفرت بيئة تحترم العقل وتسمح بتبادل الأفكار، اتسعت فرص الإبداع والتقدم.</p>
 <h3>2. الحرية والعلم</h3>
-<p>
-لا ينمو العلم في بيئة تخاف من السؤال؛ فالبحث العلمي يقوم على الملاحظة
-والتحليل والنقد ومراجعة النتائج، مع احترام الأمانة العلمية.
-</p>
-
+<p>لا ينمو العلم في بيئة تخاف من السؤال؛ فالبحث العلمي يقوم على الملاحظة والتحليل والنقد ومراجعة النتائج، مع احترام الأمانة العلمية.</p>
 <h3>3. الحرية والنهضة</h3>
-<p>
-تحتاج النهضة إلى إنسان مسؤول، يشارك في الشأن العام،
-ويحترم القانون، ويقاوم الفساد، ويؤمن بأن الإصلاح يبدأ بالمعرفة والعمل.
-</p>
-
+<p>تحتاج النهضة إلى إنسان مسؤول، يشارك في الشأن العام، ويحترم القانون، ويقاوم الفساد، ويؤمن بأن الإصلاح يبدأ بالمعرفة والعمل.</p>
 <h3>4. ملامح الإنسان الحر</h3>
-<p>
-الإنسان الحر هو الذي يمتلك وعياً بذاته، ويعرف حقوقه وواجباته،
-ويحترم كرامة غيره، ولا يجعل الخوف أو التعصب أو التقليد الأعمى
-بديلاً عن التفكير.
-</p>
-
-<div class="quote">
-إن بناء الإنسان الواعي شرط أساسي لبناء مجتمع عادل وحضارة متجددة.
-</div>
-
+<p>الإنسان الحر هو الذي يمتلك وعياً بذاته، ويعرف حقوقه وواجباته، ويحترم كرامة غيره، ولا يجعل الخوف أو التعصب أو التقليد الأعمى بديلاً عن التفكير.</p>
+<div class="quote">إن بناء الإنسان الواعي شرط أساسي لبناء مجتمع عادل وحضارة متجددة.</div>
 <h3>الخاتمة العامة</h3>
-<p>
-تكشف هذه الرحلة أن الحرية ليست شعاراً بسيطاً،
-بل قضية إنسانية وأخلاقية وحضارية.
-وفي التصور الإسلامي ترتبط الحرية بالتكريم والاختيار والتكليف
-والعدل والمسؤولية. وتظل الحاجة قائمة إلى اجتهاد واعٍ
-يحسن فهم النصوص، ويستوعب تحديات العصر، ويحفظ كرامة الإنسان.
-</p>
-`,
+<p>تكشف هذه الرحلة أن الحرية ليست شعاراً بسيطاً، بل قضية إنسانية وأخلاقية وحضارية. وفي التصور الإسلامي ترتبط الحرية بالتكريم والاختيار والتكليف والعدل والمسؤولية. وتظل الحاجة قائمة إلى اجتهاد واعٍ يحسن فهم النصوص، ويستوعب تحديات العصر، ويحفظ كرامة الإنسان.</p>`,
 questions:[
-["ما الذي تحتاج إليه النهضة الحضارية؟",
-["إنسان واعٍ ومسؤول","إلغاء العلم","منع التفكير"],0],
-["بماذا ترتبط الحرية في التصور الإسلامي وفق خلاصة المشروع؟",
-["بالتكريم والاختيار والعدل والمسؤولية","بالانفلات من كل قيمة","بالقوة وحدها"],0]
+["ما الذي تحتاج إليه النهضة الحضارية؟",["إنسان واعٍ ومسؤول","إلغاء العلم","منع التفكير"],0],
+["بماذا ترتبط الحرية في التصور الإسلامي وفق خلاصة المشروع؟",["بالتكريم والاختيار والعدل والمسؤولية","بالانفلات من كل قيمة","بالقوة وحدها"],0]
 ]
 }
-
 ];
 
-// ==========================================
-// نظام التقدم والحفظ
-// ==========================================
+// مفاتيح إصدار جديد حتى لا تُحمّل نتائج النسخة القديمة
+const PROGRESS_KEY = "freedom_v4_completed";
+const SCORES_KEY = "freedom_v4_scores";
+const NAME_KEY = "freedom_v4_student";
 
 let current = 0;
-
-const PROGRESS_KEY = "freedom_v3_completed";
-const SCORES_KEY = "freedom_v3_scores";
-const NAME_KEY = "freedom_student";
 
 function loadArray(key){
  try{
   const data = JSON.parse(localStorage.getItem(key) || "[]");
-  return Array.isArray(data)
-   ? data.filter(i => Number.isInteger(i) && i >= 0 && i < chapters.length)
-   : [];
- }catch(e){
-  return [];
- }
+  if(!Array.isArray(data)) return [];
+  return [...new Set(data.filter(i =>
+   Number.isInteger(i) && i >= 0 && i < chapters.length
+  ))];
+ }catch(e){return []}
 }
 
 function loadObject(key){
  try{
   const data = JSON.parse(localStorage.getItem(key) || "{}");
-  return data && typeof data === "object" && !Array.isArray(data)
-   ? data
-   : {};
- }catch(e){
-  return {};
- }
+  return data && typeof data === "object" && !Array.isArray(data) ? data : {};
+ }catch(e){return {}}
 }
 
 let completed = loadArray(PROGRESS_KEY);
 let scores = loadObject(SCORES_KEY);
 
 function saveProgress(){
- localStorage.setItem(PROGRESS_KEY, JSON.stringify(completed));
- localStorage.setItem(SCORES_KEY, JSON.stringify(scores));
+ localStorage.setItem(PROGRESS_KEY,JSON.stringify(completed));
+ localStorage.setItem(SCORES_KEY,JSON.stringify(scores));
+}
+
+function allChaptersPassed(){
+ return chapters.every((ch,i)=>completed.includes(i));
 }
 
 function showPage(id){
- document.querySelectorAll(".page").forEach(p=>{
-  p.classList.remove("active");
- });
-
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
  document.getElementById(id).classList.add("active");
-
  window.scrollTo({top:0,behavior:"smooth"});
-
  updateProgress();
-
- if(id === "certificatePage"){
-  updateCertificate();
- }
+ if(id==="certificatePage") updateCertificate();
 }
 
-// ==========================================
-// بناء بطاقات المحاور
-// ==========================================
-
 function makeCards(){
- const grid = document.getElementById("chapterGrid");
- grid.innerHTML = "";
-
+ const grid=document.getElementById("chapterGrid");
+ grid.innerHTML="";
  chapters.forEach((ch,i)=>{
-  const done = completed.includes(i);
-
-  const card = document.createElement("div");
-  card.className = "card";
-
-  card.innerHTML = `
-   <div class="number">
-    المحور ${String(i+1).padStart(2,"0")}
-    ${done ? "✓ مكتمل" : ""}
-   </div>
+  const done=completed.includes(i);
+  const card=document.createElement("div");
+  card.className="card";
+  card.innerHTML=`
+   <div class="number">المحور ${String(i+1).padStart(2,"0")} ${done?"✓ مكتمل":""}</div>
    <h3>${ch.title}</h3>
    <p>${ch.desc}</p>
-   <p style="color:var(--gold);margin-top:12px">
-    ${done ? "النتيجة: " + (scores[i] || 100) + "%" : "اضغط لبدء القراءة ←"}
-   </p>
+   <p style="color:var(--gold);margin-top:12px">${done?"النتيجة: "+(scores[i]||100)+"%":"اضغط لبدء القراءة ←"}</p>
   `;
-
-  card.onclick = ()=>openChapter(i);
+  card.onclick=()=>openChapter(i);
   grid.appendChild(card);
  });
 }
 
 function updateProgress(){
- completed = [...new Set(completed)];
-
- const count = completed.length;
- const percent = count / chapters.length * 100;
-
- document.getElementById("progressText").textContent =
-  count + " من 8";
-
- document.getElementById("progressBar").style.width =
-  percent + "%";
-
- document.getElementById("certProgress").textContent =
-  count + " / 8";
-
- document.getElementById("certBar").style.width =
-  percent + "%";
-
+ completed=[...new Set(completed)];
+ const count=completed.length;
+ const percent=count/chapters.length*100;
+ document.getElementById("progressText").textContent=count+" من 8";
+ document.getElementById("progressBar").style.width=percent+"%";
+ document.getElementById("certProgress").textContent=count+" / 8";
+ document.getElementById("certBar").style.width=percent+"%";
  makeCards();
 }
 
-// ==========================================
-// فتح المحاور
-// ==========================================
-
 function openChapter(i){
- current = i;
+ current=i;
+ const ch=chapters[i];
 
- const ch = chapters[i];
+ document.getElementById("chapterCount").textContent="المحور "+(i+1)+" من 8";
+ document.getElementById("chapterStatus").textContent=completed.includes(i)?"مكتمل ✓":"غير مكتمل";
+ document.getElementById("chapterProgress").style.width=completed.includes(i)?"100%":"0%";
+ document.getElementById("chapterContent").innerHTML=`<div class="article">${ch.content}</div>`;
 
- document.getElementById("chapterCount").textContent =
-  "المحور " + (i+1) + " من 8";
-
- document.getElementById("chapterStatus").textContent =
-  completed.includes(i) ? "مكتمل ✓" : "قيد الدراسة";
-
- document.getElementById("chapterProgress").style.width =
-  completed.includes(i) ? "100%" : "0%";
-
- document.getElementById("chapterContent").innerHTML =
-  `<div class="article">${ch.content}</div>`;
-
- document.getElementById("quizFeedback").textContent = "";
- document.getElementById("questions").innerHTML = "";
+ document.getElementById("quizFeedback").textContent="";
+ document.getElementById("questions").innerHTML="";
 
  ch.questions.forEach((q,qi)=>{
-  const div = document.createElement("div");
-  div.className = "question";
-
-  const title = document.createElement("h4");
-  title.textContent = (qi+1) + ". " + q[0];
-
+  const div=document.createElement("div");
+  div.className="question";
+  const title=document.createElement("h4");
+  title.textContent=(qi+1)+". "+q[0];
   div.appendChild(title);
 
   q[1].forEach((option,oi)=>{
-   const label = document.createElement("label");
-   label.className = "option";
-
-   const radio = document.createElement("input");
-   radio.type = "radio";
-   radio.name = "q" + qi;
-   radio.value = oi;
-
+   const label=document.createElement("label");
+   label.className="option";
+   const radio=document.createElement("input");
+   radio.type="radio";
+   radio.name="q"+qi;
+   radio.value=oi;
    label.appendChild(radio);
-   label.appendChild(document.createTextNode(" " + option));
-
+   label.appendChild(document.createTextNode(" "+option));
    div.appendChild(label);
   });
-
   document.getElementById("questions").appendChild(div);
  });
 
  showPage("reading");
 }
 
-// ==========================================
-// تصحيح الاختبارات
-// ==========================================
-
+// لا يوجد نجاح إلا بعد التصحيح والإجابة الصحيحة عن كل سؤال
 function gradeQuiz(){
- const qs = chapters[current].questions;
- const feedback = document.getElementById("quizFeedback");
- const selectedAnswers = [];
+ const qs=chapters[current].questions;
+ const feedback=document.getElementById("quizFeedback");
+ const selectedAnswers=[];
 
  for(let i=0;i<qs.length;i++){
-  const selected = document.querySelector(
-   `input[name="q${i}"]:checked`
-  );
-
+  const selected=document.querySelector(`input[name="q${i}"]:checked`);
   if(!selected){
-   feedback.style.color = "#ffcc70";
-   feedback.textContent =
-    "مازال ما جاوبتيش على جميع الأسئلة. اختار جواباً لكل سؤال أولاً.";
+   feedback.style.color="#ffcc70";
+   feedback.textContent="أجب عن جميع الأسئلة أولاً، ثم اضغط على تصحيح الاختبار.";
    return;
   }
-
   selectedAnswers.push(Number(selected.value));
  }
 
- let correct = 0;
-
+ let correct=0;
  qs.forEach((q,i)=>{
-  if(selectedAnswers[i] === q[2]){
-   correct++;
-  }
+  if(selectedAnswers[i]===q[2]) correct++;
  });
 
- const score = Math.round((correct / qs.length) * 100);
- scores[current] = score;
+ const score=Math.round(correct/qs.length*100);
+ scores[current]=score;
 
- if(correct === qs.length){
-
-  if(!completed.includes(current)){
-   completed.push(current);
-  }
-
-  feedback.style.color = "#8ee0a0";
-  feedback.textContent =
-   "ممتاز! أجبت عن جميع الأسئلة بشكل صحيح. تم اجتياز المحور بنجاح.";
-
-  document.getElementById("chapterStatus").textContent = "مكتمل ✓";
-  document.getElementById("chapterProgress").style.width = "100%";
-
-  showToast("تم اجتياز المحور بنجاح!");
-
+ if(correct===qs.length){
+  if(!completed.includes(current)) completed.push(current);
+  feedback.style.color="#8ee0a0";
+  feedback.textContent="تهانينا! لقد اجتزت هذا الاختبار بنجاح.";
+  document.getElementById("chapterStatus").textContent="مكتمل ✓";
+  document.getElementById("chapterProgress").style.width="100%";
+  showToast("تم اجتياز الاختبار بنجاح!");
  }else{
-
-  completed = completed.filter(i => i !== current);
-
-  feedback.style.color = "#ff9c9c";
-  feedback.textContent =
-   `أجبت بشكل صحيح عن ${correct} من ${qs.length}. نتيجتك ${score}%. لم تجتز الاختبار بعد؛ راجع إجاباتك وحاول مرة أخرى.`;
-
-  document.getElementById("chapterStatus").textContent = "لم يكتمل بعد";
-  document.getElementById("chapterProgress").style.width = "0%";
+  completed=completed.filter(i=>i!==current);
+  feedback.style.color="#ff9c9c";
+  feedback.textContent=`لم تجتز الاختبار. إجاباتك الصحيحة: ${correct} من ${qs.length}. راجع المحور وحاول مرة أخرى.`;
+  document.getElementById("chapterStatus").textContent="غير مكتمل";
+  document.getElementById("chapterProgress").style.width="0%";
  }
 
  saveProgress();
@@ -1399,82 +606,43 @@ function gradeQuiz(){
  updateCertificate();
 }
 
-// ==========================================
-// الانتقال إلى المحور التالي
-// ==========================================
-
 function nextChapter(){
-
  if(!completed.includes(current)){
-  showToast("خاصك تجتاز اختبار هذا المحور أولاً.");
-
-  document.getElementById("quizArea").scrollIntoView({
-   behavior:"smooth",
-   block:"center"
-  });
-
+  showToast("اجتز اختبار هذا المحور أولاً.");
+  document.getElementById("quizArea").scrollIntoView({behavior:"smooth",block:"center"});
   return;
  }
-
- if(current < chapters.length - 1){
-  openChapter(current + 1);
-
- }else if(completed.length === chapters.length){
+ if(current<chapters.length-1){
+  openChapter(current+1);
+ }else if(allChaptersPassed()){
   showPage("certificatePage");
-
  }else{
   showToast("أكمل الاختبارات المتبقية للحصول على الشهادة.");
   showPage("index");
  }
 }
 
-// ==========================================
-// نظام الشهادة وإدخال اسم القارئ
-// ==========================================
-
 function updateCertificate(){
+ const unlocked=allChaptersPassed();
+ const savedName=localStorage.getItem(NAME_KEY)||"";
 
- const unlocked = completed.length === chapters.length;
- const savedName = localStorage.getItem(NAME_KEY) || "";
+ document.getElementById("lockedCertificate").classList.toggle("hidden",unlocked);
+ document.getElementById("nameForm").classList.toggle("hidden",!unlocked||!!savedName);
+ document.getElementById("certificate").classList.toggle("hidden",!unlocked||!savedName);
+ document.getElementById("printBtn").classList.toggle("hidden",!unlocked||!savedName);
+ document.getElementById("editNameBtn").classList.toggle("hidden",!unlocked||!savedName);
 
- document.getElementById("lockedCertificate")
-  .classList.toggle("hidden", unlocked);
-
- document.getElementById("nameForm")
-  .classList.toggle("hidden", !unlocked || !!savedName);
-
- document.getElementById("certificate")
-  .classList.toggle("hidden", !unlocked || !savedName);
-
- document.getElementById("printBtn")
-  .classList.toggle("hidden", !unlocked || !savedName);
-
- document.getElementById("editNameBtn")
-  .classList.toggle("hidden", !unlocked || !savedName);
-
- if(unlocked && savedName){
-
-  document.getElementById("studentName").textContent = savedName;
-
-  const total = chapters.reduce(
-   (sum,ch,i)=>sum + (Number(scores[i]) || 100),
-   0
-  );
-
-  document.getElementById("finalScore").textContent =
-   Math.round(total / chapters.length) + "%";
-
-  document.getElementById("certDate").textContent =
-   new Date().toLocaleDateString("ar-MA");
+ if(unlocked&&savedName){
+  document.getElementById("studentName").textContent=savedName;
+  const total=chapters.reduce((sum,ch,i)=>sum+(Number(scores[i])||100),0);
+  document.getElementById("finalScore").textContent=Math.round(total/chapters.length)+"%";
+  document.getElementById("certDate").textContent=new Date().toLocaleDateString("ar-MA");
  }
 }
 
-// إصدار الشهادة بالاسم المدخل
-
 function issueCertificate(){
-
- const input = document.getElementById("studentNameInput");
- const name = input.value.trim();
+ const input=document.getElementById("studentNameInput");
+ const name=input.value.trim();
 
  if(!name){
   showToast("المرجو إدخال اسمك الكامل أولاً.");
@@ -1482,74 +650,62 @@ function issueCertificate(){
   return;
  }
 
- if(completed.length !== chapters.length){
-  showToast("أكمل المحاور الثمانية أولاً.");
+ if(!allChaptersPassed()){
+  showToast("أكمل المحاور الثمانية واجتز اختباراتها أولاً.");
   return;
  }
 
  localStorage.setItem(NAME_KEY,name);
-
  updateCertificate();
-
  showToast("تم إصدار شهادتك بنجاح!");
 }
 
-// تعديل الاسم
-
 function editStudentName(){
-
- const oldName = localStorage.getItem(NAME_KEY) || "";
-
- document.getElementById("studentNameInput").value = oldName;
-
+ const oldName=localStorage.getItem(NAME_KEY)||"";
+ document.getElementById("studentNameInput").value=oldName;
  document.getElementById("nameForm").classList.remove("hidden");
  document.getElementById("certificate").classList.add("hidden");
-
  document.getElementById("printBtn").classList.add("hidden");
  document.getElementById("editNameBtn").classList.add("hidden");
-
  window.scrollTo({top:0,behavior:"smooth"});
 }
 
-// طباعة الشهادة
-
 function printCertificate(){
-
- const name = localStorage.getItem(NAME_KEY);
-
- if(completed.length !== chapters.length || !name){
+ if(!allChaptersPassed()||!localStorage.getItem(NAME_KEY)){
   showToast("أكمل الرحلة وأدخل اسمك أولاً.");
   return;
  }
-
  window.print();
 }
 
-// ==========================================
-// التنبيهات
-// ==========================================
+function resetAllProgress(){
+ const answer=confirm("هل أنت متأكد؟ سيتم حذف نتائج الاختبارات والاسم المحفوظ والبدء من الصفر.");
+ if(!answer) return;
 
-function showToast(message){
+ localStorage.removeItem(PROGRESS_KEY);
+ localStorage.removeItem(SCORES_KEY);
+ localStorage.removeItem(NAME_KEY);
 
- const t = document.getElementById("toast");
+ completed=[];
+ scores={};
 
- t.textContent = message;
- t.style.display = "block";
-
- setTimeout(()=>{
-  t.style.display = "none";
- },2600);
+ updateProgress();
+ updateCertificate();
+ showPage("index");
+ showToast("تمت إعادة ضبط الرحلة. يمكنك البدء من جديد.");
 }
 
-// ==========================================
-// تشغيل المشروع
-// ==========================================
+function showToast(message){
+ const t=document.getElementById("toast");
+ t.textContent=message;
+ t.style.display="block";
+ setTimeout(()=>{t.style.display="none"},2800);
+}
 
+// بدء المشروع
 updateProgress();
 updateCertificate();
-
 </script>
-
 </body>
 </html>
 
