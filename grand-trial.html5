@@ -1,0 +1,1200 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المحاكمة الكبرى للعقل | THE GRAND TRIAL</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@400;700&display=swap');
+
+:root{
+--bg:#08090c;
+--panel:#111319;
+--red:#a51d2d;
+--gold:#c9a45c;
+--white:#eeeae2;
+--muted:#999;
+--line:#292a30;
+--green:#67c69a;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--white);
+font-family:'Cairo',sans-serif;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:0;
+background:
+radial-gradient(ellipse at 50% 0%,#3b1018 0%,transparent 48%),
+repeating-linear-gradient(0deg,transparent 0 3px,#ffffff05 4px);
+}
+
+#particles{
+position:fixed;
+inset:0;
+z-index:0;
+pointer-events:none;
+}
+
+.screen{
+position:relative;
+z-index:1;
+display:none;
+min-height:100vh;
+}
+
+.screen.active{display:block}
+
+button{
+font-family:inherit;
+cursor:pointer;
+}
+
+.gold{color:var(--gold)}
+.red{color:#e05a65}
+.muted{color:var(--muted)}
+
+.kicker{
+letter-spacing:4px;
+color:var(--gold);
+font-size:11px;
+}
+
+.btn{
+border:1px solid var(--gold);
+background:transparent;
+color:var(--gold);
+padding:13px 25px;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+background:var(--gold);
+color:#090909;
+box-shadow:0 0 25px #c9a45c55;
+}
+
+.btn.redbtn{
+border-color:var(--red);
+color:#ff8790;
+}
+
+.btn.redbtn:hover{
+background:var(--red);
+color:white;
+}
+
+h1,h2,h3,p{line-height:1.9}
+h1{font-family:'Amiri',serif}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 5%;
+border-bottom:1px solid var(--line);
+position:relative;
+z-index:3;
+background:#08090cdd;
+}
+
+.logo{
+font-weight:900;
+color:var(--gold);
+letter-spacing:2px;
+}
+
+.header-right{
+font-size:11px;
+color:#999;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:35px 20px;
+position:relative;
+}
+
+.hero-content{max-width:850px}
+
+.seal{
+width:115px;
+height:115px;
+border:2px solid var(--gold);
+border-radius:50%;
+display:grid;
+place-items:center;
+margin:0 auto 28px;
+color:var(--gold);
+font-size:48px;
+box-shadow:0 0 35px #c9a45c22,inset 0 0 25px #c9a45c18;
+}
+
+.hero h1{
+font-size:clamp(42px,8vw,86px);
+margin:5px 0;
+}
+
+.hero p{
+color:#aaa;
+max-width:650px;
+margin:15px auto 30px;
+}
+
+.hero .sub{
+font-size:12px;
+letter-spacing:5px;
+color:#e15c66;
+}
+
+.line{
+height:1px;
+background:linear-gradient(90deg,transparent,var(--gold),transparent);
+margin:25px auto;
+width:75%;
+}
+
+.warning{
+font-size:11px;
+color:#888;
+margin-top:25px;
+}
+
+/* رسالة إيقاظ العقل */
+
+.mind-awakening{
+max-width:760px;
+margin:25px auto;
+padding:22px 25px;
+border:1px solid rgba(201,164,92,.55);
+border-radius:14px;
+background:linear-gradient(135deg,rgba(201,164,92,.12),rgba(165,29,45,.08));
+color:#e8dfcf;
+line-height:2.2;
+font-size:15px;
+text-align:center;
+box-shadow:0 0 25px rgba(201,164,92,.08);
+position:relative;
+}
+
+.mind-title{
+color:var(--gold);
+font-size:21px;
+font-weight:900;
+margin-bottom:10px;
+text-shadow:0 0 15px #c9a45c55;
+}
+
+/* ختم الباحث بدون رموز */
+
+.researcher-seal{
+display:inline-block;
+position:relative;
+margin:25px auto 18px;
+padding:13px 32px;
+border:3px double #c9a45c;
+outline:1px solid rgba(201,164,92,.45);
+outline-offset:5px;
+color:#e5c47d;
+background:linear-gradient(135deg,#2b2113,#111319);
+font-family:'Amiri',serif;
+font-size:20px;
+font-weight:bold;
+letter-spacing:1px;
+border-radius:5px;
+text-shadow:0 0 12px rgba(201,164,92,.4);
+box-shadow:0 0 25px rgba(201,164,92,.13);
+}
+
+.wrap{
+max-width:1050px;
+margin:auto;
+padding:45px 22px;
+}
+
+.section-title{
+font-family:'Amiri';
+font-size:35px;
+margin:0 0 8px;
+}
+
+.section-desc{
+color:#999;
+font-size:13px;
+margin-bottom:28px;
+}
+
+.card{
+background:linear-gradient(145deg,#17191f,#0d0e12);
+border:1px solid var(--line);
+padding:25px;
+margin:15px 0;
+box-shadow:0 15px 45px #0005;
+}
+
+.card h3{
+color:var(--gold);
+margin-top:0;
+}
+
+.case-top{
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.stamp{
+border:1px solid var(--red);
+color:#ed6570;
+padding:7px 14px;
+transform:rotate(-3deg);
+font-size:12px;
+font-weight:bold;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+
+.evidence{
+min-height:180px;
+cursor:pointer;
+position:relative;
+border:1px solid #35333a;
+background:#14151a;
+padding:20px;
+transition:.25s;
+}
+
+.evidence:hover{
+border-color:var(--gold);
+transform:translateY(-4px);
+}
+
+.evidence .num{
+font-size:30px;
+color:#6b5551;
+font-family:serif;
+}
+
+.evidence h3{
+font-size:17px;
+color:var(--gold);
+}
+
+.evidence p{
+font-size:12px;
+color:#aaa;
+}
+
+.evidence.locked{
+opacity:.45;
+cursor:not-allowed;
+}
+
+.tag{
+display:inline-block;
+border:1px solid #68434a;
+color:#e28b91;
+padding:3px 8px;
+font-size:10px;
+}
+
+.modal{
+display:none;
+position:fixed;
+inset:0;
+background:#000d;
+z-index:20;
+align-items:center;
+justify-content:center;
+padding:18px;
+}
+
+.modal.show{display:flex}
+
+.modal-box{
+width:min(600px,100%);
+background:#14151a;
+border:1px solid var(--gold);
+padding:28px;
+max-height:85vh;
+overflow:auto;
+}
+
+.modal-box h2{color:var(--gold)}
+
+.close{
+float:left;
+background:none;
+border:0;
+color:#aaa;
+font-size:24px;
+}
+
+.progress{
+height:5px;
+background:#28282d;
+margin:18px 0;
+}
+
+.progress span{
+display:block;
+height:100%;
+background:var(--gold);
+width:0;
+transition:.3s;
+}
+
+.witness{
+border-right:3px solid var(--red);
+padding:12px 18px;
+background:#19171a;
+margin:15px 0;
+}
+
+.witness h3{
+color:#e77c84;
+margin:0;
+}
+
+.witness p{
+font-size:14px;
+color:#ccc;
+}
+
+.choice{
+display:block;
+width:100%;
+text-align:right;
+padding:14px;
+margin:10px 0;
+background:#17191f;
+border:1px solid #34343a;
+color:#ddd;
+}
+
+.choice:hover{
+border-color:var(--gold);
+color:var(--gold);
+}
+
+.choice.selected{
+border-color:var(--gold);
+background:#32291b;
+}
+
+.choice:disabled{
+opacity:.6;
+cursor:default;
+}
+
+.nav{
+display:flex;
+gap:8px;
+flex-wrap:wrap;
+margin:25px 0;
+}
+
+.nav button{
+background:#15161b;
+color:#bbb;
+border:1px solid #333;
+padding:10px 14px;
+}
+
+.nav button.active{
+color:var(--gold);
+border-color:var(--gold);
+}
+
+input{
+width:100%;
+padding:14px;
+background:#090a0d;
+border:1px solid #444;
+color:white;
+font-family:inherit;
+margin:10px 0;
+}
+
+footer{
+text-align:center;
+padding:35px;
+color:#666;
+border-top:1px solid #222;
+font-size:11px;
+}
+
+#certificate{
+background:#f1e9d8;
+color:#251d17;
+padding:35px;
+border:10px double #98733b;
+text-align:center;
+font-family:'Amiri',serif;
+}
+
+#certificate h1{
+font-size:36px;
+color:#765123;
+}
+
+#certificate .cert-name{
+font-size:30px;
+border-bottom:1px solid #98733b;
+padding:10px;
+}
+
+#certificate p{line-height:2}
+
+.hidden{display:none!important}
+
+.note{
+padding:15px;
+border:1px solid #5d4930;
+background:#201b13;
+color:#d7bd86;
+margin:15px 0;
+}
+
+.timeline{
+border-right:2px solid var(--gold);
+padding-right:18px;
+margin:20px 0;
+}
+
+.timeline div{margin:18px 0}
+.timeline b{color:var(--gold)}
+.center{text-align:center}
+
+@media(max-width:600px){
+header{padding:14px}
+.header-right{display:none}
+.wrap{padding:30px 15px}
+.card{padding:18px}
+.mind-awakening{
+font-size:13px;
+padding:20px 17px;
+}
+.researcher-seal{
+font-size:17px;
+padding:12px 27px;
+}
+}
+
+@media print{
+body{background:white}
+body *{visibility:hidden!important}
+#certificate,#certificate *{visibility:visible!important}
+#certificate{
+position:absolute;
+inset:0;
+width:100%;
+min-height:100vh;
+}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<section id="intro" class="screen active">
+<div class="hero">
+<div class="hero-content">
+
+<div class="seal">⚖</div>
+
+<div class="kicker">THE GRAND TRIAL OF THE MIND</div>
+
+<h1>المحاكمة الكبرى <span class="gold">للعقل</span></h1>
+
+<div class="sub">الحقيقة ليست دائماً ما تراه</div>
+
+<div class="line"></div>
+
+<p>
+هناك قضية لم تُغلق منذ سنوات. ثلاثة شهود، أدلة متناقضة، ورسائل مجهولة.
+حقيقة واحدة تنتظر من يكتشفها. لكن قبل أن تحاكم المتهم...
+هل أنت مستعد لمحاكمة طريقة تفكيرك؟
+</p>
+
+<div class="mind-awakening">
+
+<div class="mind-title">أيقظ عقلك... وأطلق قدراتك</div>
+
+هذه القضية ليست مجرد اختبار عادي، بل رحلة لاكتشاف قدراتك العقلية
+وإحياء الخلايا العقلية النائمة في دماغك!
+
+ستحتاج إلى تشغيل حواسك والانتباه إلى أدق التفاصيل،
+وتوظيف بصرك وسمعك وذاكرتك وقوة ملاحظتك،
+وشحذ تفكيرك وتحليلك وربط الأحداث ببعضها.
+
+لا تكتفِ بما تراه أمامك، بل ابحث عما تخفيه التفاصيل.
+كل كلمة قد تحمل معنى، وكل دليل قد يغير مسار القضية.
+
+<strong class="gold">
+استعمل جميع قدراتك العقلية، واختبر نفسك، واكتشف إلى أي مدى تستطيع الوصول إلى الحقيقة.
+</strong>
+
+</div>
+
+<div style="text-align:center">
+<div class="researcher-seal">
+إنشاء الباحث: أبو واب
+</div>
+</div>
+
+<button class="btn" onclick="startCase()">دخول قاعة المحاكمة ←</button>
+
+<div class="warning">
+ملف سري رقم 001 — تجربة فكرية تفاعلية خيالية
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="case" class="screen">
+
+<header>
+<div class="logo">⚖ THE GRAND TRIAL</div>
+<div class="header-right">ملف القضية: 001 / سري للغاية</div>
+</header>
+
+<main class="wrap">
+
+<div class="case-top">
+<div>
+<div class="kicker">CONFIDENTIAL CASE FILE</div>
+<h1 class="section-title">قضية اختفاء المخطوطة</h1>
+<p class="muted">المحكمة العليا — قسم التحقيقات الفكرية</p>
+</div>
+<div class="stamp">سري للغاية</div>
+</div>
+
+<div class="card">
+<h3>ملخص القضية</h3>
+<p>
+في ليلة غامضة، اختفت مخطوطة نادرة من مكتبة القصر.
+كان في المبنى ثلاثة أشخاص فقط: الحارس، والباحثة، ومدير الأرشيف.
+وُجهت الشبهة إلى المدير، لكن ظهور أدلة جديدة جعل القضية أكثر تعقيداً.
+</p>
+<p class="gold">مهمتك: لا تبحث عن أسرع إجابة، بل عن أقوى تفسير تدعمه الأدلة.</p>
+</div>
+
+<div class="card">
+<div class="case-top">
+<b>تقدم التحقيق</b>
+<span id="investigationCount" class="gold">0 / 7</span>
+</div>
+<div class="progress"><span id="investigationProgress"></span></div>
+<p class="muted" id="caseStatus">ابدأ بفحص الأدلة واستجواب الشهود.</p>
+</div>
+
+<div class="nav">
+<button class="active" onclick="showTab('evidence',this)">الأدلة</button>
+<button onclick="showTab('witnesses',this)">الشهود</button>
+<button onclick="showTab('analysis',this)">تحليل القضية</button>
+<button onclick="showTab('timeline',this)">الخط الزمني</button>
+<button onclick="showTab('verdict',this)">إصدار الحكم</button>
+</div>
+
+<div id="evidence" class="tab">
+<h2 class="section-title">غرفة الأدلة</h2>
+<p class="section-desc">افحص الأدلة السبعة. بعض الأسرار لا تظهر إلا بعد استجواب الشهود.</p>
+<div class="grid" id="evidenceGrid"></div>
+
+<div class="card">
+<b>الأدلة التي فحصتها</b>
+<span id="evidenceCount" class="gold">0 / 7</span>
+<div class="progress"><span id="evidenceProgress"></span></div>
+</div>
+</div>
+
+<div id="witnesses" class="tab hidden">
+<h2 class="section-title">قاعة الاستجواب</h2>
+<p class="section-desc">كل شاهد يملك رواية، لكن هل تتطابق الروايات مع الوقائع؟</p>
+
+<div class="witness">
+<h3>الشاهد الأول: الحارس</h3>
+<p>«رأيت مدير الأرشيف قرب المكتبة. كان يحمل شيئاً، لكنني لم أستطع تمييزه.»</p>
+<button class="btn" onclick="questionWitness(0)">استجواب الحارس</button>
+</div>
+
+<div class="witness">
+<h3>الشاهدة الثانية: الباحثة</h3>
+<p>«كنت في الطابق الثاني. سمعت صوت سقوط شيء، ثم رأيت شخصاً يغادر الممر.»</p>
+<button class="btn" onclick="questionWitness(1)">استجواب الباحثة</button>
+</div>
+
+<div class="witness">
+<h3>الشاهد الثالث: مدير الأرشيف</h3>
+<p>«لم أسرق المخطوطة. كنت أبحث عن وثيقة نقل قديمة.»</p>
+<button class="btn" onclick="questionWitness(2)">استجواب المدير</button>
+</div>
+
+<div class="card">
+<h3>ملاحظة المحقق</h3>
+<p>كل استجواب قد يكشف تناقضاً أو يفتح دليلاً جديداً. لا تتسرع في الحكم.</p>
+</div>
+</div>
+
+<div id="analysis" class="tab hidden">
+<h2 class="section-title">مختبر التحليل</h2>
+<p class="section-desc">اختبر جودة استنتاجك. لكل سؤال محاولة واحدة.</p>
+
+<div class="card">
+<h3>السؤال الأول: الملاحظة والاستنتاج</h3>
+<p>الحارس رأى المدير قرب المكتبة، فاستنتج أنه سرق المخطوطة. ما الصحيح؟</p>
+<button class="choice" onclick="answerAnalysis(this,0,0)">رؤية المدير دليل مباشر على السرقة.</button>
+<button class="choice" onclick="answerAnalysis(this,0,1)">رؤيته ملاحظة، والسرقة استنتاج يحتاج أدلة إضافية.</button>
+<p id="analysisFeedback0" class="gold"></p>
+</div>
+
+<div class="card">
+<h3>السؤال الثاني: الدليل الغائب</h3>
+<p>لم يظهر اسم الباحثة في سجل الدخول. ماذا نستنتج؟</p>
+<button class="choice" onclick="answerAnalysis(this,1,0)">هذا يثبت أنها لم تدخل المبنى.</button>
+<button class="choice" onclick="answerAnalysis(this,1,1)">لا يكفي وحده لإثبات أنها لم تدخل.</button>
+<p id="analysisFeedback1" class="gold"></p>
+</div>
+
+<div class="card">
+<h3>السؤال الثالث: التناقض</h3>
+<p>قال الحارس إنه رأى المدير يحمل صندوقاً، لكنه اعترف بأنه لم يرَ محتوى الصندوق. ما الحكم؟</p>
+<button class="choice" onclick="answerAnalysis(this,2,0)">الصندوق يحتوي حتماً على المخطوطة.</button>
+<button class="choice" onclick="answerAnalysis(this,2,1)">لا نعرف محتوى الصندوق من الشهادة وحدها.</button>
+<p id="analysisFeedback2" class="gold"></p>
+</div>
+
+<div class="card">
+<h3>السؤال الرابع: قوة الدليل</h3>
+<p>أي الأدلة أقوى في إثبات نقل المخطوطة بشكل رسمي؟</p>
+<button class="choice" onclick="answerAnalysis(this,3,0)">رسالة مجهولة غير موقعة.</button>
+<button class="choice" onclick="answerAnalysis(this,3,1)">وثيقة نقل موثقة مع سجل إداري قابل للتحقق.</button>
+<p id="analysisFeedback3" class="gold"></p>
+</div>
+</div>
+
+<div id="timeline" class="tab hidden">
+<h2 class="section-title">الخط الزمني للقضية</h2>
+<p class="section-desc">رتّب الأحداث ذهنياً، وابحث عن الفجوة التي غابت عن المحققين.</p>
+
+<div class="card timeline">
+<div><b>قبل الحادثة</b><p>ظهرت رسالة تطلب نقل المخطوطة قبل نهاية الأسبوع.</p></div>
+<div><b>مساء الحادثة</b><p>دخل مدير الأرشيف المكتبة ببطاقته الرسمية.</p></div>
+<div><b>بعد ذلك</b><p>سمعت الباحثة صوتاً في الممر ورأت شخصاً غير واضح المعالم.</p></div>
+<div><b>أثناء التحقيق</b><p>أشار الحارس إلى المدير باعتباره آخر شخص رآه قرب المكتبة.</p></div>
+<div><b>الدليل الحاسم</b><p>ظهرت وثيقة نقل رسمية في النسخة الاحتياطية للنظام.</p></div>
+</div>
+
+<div class="note">
+السؤال: هل حدثت سرقة فعلاً، أم أن المحققين بنوا القضية على افتراض لم يتم التحقق منه؟
+</div>
+
+<button class="btn" onclick="openEvidence(6)">فحص سجل النظام السري</button>
+</div>
+
+<div id="verdict" class="tab hidden">
+<h2 class="section-title">لحظة إصدار الحكم</h2>
+<p class="section-desc">لن تستطيع إصدار الحكم النهائي قبل فحص الأدلة واستكمال التحليل.</p>
+
+<div class="card">
+<h3>من المسؤول عن اختفاء المخطوطة؟</h3>
+
+<button class="choice" onclick="chooseVerdict('guard',this)">الحارس</button>
+<button class="choice" onclick="chooseVerdict('researcher',this)">الباحثة</button>
+<button class="choice" onclick="chooseVerdict('director',this)">مدير الأرشيف</button>
+<button class="choice" onclick="chooseVerdict('unknown',this)">لا توجد أدلة كافية لإدانة أي شخص</button>
+
+<p id="verdictSelected" class="gold"></p>
+
+<button class="btn redbtn" onclick="revealTruth()">إصدار الحكم النهائي</button>
+</div>
+</div>
+
+</main>
+
+<footer>THE GRAND TRIAL OF THE MIND — إعداد وإشراف عبدالله الحرشاوي</footer>
+</section>
+
+<section id="result" class="screen">
+
+<header>
+<div class="logo">⚖ THE FINAL VERDICT</div>
+<div class="header-right">الملف 001 — النتيجة</div>
+</header>
+
+<main class="wrap">
+
+<div class="seal">⚖</div>
+
+<div class="kicker center">THE TRUTH HAS BEEN REVEALED</div>
+<h1 class="section-title center">الحقيقة وراء القضية</h1>
+
+<div class="card">
+<h3>ما الذي حدث فعلاً؟</h3>
+<p>
+تكشف النسخة الاحتياطية أن المخطوطة نُقلت قبل تلك الليلة إلى غرفة الحفظ المؤقت،
+بناءً على طلب إداري موثق. لم تقع سرقة أصلاً.
+دخل مدير الأرشيف المكتبة للبحث عن وثيقة النقل،
+بينما خلط الحارس بين وجوده في المكان وبين افتراضه أنه أخذ المخطوطة.
+</p>
+<p class="gold">الحقيقة: لم يكن هناك دليل على سرقة المخطوطة.</p>
+</div>
+
+<div class="card">
+<h3>كشف تناقضات الشهود</h3>
+<p>
+الحارس لم يرَ المخطوطة في يد المدير، والباحثة لم تتعرف على الشخص الذي غادر الممر،
+والمدير قدم تفسيراً دعمه سجل النقل. هذه التفاصيل تضعف الاتهام الأولي.
+</p>
+</div>
+
+<div class="card">
+<h3>تقييم تجربتك</h3>
+<p id="resultText"></p>
+<div class="progress"><span id="resultProgress"></span></div>
+<p class="muted" id="verdictComment"></p>
+<p class="muted">هذا التقييم يقيس اختياراتك داخل هذه القصة فقط، ولا يقيس ذكاءك أو شخصيتك.</p>
+</div>
+
+<div class="card">
+<h3>احصل على شهادة المشاركة</h3>
+<p>أدخل اسمك كما تريد ظهوره في الشهادة.</p>
+
+<input id="participant" placeholder="الاسم الكامل">
+
+<button class="btn" onclick="makeCertificate()">إنشاء الشهادة</button>
+
+<div id="certArea" class="hidden" style="margin-top:25px">
+
+<div id="certificate">
+<div style="font-size:13px;letter-spacing:4px">THE GRAND TRIAL OF THE MIND</div>
+<h1>شهادة إتمام المحاكمة</h1>
+<p>تشهد إدارة المحاكمة الكبرى للعقل بأن</p>
+<div class="cert-name" id="certName"></div>
+
+<p>
+قد أتم التجربة الفكرية التفاعلية للقضية رقم 001،
+<br>
+واستكشف الأدلة وشارك في تحليل القضية وإصدار الحكم.
+</p>
+
+<p>النتيجة: <b id="certScore"></b></p>
+<p>مُنحت هذه الشهادة من طرف</p>
+<h2 style="color:#765123">عبدالله الحرشاوي</h2>
+<p id="certDate"></p>
+<div style="font-size:12px">شهادة مشاركة رقم: <span id="certNumber"></span></div>
+<div style="font-size:32px;color:#98733b;margin-top:12px">⚖</div>
+</div>
+
+<button class="btn" style="margin-top:15px" onclick="window.print()">طباعة / حفظ PDF</button>
+</div>
+</div>
+
+<button class="btn redbtn" onclick="location.reload()">إعادة المحاكمة من البداية</button>
+
+</main>
+
+<footer>تم إغلاق الملف رقم 001 — THE GRAND TRIAL</footer>
+</section>
+
+<div id="modal" class="modal" onclick="if(event.target===this)closeModal()">
+<div class="modal-box">
+<button class="close" onclick="closeModal()">×</button>
+<div id="modalContent"></div>
+</div>
+</div>
+
+<script>
+const canvas=document.getElementById('particles');
+const ctx=canvas.getContext('2d');
+let dots=[];
+
+function resize(){
+canvas.width=innerWidth;
+canvas.height=innerHeight;
+dots=Array.from({length:65},()=>({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+r:Math.random()*1.8+.3,
+v:Math.random()*.35+.08
+}));
+}
+
+resize();
+addEventListener('resize',resize);
+
+function animate(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+dots.forEach(d=>{
+d.y-=d.v;
+if(d.y<0){
+d.y=canvas.height;
+d.x=Math.random()*canvas.width;
+}
+ctx.fillStyle='rgba(201,164,92,.45)';
+ctx.beginPath();
+ctx.arc(d.x,d.y,d.r,0,Math.PI*2);
+ctx.fill();
+});
+requestAnimationFrame(animate);
+}
+
+animate();
+
+let inspected=new Set();
+let interviewed=new Set();
+let analysisAnswers=new Set();
+let analysisScore=0;
+let verdict=null;
+let unlocked=new Set([0,1,2,3]);
+let finalSubmitted=false;
+
+const evidence=[
+{
+title:'الدليل الأول: سجل الدخول',
+tag:'دليل مادي',
+body:'يظهر السجل أن مدير الأرشيف استعمل بطاقته للدخول إلى المكتبة. لكنه لا يثبت أنه أخذ المخطوطة. إنه يثبت وجوده فقط.'
+},
+{
+title:'الدليل الثاني: الرسالة المجهولة',
+tag:'رسالة غامضة',
+body:'تقول الرسالة: «يجب نقل النسخة قبل نهاية الأسبوع». لا يوجد توقيع واضح. قد تكون إشارة إلى نقل إداري، لكنها لا تثبت ذلك وحدها.'
+},
+{
+title:'الدليل الثالث: ساعة الحائط',
+tag:'دليل زمني',
+body:'توقفت الساعة عند وقت متأخر. لكن تقرير الصيانة يشير إلى خلل قديم في آلية الساعة. لا يمكن اعتمادها لتحديد توقيت الحادثة.'
+},
+{
+title:'الدليل الرابع: النسخة الاحتياطية',
+tag:'دليل رقمي',
+body:'تحتوي النسخة الاحتياطية على إشارة إلى عملية نقل رسمية. لكن الملف مشفر جزئياً، ويجب فحص سجل النظام لفهمه بالكامل.'
+},
+{
+title:'الدليل الخامس: أثر الصندوق',
+tag:'دليل مادي مخفي',
+body:'عُثر على أثر غبار مستطيل قرب باب المكتبة، يشبه آثار صندوق أرشيفي. لكنه لا يثبت أن الصندوق كان يحتوي على المخطوطة.'
+},
+{
+title:'الدليل السادس: قصاصة الورق',
+tag:'دليل مخفي',
+body:'القصاصة تحمل الرمز «H-27». يظهر أن هذا الرمز مرتبط بغرفة الحفظ المؤقت، وليس باسم شخص.'
+},
+{
+title:'الدليل السابع: سجل النظام السري',
+tag:'الدليل الحاسم',
+body:'تُظهر النسخة الاحتياطية أن وثيقة نقل المخطوطة إلى غرفة الحفظ المؤقت سُجلت رسمياً، وأن عملية النقل تمت قبل ليلة التحقيق. لا توجد إشارة إلى سرقة.'
+}
+];
+
+function startCase(){
+showScreen('case');
+renderEvidence();
+updateProgress();
+}
+
+function showScreen(id){
+document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+
+function showTab(id,btn){
+document.querySelectorAll('.tab').forEach(t=>t.classList.add('hidden'));
+document.getElementById(id).classList.remove('hidden');
+document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+
+function renderEvidence(){
+document.getElementById('evidenceGrid').innerHTML=evidence.map((e,i)=>{
+let locked=i>=4&&!unlocked.has(i);
+return `<div class="evidence ${locked?'locked':''}" onclick="${locked?'':`openEvidence(${i})`}">
+<div class="num">${String(i+1).padStart(2,'0')}</div>
+<span class="tag">${locked?'مغلق':e.tag}</span>
+<h3>${locked?'دليل سري مقفل':e.title}</h3>
+<p>${locked?'يتطلب هذا الدليل اكتشاف خيط جديد في التحقيق.':i<4?'اضغط لفحص الدليل.':'اضغط لقراءة الدليل المكتشف.'}</p>
+</div>`;
+}).join('');
+}
+
+function updateProgress(){
+document.getElementById('evidenceCount').textContent=inspected.size+' / 7';
+document.getElementById('evidenceProgress').style.width=(inspected.size/7*100)+'%';
+document.getElementById('investigationCount').textContent=inspected.size+' / 7';
+document.getElementById('investigationProgress').style.width=(inspected.size/7*100)+'%';
+
+document.getElementById('caseStatus').textContent=
+inspected.size===7
+?'تم فتح جميع الأدلة. يمكنك مراجعة التحقيق قبل الحكم.'
+:'كل دليل قد يغير مسار القضية. تابع التحقيق.';
+}
+
+function openEvidence(i){
+if(i>=4&&!unlocked.has(i))return;
+
+inspected.add(i);
+
+document.getElementById('modalContent').innerHTML=
+`<div class="kicker">EVIDENCE ${String(i+1).padStart(2,'0')}</div>
+<h2>${evidence[i].title}</h2>
+<span class="tag">${evidence[i].tag}</span>
+<p>${evidence[i].body}</p>
+<p class="gold">تم تسجيل فحص هذا الدليل في ملف التحقيق.</p>`;
+
+document.getElementById('modal').classList.add('show');
+updateProgress();
+}
+
+function closeModal(){
+document.getElementById('modal').classList.remove('show');
+}
+
+const witnesses=[
+{
+name:'الحارس',
+questions:[
+{
+q:'هل رأيت المدير يحمل المخطوطة بنفسها؟',
+a:'لا. رأيته يحمل شيئاً يشبه ملفاً أو صندوقاً صغيراً، لكنني لم أرَ محتواه.',
+opts:['هل أنت متأكد أنه كان صندوقاً؟','هل رأيت المخطوطة؟'],
+answers:['لا أستطيع الجزم، كانت الإضاءة ضعيفة.','لا، لم أرَ المخطوطة بعيني.']
+},
+{
+q:'هل تعرف وقت رؤيتك للمدير؟',
+a:'اعتمدت على ساعة الحائط في الممر، لكنني علمت لاحقاً أنها كانت معطلة.',
+opts:['هل يمكن أن يكون تقديرك للوقت خاطئاً؟'],
+answers:['نعم، هذا ممكن.']
+}
+]
+},
+{
+name:'الباحثة',
+questions:[
+{
+q:'هل تعرفين الشخص الذي غادر الممر؟',
+a:'لم أتمكن من رؤية وجهه بوضوح، لكنني اعتقدت أنه المدير بسبب طول قامته.',
+opts:['هل يمكن أن يكون شخصاً آخر؟','هل رأيت المخطوطة؟'],
+answers:['نعم، لم أتعرف على ملامحه.','لا، لم أرَ المخطوطة في تلك الليلة.']
+},
+{
+q:'ما الصوت الذي سمعتِه؟',
+a:'كان صوت سقوط شيء معدني، وليس صوت فتح خزنة أو كسر قفل.',
+opts:['هل رأيت شيئاً يسقط؟'],
+answers:['لا، سمعت الصوت فقط.']
+}
+]
+},
+{
+name:'مدير الأرشيف',
+questions:[
+{
+q:'لماذا دخلت المكتبة؟',
+a:'كنت أبحث عن وثيقة نقل المخطوطة إلى غرفة الحفظ المؤقت.',
+opts:['هل تملك دليلاً؟','لماذا لم تخبر المحققين بذلك منذ البداية؟'],
+answers:['نعم، توجد نسخة احتياطية في النظام.','لم أكن أعلم أن النقل سيُفسر على أنه سرقة.']
+},
+{
+q:'هل حملت صندوقاً تلك الليلة؟',
+a:'نعم، كان صندوقاً يحتوي على ملفات إدارية، وليس المخطوطة.',
+opts:['هل يمكن التحقق من ذلك؟'],
+answers:['نعم، يوجد سجل إداري يحدد محتوى الصندوق.']
+}
+]
+}
+];
+
+function questionWitness(i){
+interviewed.add(i);
+
+let w=witnesses[i];
+let html=`<div class="kicker">INTERROGATION ROOM</div><h2>استجواب ${w.name}</h2>`;
+
+w.questions.forEach((q,j)=>{
+html+=`<div class="witness">
+<b>المحقق: ${q.q}</b>
+<p>الشاهد: ${q.a}</p>`;
+
+q.opts.forEach((op,k)=>{
+html+=`<button class="choice" onclick="witnessFollow(${i},${j},${k},this)">${op}</button>`;
+});
+
+html+='</div>';
+});
+
+html+='<p class="gold">تم تسجيل الاستجواب. افحص التناقضات بين الروايات.</p>';
+
+document.getElementById('modalContent').innerHTML=html;
+document.getElementById('modal').classList.add('show');
+
+unlockEvidence();
+}
+
+function witnessFollow(i,j,k,btn){
+if(btn.dataset.used)return;
+
+btn.dataset.used='yes';
+btn.classList.add('selected');
+
+let answer=witnesses[i].questions[j].answers[k];
+let p=document.createElement('p');
+
+p.className='gold';
+p.textContent='الشاهد: '+answer;
+btn.parentElement.appendChild(p);
+}
+
+function unlockEvidence(){
+if(interviewed.size>=2){
+unlocked.add(4);
+unlocked.add(5);
+}
+
+if(interviewed.size>=3){
+unlocked.add(6);
+}
+
+renderEvidence();
+}
+
+function answerAnalysis(btn,q,n){
+if(analysisAnswers.has(q))return;
+
+analysisAnswers.add(q);
+
+document.querySelectorAll('#analysis .card')[q]
+.querySelectorAll('.choice').forEach(b=>b.disabled=true);
+
+btn.classList.add('selected');
+
+let correct=[1,1,1,1];
+
+let explanations=[
+'صحيح. الملاحظة لا تثبت الاستنتاج.',
+'صحيح. قد يكون السجل ناقصاً أو توجد طريقة دخول أخرى.',
+'صحيح. لا يمكن تحديد محتوى الصندوق دون دليل.',
+'صحيح. الوثيقة الموثقة أقوى من رسالة مجهولة.'
+];
+
+let wrong=[
+'غير دقيق. وجود شخص لا يثبت أنه ارتكب السرقة.',
+'غير دقيق. غياب الاسم لا يثبت غياب الشخص.',
+'غير دقيق. لا نعرف محتوى الصندوق من هذه الشهادة.',
+'غير دقيق. الرسالة المجهولة لا تكفي لإثبات النقل الرسمي.'
+];
+
+if(n===correct[q]){
+analysisScore++;
+}
+
+document.getElementById('analysisFeedback'+q).textContent=
+n===correct[q]?explanations[q]:wrong[q];
+}
+
+function chooseVerdict(v,btn){
+verdict=v;
+
+document.querySelectorAll('#verdict .choice').forEach(b=>{
+b.classList.remove('selected');
+});
+
+btn.classList.add('selected');
+
+document.getElementById('verdictSelected').textContent=
+'تم تسجيل اختيارك. راجع الأدلة قبل إصدار القرار.';
+}
+
+function revealTruth(){
+if(!verdict){
+alert('اختر حكماً أولاً.');
+return;
+}
+
+if(inspected.size<4){
+alert('يجب فحص أربعة أدلة على الأقل قبل الحكم.');
+return;
+}
+
+if(interviewed.size<2){
+alert('يجب استجواب شاهدين على الأقل قبل الحكم.');
+return;
+}
+
+if(analysisAnswers.size<4){
+alert('يجب الإجابة عن أسئلة التحليل الأربعة قبل الحكم.');
+return;
+}
+
+finalSubmitted=true;
+showScreen('result');
+
+let score=inspected.size+interviewed.size+analysisScore*2+(verdict==='unknown'?3:0);
+let max=7+3+8+3;
+let percent=Math.round(score/max*100);
+
+document.getElementById('resultText').textContent=
+'حصلت على '+score+' من '+max+' نقطة. نسبة إنجازك في هذه التجربة: '+percent+'%.';
+
+document.getElementById('resultProgress').style.width=percent+'%';
+
+document.getElementById('verdictComment').textContent=
+verdict==='unknown'
+?'قرارك النهائي كان الأقرب إلى الأدلة: لم تتسرع في إدانة أحد دون إثبات.'
+:'لقد اخترت متهماً، لكن الأدلة النهائية تكشف أن القضية لم تكن سرقة. راجع الفرق بين الشبهة والدليل.';
+
+document.getElementById('certScore').textContent=percent+'%';
+}
+
+function makeCertificate(){
+if(!finalSubmitted){
+alert('أكمل المحاكمة أولاً.');
+return;
+}
+
+const name=document.getElementById('participant').value.trim();
+
+if(!name){
+alert('المرجو إدخال الاسم أولاً.');
+return;
+}
+
+document.getElementById('certName').textContent=name;
+
+document.getElementById('certDate').textContent=
+'تاريخ الإصدار: '+new Date().toLocaleDateString('ar-MA');
+
+document.getElementById('certNumber').textContent=
+'GT-001-'+Math.floor(10000+Math.random()*90000);
+
+document.getElementById('certArea').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
